@@ -1,0 +1,4006 @@
+{
+  "middle": [
+    {
+      "id": "m001",
+      "en": "ability",
+      "ja": "能力",
+      "example": "She has the ability to speak three languages.",
+      "exampleJa": "彼女には3つの言語を話す能力があります。",
+      "type": "word"
+    },
+    {
+      "id": "m002",
+      "en": "accident",
+      "ja": "事故",
+      "example": "I saw an accident near the station.",
+      "exampleJa": "駅の近くで事故を見ました。",
+      "type": "word"
+    },
+    {
+      "id": "m003",
+      "en": "address",
+      "ja": "住所",
+      "example": "Please write your address here.",
+      "exampleJa": "ここに住所を書いてください。",
+      "type": "word"
+    },
+    {
+      "id": "m004",
+      "en": "advice",
+      "ja": "助言",
+      "example": "My teacher gave me good advice.",
+      "exampleJa": "先生は私によい助言をくれました。",
+      "type": "word"
+    },
+    {
+      "id": "m005",
+      "en": "afraid",
+      "ja": "おそれて",
+      "example": "I am afraid of big dogs.",
+      "exampleJa": "私は大きな犬がこわいです。",
+      "type": "word"
+    },
+    {
+      "id": "m006",
+      "en": "airport",
+      "ja": "空港",
+      "example": "We arrived at the airport early.",
+      "exampleJa": "私たちは早く空港に着きました。",
+      "type": "word"
+    },
+    {
+      "id": "m007",
+      "en": "almost",
+      "ja": "ほとんど",
+      "example": "I almost finished my homework.",
+      "exampleJa": "宿題はほとんど終わりました。",
+      "type": "word"
+    },
+    {
+      "id": "m008",
+      "en": "alone",
+      "ja": "ひとりで",
+      "example": "She lives alone.",
+      "exampleJa": "彼女はひとりで暮らしています。",
+      "type": "word"
+    },
+    {
+      "id": "m009",
+      "en": "already",
+      "ja": "すでに",
+      "example": "He has already eaten lunch.",
+      "exampleJa": "彼はすでに昼食を食べました。",
+      "type": "word"
+    },
+    {
+      "id": "m010",
+      "en": "although",
+      "ja": "〜だけれども",
+      "example": "Although it was cold, we played outside.",
+      "exampleJa": "寒かったけれど、私たちは外で遊びました。",
+      "type": "word"
+    },
+    {
+      "id": "m011",
+      "en": "among",
+      "ja": "〜の間で",
+      "example": "She was standing among her friends.",
+      "exampleJa": "彼女は友達の間に立っていました。",
+      "type": "word"
+    },
+    {
+      "id": "m012",
+      "en": "angry",
+      "ja": "怒って",
+      "example": "He was angry with me.",
+      "exampleJa": "彼は私に怒っていました。",
+      "type": "word"
+    },
+    {
+      "id": "m013",
+      "en": "another",
+      "ja": "もう一つの",
+      "example": "Would you like another cup of tea?",
+      "exampleJa": "お茶をもう一杯いかがですか。",
+      "type": "word"
+    },
+    {
+      "id": "m014",
+      "en": "appear",
+      "ja": "現れる",
+      "example": "A rainbow appeared after the rain.",
+      "exampleJa": "雨のあとに虹が現れました。",
+      "type": "word"
+    },
+    {
+      "id": "m015",
+      "en": "arrive",
+      "ja": "到着する",
+      "example": "The train will arrive at six.",
+      "exampleJa": "電車は6時に到着します。",
+      "type": "word"
+    },
+    {
+      "id": "m016",
+      "en": "attention",
+      "ja": "注意",
+      "example": "Please pay attention to the teacher.",
+      "exampleJa": "先生に注意を向けてください。",
+      "type": "word"
+    },
+    {
+      "id": "m017",
+      "en": "beautiful",
+      "ja": "美しい",
+      "example": "The flowers are beautiful.",
+      "exampleJa": "その花は美しいです。",
+      "type": "word"
+    },
+    {
+      "id": "m018",
+      "en": "become",
+      "ja": "〜になる",
+      "example": "She wants to become a doctor.",
+      "exampleJa": "彼女は医者になりたいです。",
+      "type": "word"
+    },
+    {
+      "id": "m019",
+      "en": "believe",
+      "ja": "信じる",
+      "example": "I believe your story.",
+      "exampleJa": "私はあなたの話を信じます。",
+      "type": "word"
+    },
+    {
+      "id": "m020",
+      "en": "borrow",
+      "ja": "借りる",
+      "example": "Can I borrow your pen?",
+      "exampleJa": "あなたのペンを借りてもいいですか。",
+      "type": "word"
+    },
+    {
+      "id": "m021",
+      "en": "careful",
+      "ja": "注意深い",
+      "example": "Be careful when you cross the street.",
+      "exampleJa": "道を渡るときは気をつけてください。",
+      "type": "word"
+    },
+    {
+      "id": "m022",
+      "en": "carry",
+      "ja": "運ぶ",
+      "example": "He carried the heavy box.",
+      "exampleJa": "彼は重い箱を運びました。",
+      "type": "word"
+    },
+    {
+      "id": "m023",
+      "en": "century",
+      "ja": "世紀",
+      "example": "This castle was built in the sixteenth century.",
+      "exampleJa": "この城は16世紀に建てられました。",
+      "type": "word"
+    },
+    {
+      "id": "m024",
+      "en": "chance",
+      "ja": "機会",
+      "example": "I had a chance to talk with her.",
+      "exampleJa": "私は彼女と話す機会がありました。",
+      "type": "word"
+    },
+    {
+      "id": "m025",
+      "en": "choose",
+      "ja": "選ぶ",
+      "example": "You can choose one book.",
+      "exampleJa": "本を1冊選べます。",
+      "type": "word"
+    },
+    {
+      "id": "m026",
+      "en": "climate",
+      "ja": "気候",
+      "example": "The climate here is warm.",
+      "exampleJa": "ここの気候は暖かいです。",
+      "type": "word"
+    },
+    {
+      "id": "m027",
+      "en": "collect",
+      "ja": "集める",
+      "example": "My brother collects stamps.",
+      "exampleJa": "兄は切手を集めています。",
+      "type": "word"
+    },
+    {
+      "id": "m028",
+      "en": "comfortable",
+      "ja": "快適な",
+      "example": "This chair is very comfortable.",
+      "exampleJa": "この椅子はとても快適です。",
+      "type": "word"
+    },
+    {
+      "id": "m029",
+      "en": "common",
+      "ja": "一般的な",
+      "example": "This is a common mistake.",
+      "exampleJa": "これはよくある間違いです。",
+      "type": "word"
+    },
+    {
+      "id": "m030",
+      "en": "community",
+      "ja": "地域社会",
+      "example": "Our community has a small library.",
+      "exampleJa": "私たちの地域には小さな図書館があります。",
+      "type": "word"
+    },
+    {
+      "id": "m031",
+      "en": "compare",
+      "ja": "比べる",
+      "example": "Compare these two pictures.",
+      "exampleJa": "この2枚の写真を比べてください。",
+      "type": "word"
+    },
+    {
+      "id": "m032",
+      "en": "continue",
+      "ja": "続ける",
+      "example": "Please continue your work.",
+      "exampleJa": "作業を続けてください。",
+      "type": "word"
+    },
+    {
+      "id": "m033",
+      "en": "culture",
+      "ja": "文化",
+      "example": "I want to learn about Japanese culture.",
+      "exampleJa": "日本文化について学びたいです。",
+      "type": "word"
+    },
+    {
+      "id": "m034",
+      "en": "dangerous",
+      "ja": "危険な",
+      "example": "It is dangerous to swim here.",
+      "exampleJa": "ここで泳ぐのは危険です。",
+      "type": "word"
+    },
+    {
+      "id": "m035",
+      "en": "decide",
+      "ja": "決める",
+      "example": "We decided to walk home.",
+      "exampleJa": "私たちは歩いて帰ることに決めました。",
+      "type": "word"
+    },
+    {
+      "id": "m036",
+      "en": "different",
+      "ja": "異なる",
+      "example": "My idea is different from yours.",
+      "exampleJa": "私の考えはあなたのものとは違います。",
+      "type": "word"
+    },
+    {
+      "id": "m037",
+      "en": "during",
+      "ja": "〜の間に",
+      "example": "I read a book during the trip.",
+      "exampleJa": "旅行中に本を読みました。",
+      "type": "word"
+    },
+    {
+      "id": "m038",
+      "en": "education",
+      "ja": "教育",
+      "example": "Education is important for everyone.",
+      "exampleJa": "教育は誰にとっても大切です。",
+      "type": "word"
+    },
+    {
+      "id": "m039",
+      "en": "especially",
+      "ja": "特に",
+      "example": "I like fruit, especially apples.",
+      "exampleJa": "私は果物、特にリンゴが好きです。",
+      "type": "word"
+    },
+    {
+      "id": "m040",
+      "en": "environment",
+      "ja": "環境",
+      "example": "We should protect the environment.",
+      "exampleJa": "私たちは環境を守るべきです。",
+      "type": "word"
+    },
+    {
+      "id": "m041",
+      "en": "ever",
+      "ja": "今までに",
+      "example": "Have you ever visited Kyoto?",
+      "exampleJa": "今までに京都を訪れたことがありますか。",
+      "type": "word"
+    },
+    {
+      "id": "m042",
+      "en": "excited",
+      "ja": "わくわくした",
+      "example": "The children were excited about the trip.",
+      "exampleJa": "子どもたちは旅行にわくわくしていました。",
+      "type": "word"
+    },
+    {
+      "id": "m043",
+      "en": "experience",
+      "ja": "経験",
+      "example": "It was a great experience.",
+      "exampleJa": "それはすばらしい経験でした。",
+      "type": "word"
+    },
+    {
+      "id": "m044",
+      "en": "explain",
+      "ja": "説明する",
+      "example": "Can you explain the rule?",
+      "exampleJa": "その規則を説明してくれますか。",
+      "type": "word"
+    },
+    {
+      "id": "m045",
+      "en": "fact",
+      "ja": "事実",
+      "example": "Is that fact true?",
+      "exampleJa": "その事実は本当ですか。",
+      "type": "word"
+    },
+    {
+      "id": "m046",
+      "en": "favorite",
+      "ja": "お気に入りの",
+      "example": "This is my favorite song.",
+      "exampleJa": "これは私のお気に入りの歌です。",
+      "type": "word"
+    },
+    {
+      "id": "m047",
+      "en": "foreign",
+      "ja": "外国の",
+      "example": "She can speak a foreign language.",
+      "exampleJa": "彼女は外国語を話せます。",
+      "type": "word"
+    },
+    {
+      "id": "m048",
+      "en": "future",
+      "ja": "未来",
+      "example": "I want to think about my future.",
+      "exampleJa": "自分の将来について考えたいです。",
+      "type": "word"
+    },
+    {
+      "id": "m049",
+      "en": "garden",
+      "ja": "庭",
+      "example": "There are many flowers in the garden.",
+      "exampleJa": "庭にはたくさんの花があります。",
+      "type": "word"
+    },
+    {
+      "id": "m050",
+      "en": "government",
+      "ja": "政府",
+      "example": "The government made a new rule.",
+      "exampleJa": "政府は新しい規則を作りました。",
+      "type": "word"
+    },
+    {
+      "id": "m051",
+      "en": "grow",
+      "ja": "成長する",
+      "example": "Plants grow quickly in summer.",
+      "exampleJa": "植物は夏に速く成長します。",
+      "type": "word"
+    },
+    {
+      "id": "m052",
+      "en": "health",
+      "ja": "健康",
+      "example": "Exercise is good for your health.",
+      "exampleJa": "運動は健康によいです。",
+      "type": "word"
+    },
+    {
+      "id": "m053",
+      "en": "history",
+      "ja": "歴史",
+      "example": "We studied the history of Japan.",
+      "exampleJa": "私たちは日本の歴史を学びました。",
+      "type": "word"
+    },
+    {
+      "id": "m054",
+      "en": "however",
+      "ja": "しかしながら",
+      "example": "It was raining. However, we went out.",
+      "exampleJa": "雨が降っていました。しかし、私たちは出かけました。",
+      "type": "word"
+    },
+    {
+      "id": "m055",
+      "en": "important",
+      "ja": "重要な",
+      "example": "Sleep is important for your health.",
+      "exampleJa": "睡眠は健康にとって重要です。",
+      "type": "word"
+    },
+    {
+      "id": "m056",
+      "en": "information",
+      "ja": "情報",
+      "example": "I need more information.",
+      "exampleJa": "私はもっと情報が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "m057",
+      "en": "international",
+      "ja": "国際的な",
+      "example": "English is an international language.",
+      "exampleJa": "英語は国際的な言語です。",
+      "type": "word"
+    },
+    {
+      "id": "m058",
+      "en": "invite",
+      "ja": "招待する",
+      "example": "I will invite my friends to the party.",
+      "exampleJa": "友達をパーティーに招待します。",
+      "type": "word"
+    },
+    {
+      "id": "m059",
+      "en": "island",
+      "ja": "島",
+      "example": "Okinawa is a beautiful island.",
+      "exampleJa": "沖縄は美しい島です。",
+      "type": "word"
+    },
+    {
+      "id": "m060",
+      "en": "journey",
+      "ja": "旅",
+      "example": "The journey took three hours.",
+      "exampleJa": "その旅には3時間かかりました。",
+      "type": "word"
+    },
+    {
+      "id": "m061",
+      "en": "language",
+      "ja": "言語",
+      "example": "Language connects people.",
+      "exampleJa": "言語は人々をつなぎます。",
+      "type": "word"
+    },
+    {
+      "id": "m062",
+      "en": "leave",
+      "ja": "去る、出発する",
+      "example": "We leave home at seven.",
+      "exampleJa": "私たちは7時に家を出ます。",
+      "type": "word"
+    },
+    {
+      "id": "m063",
+      "en": "library",
+      "ja": "図書館",
+      "example": "I borrowed this book from the library.",
+      "exampleJa": "この本を図書館で借りました。",
+      "type": "word"
+    },
+    {
+      "id": "m064",
+      "en": "local",
+      "ja": "地元の",
+      "example": "I bought local vegetables.",
+      "exampleJa": "地元の野菜を買いました。",
+      "type": "word"
+    },
+    {
+      "id": "m065",
+      "en": "machine",
+      "ja": "機械",
+      "example": "This machine makes coffee.",
+      "exampleJa": "この機械はコーヒーを作ります。",
+      "type": "word"
+    },
+    {
+      "id": "m066",
+      "en": "mean",
+      "ja": "意味する",
+      "example": "What does this word mean?",
+      "exampleJa": "この単語はどういう意味ですか。",
+      "type": "word"
+    },
+    {
+      "id": "m067",
+      "en": "medicine",
+      "ja": "薬",
+      "example": "Take this medicine after dinner.",
+      "exampleJa": "夕食後にこの薬を飲んでください。",
+      "type": "word"
+    },
+    {
+      "id": "m068",
+      "en": "message",
+      "ja": "伝言",
+      "example": "I left a message for him.",
+      "exampleJa": "彼に伝言を残しました。",
+      "type": "word"
+    },
+    {
+      "id": "m069",
+      "en": "mistake",
+      "ja": "間違い",
+      "example": "Everyone makes mistakes.",
+      "exampleJa": "誰でも間違いをします。",
+      "type": "word"
+    },
+    {
+      "id": "m070",
+      "en": "museum",
+      "ja": "博物館",
+      "example": "We visited the science museum.",
+      "exampleJa": "私たちは科学博物館を訪れました。",
+      "type": "word"
+    },
+    {
+      "id": "m071",
+      "en": "nature",
+      "ja": "自然",
+      "example": "I enjoy walking in nature.",
+      "exampleJa": "自然の中を歩くのが好きです。",
+      "type": "word"
+    },
+    {
+      "id": "m072",
+      "en": "necessary",
+      "ja": "必要な",
+      "example": "Water is necessary for life.",
+      "exampleJa": "水は生きるために必要です。",
+      "type": "word"
+    },
+    {
+      "id": "m073",
+      "en": "neighbor",
+      "ja": "近所の人",
+      "example": "Our neighbor has a cute dog.",
+      "exampleJa": "近所の人はかわいい犬を飼っています。",
+      "type": "word"
+    },
+    {
+      "id": "m074",
+      "en": "nervous",
+      "ja": "緊張して",
+      "example": "I feel nervous before a test.",
+      "exampleJa": "テストの前は緊張します。",
+      "type": "word"
+    },
+    {
+      "id": "m075",
+      "en": "notice",
+      "ja": "気づく",
+      "example": "Did you notice the sign?",
+      "exampleJa": "その標識に気づきましたか。",
+      "type": "word"
+    },
+    {
+      "id": "m076",
+      "en": "opinion",
+      "ja": "意見",
+      "example": "What is your opinion?",
+      "exampleJa": "あなたの意見は何ですか。",
+      "type": "word"
+    },
+    {
+      "id": "m077",
+      "en": "ordinary",
+      "ja": "普通の",
+      "example": "It was an ordinary day.",
+      "exampleJa": "それは普通の日でした。",
+      "type": "word"
+    },
+    {
+      "id": "m078",
+      "en": "perhaps",
+      "ja": "おそらく",
+      "example": "Perhaps he is at home.",
+      "exampleJa": "おそらく彼は家にいます。",
+      "type": "word"
+    },
+    {
+      "id": "m079",
+      "en": "popular",
+      "ja": "人気のある",
+      "example": "This sport is popular in Japan.",
+      "exampleJa": "このスポーツは日本で人気があります。",
+      "type": "word"
+    },
+    {
+      "id": "m080",
+      "en": "possible",
+      "ja": "可能な",
+      "example": "Is it possible to finish today?",
+      "exampleJa": "今日終えることは可能ですか。",
+      "type": "word"
+    },
+    {
+      "id": "m081",
+      "en": "practice",
+      "ja": "練習する",
+      "example": "You should practice every day.",
+      "exampleJa": "毎日練習したほうがよいです。",
+      "type": "word"
+    },
+    {
+      "id": "m082",
+      "en": "prepare",
+      "ja": "準備する",
+      "example": "I prepared breakfast for my family.",
+      "exampleJa": "家族のために朝食を準備しました。",
+      "type": "word"
+    },
+    {
+      "id": "m083",
+      "en": "probably",
+      "ja": "たぶん",
+      "example": "It will probably rain tomorrow.",
+      "exampleJa": "明日はたぶん雨が降るでしょう。",
+      "type": "word"
+    },
+    {
+      "id": "m084",
+      "en": "promise",
+      "ja": "約束する",
+      "example": "I promise to help you.",
+      "exampleJa": "あなたを助けると約束します。",
+      "type": "word"
+    },
+    {
+      "id": "m085",
+      "en": "protect",
+      "ja": "守る",
+      "example": "We must protect wild animals.",
+      "exampleJa": "野生動物を守らなければなりません。",
+      "type": "word"
+    },
+    {
+      "id": "m086",
+      "en": "reason",
+      "ja": "理由",
+      "example": "What is the reason for your visit?",
+      "exampleJa": "訪問の理由は何ですか。",
+      "type": "word"
+    },
+    {
+      "id": "m087",
+      "en": "receive",
+      "ja": "受け取る",
+      "example": "I received a letter from my aunt.",
+      "exampleJa": "おばから手紙を受け取りました。",
+      "type": "word"
+    },
+    {
+      "id": "m088",
+      "en": "remember",
+      "ja": "覚えている",
+      "example": "Please remember my name.",
+      "exampleJa": "私の名前を覚えていてください。",
+      "type": "word"
+    },
+    {
+      "id": "m089",
+      "en": "return",
+      "ja": "戻る、返す",
+      "example": "He returned home late.",
+      "exampleJa": "彼は遅く家に戻りました。",
+      "type": "word"
+    },
+    {
+      "id": "m090",
+      "en": "safe",
+      "ja": "安全な",
+      "example": "This area is safe at night.",
+      "exampleJa": "この地域は夜も安全です。",
+      "type": "word"
+    },
+    {
+      "id": "m091",
+      "en": "same",
+      "ja": "同じ",
+      "example": "We are in the same class.",
+      "exampleJa": "私たちは同じクラスです。",
+      "type": "word"
+    },
+    {
+      "id": "m092",
+      "en": "save",
+      "ja": "救う、節約する",
+      "example": "This plan will save time.",
+      "exampleJa": "この計画は時間を節約します。",
+      "type": "word"
+    },
+    {
+      "id": "m093",
+      "en": "science",
+      "ja": "科学",
+      "example": "Science helps us understand the world.",
+      "exampleJa": "科学は世界を理解する助けになります。",
+      "type": "word"
+    },
+    {
+      "id": "m094",
+      "en": "season",
+      "ja": "季節",
+      "example": "Spring is my favorite season.",
+      "exampleJa": "春は私の好きな季節です。",
+      "type": "word"
+    },
+    {
+      "id": "m095",
+      "en": "several",
+      "ja": "いくつかの",
+      "example": "I have visited several countries.",
+      "exampleJa": "私はいくつかの国を訪れたことがあります。",
+      "type": "word"
+    },
+    {
+      "id": "m096",
+      "en": "share",
+      "ja": "共有する",
+      "example": "We share the same room.",
+      "exampleJa": "私たちは同じ部屋を共有しています。",
+      "type": "word"
+    },
+    {
+      "id": "m097",
+      "en": "simple",
+      "ja": "簡単な",
+      "example": "The answer is simple.",
+      "exampleJa": "答えは簡単です。",
+      "type": "word"
+    },
+    {
+      "id": "m098",
+      "en": "since",
+      "ja": "〜以来",
+      "example": "I have lived here since 2020.",
+      "exampleJa": "私は2020年からここに住んでいます。",
+      "type": "word"
+    },
+    {
+      "id": "m099",
+      "en": "society",
+      "ja": "社会",
+      "example": "Technology changes society.",
+      "exampleJa": "技術は社会を変えます。",
+      "type": "word"
+    },
+    {
+      "id": "m100",
+      "en": "special",
+      "ja": "特別な",
+      "example": "Today is a special day.",
+      "exampleJa": "今日は特別な日です。",
+      "type": "word"
+    },
+    {
+      "id": "m101",
+      "en": "spend",
+      "ja": "費やす",
+      "example": "I spend an hour reading every day.",
+      "exampleJa": "私は毎日1時間読書に費やします。",
+      "type": "word"
+    },
+    {
+      "id": "m102",
+      "en": "suddenly",
+      "ja": "突然",
+      "example": "It suddenly started to snow.",
+      "exampleJa": "突然雪が降り始めました。",
+      "type": "word"
+    },
+    {
+      "id": "m103",
+      "en": "suggest",
+      "ja": "提案する",
+      "example": "She suggested a new idea.",
+      "exampleJa": "彼女は新しい考えを提案しました。",
+      "type": "word"
+    },
+    {
+      "id": "m104",
+      "en": "support",
+      "ja": "支える、支援する",
+      "example": "My family supports me.",
+      "exampleJa": "家族は私を支えてくれます。",
+      "type": "word"
+    },
+    {
+      "id": "m105",
+      "en": "through",
+      "ja": "〜を通って",
+      "example": "We walked through the park.",
+      "exampleJa": "私たちは公園を通って歩きました。",
+      "type": "word"
+    },
+    {
+      "id": "m106",
+      "en": "together",
+      "ja": "一緒に",
+      "example": "Let's work together.",
+      "exampleJa": "一緒に取り組みましょう。",
+      "type": "word"
+    },
+    {
+      "id": "m107",
+      "en": "traditional",
+      "ja": "伝統的な",
+      "example": "We ate traditional food.",
+      "exampleJa": "私たちは伝統的な食べ物を食べました。",
+      "type": "word"
+    },
+    {
+      "id": "m108",
+      "en": "travel",
+      "ja": "旅行する",
+      "example": "I want to travel around the world.",
+      "exampleJa": "世界中を旅行したいです。",
+      "type": "word"
+    },
+    {
+      "id": "m109",
+      "en": "usually",
+      "ja": "たいてい",
+      "example": "I usually get up at six.",
+      "exampleJa": "私はたいてい6時に起きます。",
+      "type": "word"
+    },
+    {
+      "id": "m110",
+      "en": "useful",
+      "ja": "役に立つ",
+      "example": "This dictionary is useful.",
+      "exampleJa": "この辞書は役に立ちます。",
+      "type": "word"
+    },
+    {
+      "id": "m111",
+      "en": "village",
+      "ja": "村",
+      "example": "My grandparents live in a small village.",
+      "exampleJa": "祖父母は小さな村に住んでいます。",
+      "type": "word"
+    },
+    {
+      "id": "m112",
+      "en": "volunteer",
+      "ja": "ボランティア",
+      "example": "I work as a volunteer on Sundays.",
+      "exampleJa": "日曜日にボランティアとして活動しています。",
+      "type": "word"
+    },
+    {
+      "id": "m113",
+      "en": "weather",
+      "ja": "天気",
+      "example": "The weather is nice today.",
+      "exampleJa": "今日は天気がよいです。",
+      "type": "word"
+    },
+    {
+      "id": "m114",
+      "en": "wonderful",
+      "ja": "すばらしい",
+      "example": "We had a wonderful time.",
+      "exampleJa": "私たちはすばらしい時間を過ごしました。",
+      "type": "word"
+    },
+    {
+      "id": "m115",
+      "en": "accept",
+      "ja": "受け入れる",
+      "example": "She accepted my invitation.",
+      "exampleJa": "彼女は私の招待を受け入れました。",
+      "type": "word"
+    },
+    {
+      "id": "m116",
+      "en": "achieve",
+      "ja": "達成する",
+      "example": "He achieved his goal.",
+      "exampleJa": "彼は目標を達成しました。",
+      "type": "word"
+    },
+    {
+      "id": "m117",
+      "en": "active",
+      "ja": "活動的な",
+      "example": "My grandfather is still active.",
+      "exampleJa": "祖父は今でも活動的です。",
+      "type": "word"
+    },
+    {
+      "id": "m118",
+      "en": "actually",
+      "ja": "実際には",
+      "example": "Actually, I don't know the answer.",
+      "exampleJa": "実際には答えが分かりません。",
+      "type": "word"
+    },
+    {
+      "id": "m119",
+      "en": "adult",
+      "ja": "大人",
+      "example": "An adult must help the child.",
+      "exampleJa": "大人がその子を助けなければなりません。",
+      "type": "word"
+    },
+    {
+      "id": "m120",
+      "en": "adventure",
+      "ja": "冒険",
+      "example": "The book is about an adventure.",
+      "exampleJa": "その本は冒険についてのものです。",
+      "type": "word"
+    },
+    {
+      "id": "m121",
+      "en": "affect",
+      "ja": "影響する",
+      "example": "The weather affects our plans.",
+      "exampleJa": "天気は私たちの計画に影響します。",
+      "type": "word"
+    },
+    {
+      "id": "m122",
+      "en": "ancient",
+      "ja": "古代の",
+      "example": "We learned about ancient Egypt.",
+      "exampleJa": "古代エジプトについて学びました。",
+      "type": "word"
+    },
+    {
+      "id": "m123",
+      "en": "artist",
+      "ja": "芸術家",
+      "example": "The artist painted this picture.",
+      "exampleJa": "その芸術家がこの絵を描きました。",
+      "type": "word"
+    },
+    {
+      "id": "m124",
+      "en": "asleep",
+      "ja": "眠って",
+      "example": "The baby is asleep.",
+      "exampleJa": "赤ちゃんは眠っています。",
+      "type": "word"
+    },
+    {
+      "id": "m125",
+      "en": "available",
+      "ja": "利用できる",
+      "example": "This book is available online.",
+      "exampleJa": "この本はオンラインで利用できます。",
+      "type": "word"
+    },
+    {
+      "id": "m126",
+      "en": "balance",
+      "ja": "バランス",
+      "example": "Keep your balance on the board.",
+      "exampleJa": "板の上でバランスを保ってください。",
+      "type": "word"
+    },
+    {
+      "id": "m127",
+      "en": "basic",
+      "ja": "基本的な",
+      "example": "We learned basic English.",
+      "exampleJa": "私たちは基本的な英語を学びました。",
+      "type": "word"
+    },
+    {
+      "id": "m128",
+      "en": "behavior",
+      "ja": "行動",
+      "example": "His behavior was kind.",
+      "exampleJa": "彼の行動は親切でした。",
+      "type": "word"
+    },
+    {
+      "id": "m129",
+      "en": "belong",
+      "ja": "属する",
+      "example": "This bag belongs to my sister.",
+      "exampleJa": "このかばんは姉のものです。",
+      "type": "word"
+    },
+    {
+      "id": "m130",
+      "en": "beyond",
+      "ja": "〜を越えて",
+      "example": "The village is beyond the bridge.",
+      "exampleJa": "その村は橋の向こうにあります。",
+      "type": "word"
+    },
+    {
+      "id": "m131",
+      "en": "bright",
+      "ja": "明るい",
+      "example": "The room is bright and clean.",
+      "exampleJa": "その部屋は明るく清潔です。",
+      "type": "word"
+    },
+    {
+      "id": "m132",
+      "en": "calm",
+      "ja": "落ち着いた",
+      "example": "Please stay calm.",
+      "exampleJa": "落ち着いてください。",
+      "type": "word"
+    },
+    {
+      "id": "m133",
+      "en": "celebrate",
+      "ja": "祝う",
+      "example": "We celebrated her birthday.",
+      "exampleJa": "私たちは彼女の誕生日を祝いました。",
+      "type": "word"
+    },
+    {
+      "id": "m134",
+      "en": "character",
+      "ja": "登場人物、性格",
+      "example": "My favorite character is a rabbit.",
+      "exampleJa": "私のお気に入りの登場人物はウサギです。",
+      "type": "word"
+    },
+    {
+      "id": "m135",
+      "en": "cheerful",
+      "ja": "陽気な",
+      "example": "She is always cheerful.",
+      "exampleJa": "彼女はいつも陽気です。",
+      "type": "word"
+    },
+    {
+      "id": "m136",
+      "en": "citizen",
+      "ja": "市民",
+      "example": "Every citizen has rights.",
+      "exampleJa": "すべての市民には権利があります。",
+      "type": "word"
+    },
+    {
+      "id": "m137",
+      "en": "coast",
+      "ja": "海岸",
+      "example": "We walked along the coast.",
+      "exampleJa": "私たちは海岸沿いを歩きました。",
+      "type": "word"
+    },
+    {
+      "id": "m138",
+      "en": "communication",
+      "ja": "意思疎通",
+      "example": "Good communication is important.",
+      "exampleJa": "よい意思疎通は大切です。",
+      "type": "word"
+    },
+    {
+      "id": "m139",
+      "en": "creative",
+      "ja": "創造的な",
+      "example": "Children are creative thinkers.",
+      "exampleJa": "子どもたちは創造的に考えます。",
+      "type": "word"
+    },
+    {
+      "id": "m140",
+      "en": "crowd",
+      "ja": "群衆",
+      "example": "A large crowd gathered there.",
+      "exampleJa": "大勢の人がそこに集まりました。",
+      "type": "word"
+    },
+    {
+      "id": "m141",
+      "en": "customer",
+      "ja": "客",
+      "example": "The customer asked a question.",
+      "exampleJa": "客は質問をしました。",
+      "type": "word"
+    },
+    {
+      "id": "m142",
+      "en": "decision",
+      "ja": "決定",
+      "example": "It was a difficult decision.",
+      "exampleJa": "それは難しい決定でした。",
+      "type": "word"
+    },
+    {
+      "id": "m143",
+      "en": "deep",
+      "ja": "深い",
+      "example": "The lake is very deep.",
+      "exampleJa": "その湖はとても深いです。",
+      "type": "word"
+    },
+    {
+      "id": "m144",
+      "en": "discover",
+      "ja": "発見する",
+      "example": "They discovered a new star.",
+      "exampleJa": "彼らは新しい星を発見しました。",
+      "type": "word"
+    },
+    {
+      "id": "m145",
+      "en": "distance",
+      "ja": "距離",
+      "example": "The distance is about five kilometers.",
+      "exampleJa": "距離は約5キロです。",
+      "type": "word"
+    },
+    {
+      "id": "m146",
+      "en": "dream",
+      "ja": "夢",
+      "example": "I had a strange dream.",
+      "exampleJa": "私は不思議な夢を見ました。",
+      "type": "word"
+    },
+    {
+      "id": "m147",
+      "en": "effort",
+      "ja": "努力",
+      "example": "Your effort will help you improve.",
+      "exampleJa": "努力は上達の助けになります。",
+      "type": "word"
+    },
+    {
+      "id": "m148",
+      "en": "electricity",
+      "ja": "電気",
+      "example": "We use electricity every day.",
+      "exampleJa": "私たちは毎日電気を使います。",
+      "type": "word"
+    },
+    {
+      "id": "m149",
+      "en": "empty",
+      "ja": "空の",
+      "example": "The bottle is empty.",
+      "exampleJa": "そのびんは空です。",
+      "type": "word"
+    },
+    {
+      "id": "m150",
+      "en": "energy",
+      "ja": "エネルギー",
+      "example": "The sun gives us energy.",
+      "exampleJa": "太陽は私たちにエネルギーを与えます。",
+      "type": "word"
+    },
+    {
+      "id": "m151",
+      "en": "entrance",
+      "ja": "入り口",
+      "example": "Meet me at the main entrance.",
+      "exampleJa": "正面入り口で会いましょう。",
+      "type": "word"
+    },
+    {
+      "id": "m152",
+      "en": "exactly",
+      "ja": "正確に",
+      "example": "That is exactly what I mean.",
+      "exampleJa": "それはまさに私の言いたいことです。",
+      "type": "word"
+    },
+    {
+      "id": "m153",
+      "en": "fair",
+      "ja": "公平な",
+      "example": "The teacher made a fair decision.",
+      "exampleJa": "先生は公平な判断をしました。",
+      "type": "word"
+    },
+    {
+      "id": "m154",
+      "en": "festival",
+      "ja": "祭り",
+      "example": "The town has a summer festival.",
+      "exampleJa": "その町では夏祭りがあります。",
+      "type": "word"
+    },
+    {
+      "id": "m155",
+      "en": "fit",
+      "ja": "合う、健康な",
+      "example": "These shoes fit me well.",
+      "exampleJa": "この靴は私によく合います。",
+      "type": "word"
+    },
+    {
+      "id": "m156",
+      "en": "flow",
+      "ja": "流れる",
+      "example": "The river flows through the town.",
+      "exampleJa": "その川は町を流れています。",
+      "type": "word"
+    },
+    {
+      "id": "m157",
+      "en": "focus",
+      "ja": "集中する",
+      "example": "Please focus on your study.",
+      "exampleJa": "勉強に集中してください。",
+      "type": "word"
+    },
+    {
+      "id": "m158",
+      "en": "freedom",
+      "ja": "自由",
+      "example": "Freedom is important to people.",
+      "exampleJa": "自由は人々にとって大切です。",
+      "type": "word"
+    },
+    {
+      "id": "m159",
+      "en": "friendly",
+      "ja": "親しみやすい",
+      "example": "Our new teacher is friendly.",
+      "exampleJa": "新しい先生は親しみやすいです。",
+      "type": "word"
+    },
+    {
+      "id": "m160",
+      "en": "fuel",
+      "ja": "燃料",
+      "example": "The bus needs more fuel.",
+      "exampleJa": "バスにはもっと燃料が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "m161",
+      "en": "generous",
+      "ja": "寛大な",
+      "example": "He is generous with his time.",
+      "exampleJa": "彼は時間を惜しみなく使います。",
+      "type": "word"
+    },
+    {
+      "id": "m162",
+      "en": "global",
+      "ja": "地球規模の",
+      "example": "Climate change is a global problem.",
+      "exampleJa": "気候変動は地球規模の問題です。",
+      "type": "word"
+    },
+    {
+      "id": "m163",
+      "en": "goal",
+      "ja": "目標",
+      "example": "My goal is to read ten books.",
+      "exampleJa": "私の目標は本を10冊読むことです。",
+      "type": "word"
+    },
+    {
+      "id": "m164",
+      "en": "honest",
+      "ja": "正直な",
+      "example": "Please be honest with me.",
+      "exampleJa": "私に正直に話してください。",
+      "type": "word"
+    },
+    {
+      "id": "m165",
+      "en": "huge",
+      "ja": "巨大な",
+      "example": "We saw a huge whale.",
+      "exampleJa": "私たちは巨大なクジラを見ました。",
+      "type": "word"
+    },
+    {
+      "id": "m166",
+      "en": "improve",
+      "ja": "改善する、上達する",
+      "example": "I want to improve my English.",
+      "exampleJa": "英語を上達させたいです。",
+      "type": "word"
+    },
+    {
+      "id": "m167",
+      "en": "include",
+      "ja": "含む",
+      "example": "The price includes lunch.",
+      "exampleJa": "その料金には昼食が含まれています。",
+      "type": "word"
+    },
+    {
+      "id": "m168",
+      "en": "increase",
+      "ja": "増える、増やす",
+      "example": "The number of visitors increased.",
+      "exampleJa": "訪問者の数が増えました。",
+      "type": "word"
+    },
+    {
+      "id": "m169",
+      "en": "instead",
+      "ja": "その代わりに",
+      "example": "Let's walk instead of taking a bus.",
+      "exampleJa": "バスに乗る代わりに歩きましょう。",
+      "type": "word"
+    },
+    {
+      "id": "m170",
+      "en": "introduce",
+      "ja": "紹介する",
+      "example": "Let me introduce my friend.",
+      "exampleJa": "友達を紹介させてください。",
+      "type": "word"
+    },
+    {
+      "id": "m171",
+      "en": "invent",
+      "ja": "発明する",
+      "example": "He invented a useful tool.",
+      "exampleJa": "彼は便利な道具を発明しました。",
+      "type": "word"
+    },
+    {
+      "id": "m172",
+      "en": "knowledge",
+      "ja": "知識",
+      "example": "Reading gives us knowledge.",
+      "exampleJa": "読書は私たちに知識を与えます。",
+      "type": "word"
+    },
+    {
+      "id": "m173",
+      "en": "leader",
+      "ja": "指導者",
+      "example": "She became the team leader.",
+      "exampleJa": "彼女はチームのリーダーになりました。",
+      "type": "word"
+    },
+    {
+      "id": "m174",
+      "en": "likely",
+      "ja": "ありそうな",
+      "example": "It is likely to rain.",
+      "exampleJa": "雨が降りそうです。",
+      "type": "word"
+    },
+    {
+      "id": "m175",
+      "en": "material",
+      "ja": "材料、資料",
+      "example": "We need more material for the project.",
+      "exampleJa": "その計画にはもっと資料が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "m176",
+      "en": "modern",
+      "ja": "現代の",
+      "example": "This is a modern building.",
+      "exampleJa": "これは現代的な建物です。",
+      "type": "word"
+    },
+    {
+      "id": "m177",
+      "en": "national",
+      "ja": "国の",
+      "example": "It is a national holiday.",
+      "exampleJa": "国民の祝日です。",
+      "type": "word"
+    },
+    {
+      "id": "m178",
+      "en": "natural",
+      "ja": "自然の",
+      "example": "This food has no natural color.",
+      "exampleJa": "この食品には天然の色がありません。",
+      "type": "word"
+    },
+    {
+      "id": "m179",
+      "en": "negative",
+      "ja": "否定的な",
+      "example": "Try not to think in a negative way.",
+      "exampleJa": "否定的に考えないようにしましょう。",
+      "type": "word"
+    },
+    {
+      "id": "m180",
+      "en": "opportunity",
+      "ja": "機会",
+      "example": "This is a good opportunity to learn.",
+      "exampleJa": "これは学ぶよい機会です。",
+      "type": "word"
+    },
+    {
+      "id": "m181",
+      "en": "peaceful",
+      "ja": "平和な",
+      "example": "It is a peaceful town.",
+      "exampleJa": "そこは平和な町です。",
+      "type": "word"
+    },
+    {
+      "id": "m182",
+      "en": "perform",
+      "ja": "演じる、実行する",
+      "example": "They performed a traditional dance.",
+      "exampleJa": "彼らは伝統的な踊りを披露しました。",
+      "type": "word"
+    },
+    {
+      "id": "m183",
+      "en": "personal",
+      "ja": "個人的な",
+      "example": "That is a personal question.",
+      "exampleJa": "それは個人的な質問です。",
+      "type": "word"
+    },
+    {
+      "id": "m184",
+      "en": "planet",
+      "ja": "惑星",
+      "example": "Earth is our planet.",
+      "exampleJa": "地球は私たちの惑星です。",
+      "type": "word"
+    },
+    {
+      "id": "m185",
+      "en": "population",
+      "ja": "人口",
+      "example": "The population is growing.",
+      "exampleJa": "人口は増えています。",
+      "type": "word"
+    },
+    {
+      "id": "m186",
+      "en": "positive",
+      "ja": "前向きな",
+      "example": "She has a positive attitude.",
+      "exampleJa": "彼女は前向きな姿勢を持っています。",
+      "type": "word"
+    },
+    {
+      "id": "m187",
+      "en": "private",
+      "ja": "個人の、私的な",
+      "example": "This is a private room.",
+      "exampleJa": "ここは個室です。",
+      "type": "word"
+    },
+    {
+      "id": "m188",
+      "en": "public",
+      "ja": "公共の",
+      "example": "The park is open to the public.",
+      "exampleJa": "その公園は一般に開放されています。",
+      "type": "word"
+    },
+    {
+      "id": "m189",
+      "en": "reduce",
+      "ja": "減らす",
+      "example": "We should reduce waste.",
+      "exampleJa": "ごみを減らすべきです。",
+      "type": "word"
+    },
+    {
+      "id": "m190",
+      "en": "relationship",
+      "ja": "関係",
+      "example": "They have a good relationship.",
+      "exampleJa": "彼らはよい関係を築いています。",
+      "type": "word"
+    },
+    {
+      "id": "m191",
+      "en": "respect",
+      "ja": "尊敬する",
+      "example": "I respect my coach.",
+      "exampleJa": "私はコーチを尊敬しています。",
+      "type": "word"
+    },
+    {
+      "id": "m192",
+      "en": "responsible",
+      "ja": "責任がある",
+      "example": "You are responsible for this task.",
+      "exampleJa": "あなたにはこの仕事の責任があります。",
+      "type": "word"
+    },
+    {
+      "id": "m193",
+      "en": "result",
+      "ja": "結果",
+      "example": "The result was surprising.",
+      "exampleJa": "その結果は驚くべきものでした。",
+      "type": "word"
+    },
+    {
+      "id": "m194",
+      "en": "risk",
+      "ja": "危険、危険性",
+      "example": "There is a risk of fire.",
+      "exampleJa": "火事の危険があります。",
+      "type": "word"
+    },
+    {
+      "id": "m195",
+      "en": "role",
+      "ja": "役割",
+      "example": "Everyone has a role to play.",
+      "exampleJa": "誰にでも果たすべき役割があります。",
+      "type": "word"
+    },
+    {
+      "id": "m196",
+      "en": "serious",
+      "ja": "深刻な",
+      "example": "This is a serious problem.",
+      "exampleJa": "これは深刻な問題です。",
+      "type": "word"
+    },
+    {
+      "id": "m197",
+      "en": "skill",
+      "ja": "技能",
+      "example": "Cooking is a useful skill.",
+      "exampleJa": "料理は役に立つ技能です。",
+      "type": "word"
+    },
+    {
+      "id": "m198",
+      "en": "solve",
+      "ja": "解決する",
+      "example": "We solved the problem together.",
+      "exampleJa": "私たちは一緒に問題を解決しました。",
+      "type": "word"
+    },
+    {
+      "id": "m199",
+      "en": "spread",
+      "ja": "広がる、広げる",
+      "example": "The news spread quickly.",
+      "exampleJa": "その知らせはすぐに広まりました。",
+      "type": "word"
+    },
+    {
+      "id": "m200",
+      "en": "strength",
+      "ja": "強さ",
+      "example": "Teamwork is our strength.",
+      "exampleJa": "チームワークが私たちの強みです。",
+      "type": "word"
+    }
+  ],
+  "high": [
+    {
+      "id": "h001",
+      "en": "abandon",
+      "ja": "捨てる、放棄する",
+      "example": "They abandoned the old plan.",
+      "exampleJa": "彼らは古い計画を放棄しました。",
+      "type": "word"
+    },
+    {
+      "id": "h002",
+      "en": "abroad",
+      "ja": "海外へ",
+      "example": "She hopes to study abroad.",
+      "exampleJa": "彼女は海外留学を望んでいます。",
+      "type": "word"
+    },
+    {
+      "id": "h003",
+      "en": "absence",
+      "ja": "不在",
+      "example": "His absence surprised us.",
+      "exampleJa": "彼の不在に私たちは驚きました。",
+      "type": "word"
+    },
+    {
+      "id": "h004",
+      "en": "absolute",
+      "ja": "絶対的な",
+      "example": "We need absolute silence.",
+      "exampleJa": "完全な静けさが必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h005",
+      "en": "academic",
+      "ja": "学問の",
+      "example": "She has strong academic skills.",
+      "exampleJa": "彼女は高い学力を持っています。",
+      "type": "word"
+    },
+    {
+      "id": "h006",
+      "en": "access",
+      "ja": "利用する権利、アクセス",
+      "example": "Students have access to the library.",
+      "exampleJa": "生徒は図書館を利用できます。",
+      "type": "word"
+    },
+    {
+      "id": "h007",
+      "en": "accomplish",
+      "ja": "成し遂げる",
+      "example": "We accomplished our goal.",
+      "exampleJa": "私たちは目標を成し遂げました。",
+      "type": "word"
+    },
+    {
+      "id": "h008",
+      "en": "accurate",
+      "ja": "正確な",
+      "example": "The report is accurate.",
+      "exampleJa": "その報告は正確です。",
+      "type": "word"
+    },
+    {
+      "id": "h009",
+      "en": "adapt",
+      "ja": "適応する",
+      "example": "Animals adapt to their environment.",
+      "exampleJa": "動物は環境に適応します。",
+      "type": "word"
+    },
+    {
+      "id": "h010",
+      "en": "adequate",
+      "ja": "十分な",
+      "example": "We have adequate time.",
+      "exampleJa": "私たちには十分な時間があります。",
+      "type": "word"
+    },
+    {
+      "id": "h011",
+      "en": "adjust",
+      "ja": "調整する",
+      "example": "You can adjust the volume.",
+      "exampleJa": "音量を調整できます。",
+      "type": "word"
+    },
+    {
+      "id": "h012",
+      "en": "administration",
+      "ja": "運営、行政",
+      "example": "The administration announced a new policy.",
+      "exampleJa": "行政機関は新しい方針を発表しました。",
+      "type": "word"
+    },
+    {
+      "id": "h013",
+      "en": "adopt",
+      "ja": "採用する、養子にする",
+      "example": "The city adopted a new system.",
+      "exampleJa": "市は新しい制度を採用しました。",
+      "type": "word"
+    },
+    {
+      "id": "h014",
+      "en": "advance",
+      "ja": "進歩、前進",
+      "example": "Technology continues to advance.",
+      "exampleJa": "技術は進歩し続けています。",
+      "type": "word"
+    },
+    {
+      "id": "h015",
+      "en": "affair",
+      "ja": "事柄、出来事",
+      "example": "It is a private affair.",
+      "exampleJa": "それは個人的な事柄です。",
+      "type": "word"
+    },
+    {
+      "id": "h016",
+      "en": "afford",
+      "ja": "〜する余裕がある",
+      "example": "I cannot afford a new computer.",
+      "exampleJa": "新しいコンピューターを買う余裕がありません。",
+      "type": "word"
+    },
+    {
+      "id": "h017",
+      "en": "agency",
+      "ja": "機関、代理店",
+      "example": "The agency helps local artists.",
+      "exampleJa": "その機関は地元の芸術家を支援します。",
+      "type": "word"
+    },
+    {
+      "id": "h018",
+      "en": "agenda",
+      "ja": "議題",
+      "example": "The first item on the agenda is safety.",
+      "exampleJa": "議題の最初は安全です。",
+      "type": "word"
+    },
+    {
+      "id": "h019",
+      "en": "agriculture",
+      "ja": "農業",
+      "example": "Agriculture is important to the region.",
+      "exampleJa": "農業はその地域にとって重要です。",
+      "type": "word"
+    },
+    {
+      "id": "h020",
+      "en": "aid",
+      "ja": "援助",
+      "example": "The group sent aid to the area.",
+      "exampleJa": "その団体は地域に援助を送りました。",
+      "type": "word"
+    },
+    {
+      "id": "h021",
+      "en": "aim",
+      "ja": "目的、目指す",
+      "example": "Our aim is to reduce waste.",
+      "exampleJa": "私たちの目的はごみを減らすことです。",
+      "type": "word"
+    },
+    {
+      "id": "h022",
+      "en": "alternative",
+      "ja": "代わりのもの",
+      "example": "We need an alternative solution.",
+      "exampleJa": "別の解決策が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h023",
+      "en": "ambition",
+      "ja": "大望",
+      "example": "Her ambition is to become a scientist.",
+      "exampleJa": "彼女の大望は科学者になることです。",
+      "type": "word"
+    },
+    {
+      "id": "h024",
+      "en": "anxiety",
+      "ja": "不安",
+      "example": "Music can reduce anxiety.",
+      "exampleJa": "音楽は不安を和らげることがあります。",
+      "type": "word"
+    },
+    {
+      "id": "h025",
+      "en": "apparent",
+      "ja": "明らかな",
+      "example": "It became apparent that he was right.",
+      "exampleJa": "彼が正しいことが明らかになりました。",
+      "type": "word"
+    },
+    {
+      "id": "h026",
+      "en": "approach",
+      "ja": "取り組み方、近づく",
+      "example": "We need a new approach to the problem.",
+      "exampleJa": "その問題への新しい取り組み方が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h027",
+      "en": "appropriate",
+      "ja": "適切な",
+      "example": "Choose an appropriate title.",
+      "exampleJa": "適切な題名を選んでください。",
+      "type": "word"
+    },
+    {
+      "id": "h028",
+      "en": "approval",
+      "ja": "承認",
+      "example": "The plan needs approval.",
+      "exampleJa": "その計画には承認が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h029",
+      "en": "arise",
+      "ja": "生じる",
+      "example": "New problems may arise.",
+      "exampleJa": "新たな問題が生じるかもしれません。",
+      "type": "word"
+    },
+    {
+      "id": "h030",
+      "en": "aspect",
+      "ja": "側面",
+      "example": "We discussed every aspect of the issue.",
+      "exampleJa": "私たちはその問題のあらゆる側面を話し合いました。",
+      "type": "word"
+    },
+    {
+      "id": "h031",
+      "en": "assess",
+      "ja": "評価する",
+      "example": "Teachers assess students' progress.",
+      "exampleJa": "教師は生徒の進歩を評価します。",
+      "type": "word"
+    },
+    {
+      "id": "h032",
+      "en": "assign",
+      "ja": "割り当てる",
+      "example": "The teacher assigned a project.",
+      "exampleJa": "先生は課題を割り当てました。",
+      "type": "word"
+    },
+    {
+      "id": "h033",
+      "en": "assume",
+      "ja": "思い込む、仮定する",
+      "example": "Do not assume that everyone agrees.",
+      "exampleJa": "全員が賛成だと思い込まないでください。",
+      "type": "word"
+    },
+    {
+      "id": "h034",
+      "en": "attempt",
+      "ja": "試みる",
+      "example": "She attempted to solve the puzzle.",
+      "exampleJa": "彼女はそのパズルを解こうとしました。",
+      "type": "word"
+    },
+    {
+      "id": "h035",
+      "en": "attitude",
+      "ja": "態度",
+      "example": "A positive attitude can help.",
+      "exampleJa": "前向きな態度は助けになります。",
+      "type": "word"
+    },
+    {
+      "id": "h036",
+      "en": "authority",
+      "ja": "権威、当局",
+      "example": "The local authority checked the bridge.",
+      "exampleJa": "地方当局が橋を点検しました。",
+      "type": "word"
+    },
+    {
+      "id": "h037",
+      "en": "aware",
+      "ja": "気づいている",
+      "example": "We are aware of the problem.",
+      "exampleJa": "私たちはその問題を認識しています。",
+      "type": "word"
+    },
+    {
+      "id": "h038",
+      "en": "barrier",
+      "ja": "障壁",
+      "example": "Language can be a barrier.",
+      "exampleJa": "言語が障壁になることがあります。",
+      "type": "word"
+    },
+    {
+      "id": "h039",
+      "en": "basis",
+      "ja": "基礎",
+      "example": "Trust is the basis of friendship.",
+      "exampleJa": "信頼は友情の基礎です。",
+      "type": "word"
+    },
+    {
+      "id": "h040",
+      "en": "capable",
+      "ja": "能力がある",
+      "example": "She is capable of leading the team.",
+      "exampleJa": "彼女にはチームを率いる能力があります。",
+      "type": "word"
+    },
+    {
+      "id": "h041",
+      "en": "capacity",
+      "ja": "容量、能力",
+      "example": "The hall has a capacity of 500 people.",
+      "exampleJa": "そのホールの収容人数は500人です。",
+      "type": "word"
+    },
+    {
+      "id": "h042",
+      "en": "career",
+      "ja": "職業、経歴",
+      "example": "He is thinking about his future career.",
+      "exampleJa": "彼は将来の職業について考えています。",
+      "type": "word"
+    },
+    {
+      "id": "h043",
+      "en": "category",
+      "ja": "分類",
+      "example": "Put each item in the correct category.",
+      "exampleJa": "各項目を正しい分類に入れてください。",
+      "type": "word"
+    },
+    {
+      "id": "h044",
+      "en": "circumstance",
+      "ja": "状況",
+      "example": "We must consider the circumstances.",
+      "exampleJa": "私たちは状況を考慮しなければなりません。",
+      "type": "word"
+    },
+    {
+      "id": "h045",
+      "en": "civil",
+      "ja": "市民の",
+      "example": "The organization provides civil support.",
+      "exampleJa": "その団体は市民への支援を提供します。",
+      "type": "word"
+    },
+    {
+      "id": "h046",
+      "en": "collapse",
+      "ja": "崩壊する",
+      "example": "The old building may collapse.",
+      "exampleJa": "その古い建物は崩壊するかもしれません。",
+      "type": "word"
+    },
+    {
+      "id": "h047",
+      "en": "colleague",
+      "ja": "同僚",
+      "example": "I discussed the idea with a colleague.",
+      "exampleJa": "同僚とその考えを話し合いました。",
+      "type": "word"
+    },
+    {
+      "id": "h048",
+      "en": "combine",
+      "ja": "組み合わせる",
+      "example": "Combine the two ideas.",
+      "exampleJa": "その2つの考えを組み合わせてください。",
+      "type": "word"
+    },
+    {
+      "id": "h049",
+      "en": "comment",
+      "ja": "意見、コメント",
+      "example": "She made a useful comment.",
+      "exampleJa": "彼女は役に立つ意見を述べました。",
+      "type": "word"
+    },
+    {
+      "id": "h050",
+      "en": "commit",
+      "ja": "専念する、犯す",
+      "example": "He committed himself to the project.",
+      "exampleJa": "彼はその計画に専念しました。",
+      "type": "word"
+    },
+    {
+      "id": "h051",
+      "en": "commitment",
+      "ja": "約束、献身",
+      "example": "The project requires commitment.",
+      "exampleJa": "その計画には献身が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h052",
+      "en": "commission",
+      "ja": "委員会、委託",
+      "example": "The commission reviewed the proposal.",
+      "exampleJa": "委員会は提案を検討しました。",
+      "type": "word"
+    },
+    {
+      "id": "h053",
+      "en": "compensate",
+      "ja": "補償する",
+      "example": "The company compensated the customers.",
+      "exampleJa": "会社は顧客に補償しました。",
+      "type": "word"
+    },
+    {
+      "id": "h054",
+      "en": "compete",
+      "ja": "競争する",
+      "example": "Several teams will compete.",
+      "exampleJa": "いくつかのチームが競争します。",
+      "type": "word"
+    },
+    {
+      "id": "h055",
+      "en": "competition",
+      "ja": "競争、競技会",
+      "example": "The competition starts tomorrow.",
+      "exampleJa": "その競技会は明日始まります。",
+      "type": "word"
+    },
+    {
+      "id": "h056",
+      "en": "complexity",
+      "ja": "複雑さ",
+      "example": "We did not expect this complexity.",
+      "exampleJa": "これほど複雑だとは予想していませんでした。",
+      "type": "word"
+    },
+    {
+      "id": "h057",
+      "en": "component",
+      "ja": "構成要素",
+      "example": "Trust is an important component of a team.",
+      "exampleJa": "信頼はチームの重要な構成要素です。",
+      "type": "word"
+    },
+    {
+      "id": "h058",
+      "en": "conclude",
+      "ja": "結論づける",
+      "example": "We concluded that the plan was useful.",
+      "exampleJa": "私たちはその計画が役立つと結論づけました。",
+      "type": "word"
+    },
+    {
+      "id": "h059",
+      "en": "conduct",
+      "ja": "行う、実施する",
+      "example": "The students conducted an experiment.",
+      "exampleJa": "生徒たちは実験を行いました。",
+      "type": "word"
+    },
+    {
+      "id": "h060",
+      "en": "consequence",
+      "ja": "結果、影響",
+      "example": "Every choice has a consequence.",
+      "exampleJa": "すべての選択には結果が伴います。",
+      "type": "word"
+    },
+    {
+      "id": "h061",
+      "en": "considerable",
+      "ja": "かなりの",
+      "example": "The project needs considerable time.",
+      "exampleJa": "その計画にはかなりの時間が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h062",
+      "en": "consistent",
+      "ja": "一貫した",
+      "example": "Her work is always consistent.",
+      "exampleJa": "彼女の仕事はいつも一貫しています。",
+      "type": "word"
+    },
+    {
+      "id": "h063",
+      "en": "constant",
+      "ja": "絶え間ない",
+      "example": "The machine makes a constant noise.",
+      "exampleJa": "その機械は絶えず音を立てます。",
+      "type": "word"
+    },
+    {
+      "id": "h064",
+      "en": "consume",
+      "ja": "消費する",
+      "example": "Cars consume a lot of energy.",
+      "exampleJa": "車は多くのエネルギーを消費します。",
+      "type": "word"
+    },
+    {
+      "id": "h065",
+      "en": "contemporary",
+      "ja": "現代の",
+      "example": "The museum shows contemporary art.",
+      "exampleJa": "その博物館は現代美術を展示しています。",
+      "type": "word"
+    },
+    {
+      "id": "h066",
+      "en": "contribute",
+      "ja": "貢献する",
+      "example": "Everyone can contribute to the project.",
+      "exampleJa": "誰もがその計画に貢献できます。",
+      "type": "word"
+    },
+    {
+      "id": "h067",
+      "en": "contribution",
+      "ja": "貢献",
+      "example": "Her contribution was valuable.",
+      "exampleJa": "彼女の貢献は価値がありました。",
+      "type": "word"
+    },
+    {
+      "id": "h068",
+      "en": "controversial",
+      "ja": "議論を呼ぶ",
+      "example": "It is a controversial topic.",
+      "exampleJa": "それは議論を呼ぶ話題です。",
+      "type": "word"
+    },
+    {
+      "id": "h069",
+      "en": "convention",
+      "ja": "慣習、会議",
+      "example": "The convention attracts many visitors.",
+      "exampleJa": "その大会には多くの人が集まります。",
+      "type": "word"
+    },
+    {
+      "id": "h070",
+      "en": "cooperate",
+      "ja": "協力する",
+      "example": "The two groups agreed to cooperate.",
+      "exampleJa": "その2つの団体は協力することに同意しました。",
+      "type": "word"
+    },
+    {
+      "id": "h071",
+      "en": "cooperation",
+      "ja": "協力",
+      "example": "Cooperation is necessary for success.",
+      "exampleJa": "成功には協力が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h072",
+      "en": "coordinate",
+      "ja": "調整する",
+      "example": "She coordinates the volunteers.",
+      "exampleJa": "彼女はボランティアを調整しています。",
+      "type": "word"
+    },
+    {
+      "id": "h073",
+      "en": "corporate",
+      "ja": "企業の",
+      "example": "The company has a corporate office in Tokyo.",
+      "exampleJa": "その会社は東京に本社があります。",
+      "type": "word"
+    },
+    {
+      "id": "h074",
+      "en": "correspond",
+      "ja": "一致する、文通する",
+      "example": "The results correspond to our expectations.",
+      "exampleJa": "結果は私たちの予想と一致しています。",
+      "type": "word"
+    },
+    {
+      "id": "h075",
+      "en": "criteria",
+      "ja": "基準",
+      "example": "We need clear criteria.",
+      "exampleJa": "明確な基準が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h076",
+      "en": "critical",
+      "ja": "批判的な、重大な",
+      "example": "Critical thinking is useful.",
+      "exampleJa": "批判的思考は役に立ちます。",
+      "type": "word"
+    },
+    {
+      "id": "h077",
+      "en": "crucial",
+      "ja": "極めて重要な",
+      "example": "Timing is crucial.",
+      "exampleJa": "タイミングは極めて重要です。",
+      "type": "word"
+    },
+    {
+      "id": "h078",
+      "en": "currency",
+      "ja": "通貨",
+      "example": "The yen is Japan's currency.",
+      "exampleJa": "円は日本の通貨です。",
+      "type": "word"
+    },
+    {
+      "id": "h079",
+      "en": "decline",
+      "ja": "減少する、断る",
+      "example": "The number of birds declined.",
+      "exampleJa": "鳥の数が減少しました。",
+      "type": "word"
+    },
+    {
+      "id": "h080",
+      "en": "dedicate",
+      "ja": "ささげる",
+      "example": "She dedicated her time to helping others.",
+      "exampleJa": "彼女は人を助けることに時間をささげました。",
+      "type": "word"
+    },
+    {
+      "id": "h081",
+      "en": "demonstrate",
+      "ja": "示す、実演する",
+      "example": "The experiment demonstrates the idea.",
+      "exampleJa": "その実験はその考えを示しています。",
+      "type": "word"
+    },
+    {
+      "id": "h082",
+      "en": "deny",
+      "ja": "否定する",
+      "example": "He denied the report.",
+      "exampleJa": "彼はその報告を否定しました。",
+      "type": "word"
+    },
+    {
+      "id": "h083",
+      "en": "derive",
+      "ja": "由来する",
+      "example": "The word derives from Latin.",
+      "exampleJa": "その語はラテン語に由来します。",
+      "type": "word"
+    },
+    {
+      "id": "h084",
+      "en": "despite",
+      "ja": "〜にもかかわらず",
+      "example": "Despite the rain, the event continued.",
+      "exampleJa": "雨にもかかわらず、行事は続きました。",
+      "type": "word"
+    },
+    {
+      "id": "h085",
+      "en": "distinguish",
+      "ja": "区別する",
+      "example": "It is hard to distinguish the twins.",
+      "exampleJa": "その双子を見分けるのは難しいです。",
+      "type": "word"
+    },
+    {
+      "id": "h086",
+      "en": "diverse",
+      "ja": "多様な",
+      "example": "The city has a diverse population.",
+      "exampleJa": "その都市には多様な人々が暮らしています。",
+      "type": "word"
+    },
+    {
+      "id": "h087",
+      "en": "domestic",
+      "ja": "国内の、家庭の",
+      "example": "Domestic travel became popular.",
+      "exampleJa": "国内旅行が人気になりました。",
+      "type": "word"
+    },
+    {
+      "id": "h088",
+      "en": "dominant",
+      "ja": "支配的な",
+      "example": "English is dominant in this field.",
+      "exampleJa": "この分野では英語が優勢です。",
+      "type": "word"
+    },
+    {
+      "id": "h089",
+      "en": "economic",
+      "ja": "経済の",
+      "example": "The country faces economic problems.",
+      "exampleJa": "その国は経済問題に直面しています。",
+      "type": "word"
+    },
+    {
+      "id": "h090",
+      "en": "economy",
+      "ja": "経済",
+      "example": "Tourism supports the local economy.",
+      "exampleJa": "観光は地域経済を支えています。",
+      "type": "word"
+    },
+    {
+      "id": "h091",
+      "en": "emerge",
+      "ja": "現れる",
+      "example": "A new pattern emerged.",
+      "exampleJa": "新しい傾向が現れました。",
+      "type": "word"
+    },
+    {
+      "id": "h092",
+      "en": "emphasis",
+      "ja": "強調",
+      "example": "The course places emphasis on speaking.",
+      "exampleJa": "その講座は会話を重視しています。",
+      "type": "word"
+    },
+    {
+      "id": "h093",
+      "en": "enable",
+      "ja": "可能にする",
+      "example": "The app enables users to study offline.",
+      "exampleJa": "そのアプリは利用者がオフラインで学習することを可能にします。",
+      "type": "word"
+    },
+    {
+      "id": "h094",
+      "en": "encounter",
+      "ja": "遭遇する",
+      "example": "We encountered a difficult question.",
+      "exampleJa": "私たちは難しい問題に出会いました。",
+      "type": "word"
+    },
+    {
+      "id": "h095",
+      "en": "engage",
+      "ja": "従事する、関わる",
+      "example": "Students engage in group activities.",
+      "exampleJa": "生徒たちはグループ活動に参加します。",
+      "type": "word"
+    },
+    {
+      "id": "h096",
+      "en": "enhance",
+      "ja": "高める",
+      "example": "The new design enhances safety.",
+      "exampleJa": "新しい設計は安全性を高めます。",
+      "type": "word"
+    },
+    {
+      "id": "h097",
+      "en": "ensure",
+      "ja": "確実にする",
+      "example": "Please ensure that the door is locked.",
+      "exampleJa": "ドアに鍵がかかっていることを確認してください。",
+      "type": "word"
+    },
+    {
+      "id": "h098",
+      "en": "establish",
+      "ja": "設立する",
+      "example": "They established a local museum.",
+      "exampleJa": "彼らは地域の博物館を設立しました。",
+      "type": "word"
+    },
+    {
+      "id": "h099",
+      "en": "evaluate",
+      "ja": "評価する",
+      "example": "We evaluated the results carefully.",
+      "exampleJa": "私たちは結果を注意深く評価しました。",
+      "type": "word"
+    },
+    {
+      "id": "h100",
+      "en": "eventually",
+      "ja": "最終的に",
+      "example": "She eventually found the answer.",
+      "exampleJa": "彼女は最終的に答えを見つけました。",
+      "type": "word"
+    },
+    {
+      "id": "h101",
+      "en": "evolve",
+      "ja": "進化する",
+      "example": "Languages evolve over time.",
+      "exampleJa": "言語は時とともに変化します。",
+      "type": "word"
+    },
+    {
+      "id": "h102",
+      "en": "exceed",
+      "ja": "超える",
+      "example": "The cost may exceed our budget.",
+      "exampleJa": "費用は予算を超えるかもしれません。",
+      "type": "word"
+    },
+    {
+      "id": "h103",
+      "en": "exclude",
+      "ja": "除外する",
+      "example": "The price excludes tax.",
+      "exampleJa": "その価格には税金が含まれていません。",
+      "type": "word"
+    },
+    {
+      "id": "h104",
+      "en": "expand",
+      "ja": "拡大する",
+      "example": "The business plans to expand.",
+      "exampleJa": "その事業は拡大を計画しています。",
+      "type": "word"
+    },
+    {
+      "id": "h105",
+      "en": "explicit",
+      "ja": "明確な",
+      "example": "The instructions are explicit.",
+      "exampleJa": "指示は明確です。",
+      "type": "word"
+    },
+    {
+      "id": "h106",
+      "en": "exposure",
+      "ja": "接すること、露出",
+      "example": "Exposure to different ideas is valuable.",
+      "exampleJa": "さまざまな考えに触れることは価値があります。",
+      "type": "word"
+    },
+    {
+      "id": "h107",
+      "en": "extent",
+      "ja": "程度、範囲",
+      "example": "We do not know the full extent of the damage.",
+      "exampleJa": "被害の全容は分かっていません。",
+      "type": "word"
+    },
+    {
+      "id": "h108",
+      "en": "external",
+      "ja": "外部の",
+      "example": "External factors affected the result.",
+      "exampleJa": "外部要因が結果に影響しました。",
+      "type": "word"
+    },
+    {
+      "id": "h109",
+      "en": "facilitate",
+      "ja": "促進する",
+      "example": "The tool facilitates communication.",
+      "exampleJa": "その道具は意思疎通を促進します。",
+      "type": "word"
+    },
+    {
+      "id": "h110",
+      "en": "factor",
+      "ja": "要因",
+      "example": "Cost is an important factor.",
+      "exampleJa": "費用は重要な要因です。",
+      "type": "word"
+    },
+    {
+      "id": "h111",
+      "en": "financial",
+      "ja": "財政の、金融の",
+      "example": "The school received financial support.",
+      "exampleJa": "学校は資金援助を受けました。",
+      "type": "word"
+    },
+    {
+      "id": "h112",
+      "en": "flexible",
+      "ja": "柔軟な",
+      "example": "We need a flexible schedule.",
+      "exampleJa": "柔軟な予定が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h113",
+      "en": "fundamental",
+      "ja": "基本的な",
+      "example": "Trust is fundamental to teamwork.",
+      "exampleJa": "信頼はチームワークの基本です。",
+      "type": "word"
+    },
+    {
+      "id": "h114",
+      "en": "funding",
+      "ja": "資金提供",
+      "example": "The project needs more funding.",
+      "exampleJa": "その計画にはさらに資金が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h115",
+      "en": "generate",
+      "ja": "生み出す",
+      "example": "The system generates electricity.",
+      "exampleJa": "そのシステムは電気を生み出します。",
+      "type": "word"
+    },
+    {
+      "id": "h116",
+      "en": "impact",
+      "ja": "影響",
+      "example": "The decision had a major impact.",
+      "exampleJa": "その決定は大きな影響を与えました。",
+      "type": "word"
+    },
+    {
+      "id": "h117",
+      "en": "implement",
+      "ja": "実行する",
+      "example": "The school implemented a new program.",
+      "exampleJa": "学校は新しい計画を実行しました。",
+      "type": "word"
+    },
+    {
+      "id": "h118",
+      "en": "implication",
+      "ja": "影響、含意",
+      "example": "We considered the implications of the change.",
+      "exampleJa": "私たちはその変化の影響を考えました。",
+      "type": "word"
+    },
+    {
+      "id": "h119",
+      "en": "imply",
+      "ja": "暗に示す",
+      "example": "His words imply that he agrees.",
+      "exampleJa": "彼の言葉は賛成を暗に示しています。",
+      "type": "word"
+    },
+    {
+      "id": "h120",
+      "en": "incentive",
+      "ja": "動機づけ",
+      "example": "The prize is an incentive to participate.",
+      "exampleJa": "その賞は参加する動機づけになります。",
+      "type": "word"
+    },
+    {
+      "id": "h121",
+      "en": "income",
+      "ja": "収入",
+      "example": "The family has a stable income.",
+      "exampleJa": "その家族には安定した収入があります。",
+      "type": "word"
+    },
+    {
+      "id": "h122",
+      "en": "indicate",
+      "ja": "示す",
+      "example": "The chart indicates a rise in sales.",
+      "exampleJa": "その図は売上の増加を示しています。",
+      "type": "word"
+    },
+    {
+      "id": "h123",
+      "en": "inevitable",
+      "ja": "避けられない",
+      "example": "Some change is inevitable.",
+      "exampleJa": "ある程度の変化は避けられません。",
+      "type": "word"
+    },
+    {
+      "id": "h124",
+      "en": "infrastructure",
+      "ja": "社会基盤",
+      "example": "Good roads are part of infrastructure.",
+      "exampleJa": "よい道路は社会基盤の一部です。",
+      "type": "word"
+    },
+    {
+      "id": "h125",
+      "en": "initial",
+      "ja": "最初の",
+      "example": "The initial plan was simple.",
+      "exampleJa": "最初の計画は簡単でした。",
+      "type": "word"
+    },
+    {
+      "id": "h126",
+      "en": "initiative",
+      "ja": "主導権、自発性",
+      "example": "She took the initiative in the project.",
+      "exampleJa": "彼女はその計画で率先して行動しました。",
+      "type": "word"
+    },
+    {
+      "id": "h127",
+      "en": "innovation",
+      "ja": "革新",
+      "example": "Innovation can improve daily life.",
+      "exampleJa": "革新は日常生活を改善できます。",
+      "type": "word"
+    },
+    {
+      "id": "h128",
+      "en": "insight",
+      "ja": "洞察",
+      "example": "The book offers insight into history.",
+      "exampleJa": "その本は歴史への洞察を与えてくれます。",
+      "type": "word"
+    },
+    {
+      "id": "h129",
+      "en": "instance",
+      "ja": "例",
+      "example": "For instance, consider this case.",
+      "exampleJa": "例えば、この事例を考えてください。",
+      "type": "word"
+    },
+    {
+      "id": "h130",
+      "en": "institution",
+      "ja": "機関、制度",
+      "example": "The institution supports research.",
+      "exampleJa": "その機関は研究を支援しています。",
+      "type": "word"
+    },
+    {
+      "id": "h131",
+      "en": "integrate",
+      "ja": "統合する",
+      "example": "The program integrates art and science.",
+      "exampleJa": "その計画は芸術と科学を統合しています。",
+      "type": "word"
+    },
+    {
+      "id": "h132",
+      "en": "interpret",
+      "ja": "解釈する",
+      "example": "How do you interpret the poem?",
+      "exampleJa": "その詩をどのように解釈しますか。",
+      "type": "word"
+    },
+    {
+      "id": "h133",
+      "en": "investigate",
+      "ja": "調査する",
+      "example": "The team investigated the cause.",
+      "exampleJa": "チームは原因を調査しました。",
+      "type": "word"
+    },
+    {
+      "id": "h134",
+      "en": "investment",
+      "ja": "投資",
+      "example": "Education is an investment in the future.",
+      "exampleJa": "教育は未来への投資です。",
+      "type": "word"
+    },
+    {
+      "id": "h135",
+      "en": "justify",
+      "ja": "正当化する",
+      "example": "Can you justify your decision?",
+      "exampleJa": "自分の決定を正当化できますか。",
+      "type": "word"
+    },
+    {
+      "id": "h136",
+      "en": "labor",
+      "ja": "労働",
+      "example": "The project requires a lot of labor.",
+      "exampleJa": "その計画には多くの労働力が必要です。",
+      "type": "word"
+    },
+    {
+      "id": "h137",
+      "en": "legislation",
+      "ja": "法律、立法",
+      "example": "New legislation was introduced.",
+      "exampleJa": "新しい法律が導入されました。",
+      "type": "word"
+    },
+    {
+      "id": "h138",
+      "en": "liberal",
+      "ja": "自由主義の、寛大な",
+      "example": "The school has a liberal policy.",
+      "exampleJa": "その学校には自由な方針があります。",
+      "type": "word"
+    },
+    {
+      "id": "h139",
+      "en": "link",
+      "ja": "関連づける",
+      "example": "The study links sleep and memory.",
+      "exampleJa": "その研究は睡眠と記憶を関連づけています。",
+      "type": "word"
+    },
+    {
+      "id": "h140",
+      "en": "logic",
+      "ja": "論理",
+      "example": "Your argument follows clear logic.",
+      "exampleJa": "あなたの議論は明確な論理に従っています。",
+      "type": "word"
+    },
+    {
+      "id": "h141",
+      "en": "mechanism",
+      "ja": "仕組み",
+      "example": "Scientists studied the mechanism.",
+      "exampleJa": "科学者たちはその仕組みを研究しました。",
+      "type": "word"
+    },
+    {
+      "id": "h142",
+      "en": "minority",
+      "ja": "少数派",
+      "example": "The group represents a minority.",
+      "exampleJa": "その集団は少数派を代表しています。",
+      "type": "word"
+    },
+    {
+      "id": "h143",
+      "en": "modify",
+      "ja": "修正する",
+      "example": "We modified the design.",
+      "exampleJa": "私たちは設計を修正しました。",
+      "type": "word"
+    },
+    {
+      "id": "h144",
+      "en": "monitor",
+      "ja": "監視する、確認する",
+      "example": "Teachers monitor students' progress.",
+      "exampleJa": "教師は生徒の進歩を確認します。",
+      "type": "word"
+    },
+    {
+      "id": "h145",
+      "en": "motivate",
+      "ja": "動機づける",
+      "example": "The story motivated me to study.",
+      "exampleJa": "その話は私の勉強への意欲を高めました。",
+      "type": "word"
+    },
+    {
+      "id": "h146",
+      "en": "negotiation",
+      "ja": "交渉",
+      "example": "The negotiation took several days.",
+      "exampleJa": "交渉には数日かかりました。",
+      "type": "word"
+    },
+    {
+      "id": "h147",
+      "en": "obtain",
+      "ja": "得る",
+      "example": "You can obtain information online.",
+      "exampleJa": "オンラインで情報を得られます。",
+      "type": "word"
+    },
+    {
+      "id": "h148",
+      "en": "occur",
+      "ja": "起こる",
+      "example": "The event occurs every year.",
+      "exampleJa": "その行事は毎年行われます。",
+      "type": "word"
+    },
+    {
+      "id": "h149",
+      "en": "overall",
+      "ja": "全体的な",
+      "example": "The overall result was positive.",
+      "exampleJa": "全体的な結果は前向きでした。",
+      "type": "word"
+    },
+    {
+      "id": "h150",
+      "en": "participate",
+      "ja": "参加する",
+      "example": "Many students participated in the event.",
+      "exampleJa": "多くの生徒がその行事に参加しました。",
+      "type": "word"
+    },
+    {
+      "id": "h151",
+      "en": "according to",
+      "ja": "〜によると",
+      "example": "According to the report, sales increased.",
+      "exampleJa": "報告によると、売上が増加しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h152",
+      "en": "account for",
+      "ja": "〜を占める、説明する",
+      "example": "Online sales account for half of the total.",
+      "exampleJa": "オンライン販売は全体の半分を占めます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h153",
+      "en": "after all",
+      "ja": "結局、やはり",
+      "example": "After all, we are on the same team.",
+      "exampleJa": "結局、私たちは同じチームです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h154",
+      "en": "all at once",
+      "ja": "一度に",
+      "example": "Do not try to do everything all at once.",
+      "exampleJa": "すべてを一度にやろうとしないでください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h155",
+      "en": "as a result",
+      "ja": "その結果",
+      "example": "He practiced daily; as a result, he improved.",
+      "exampleJa": "彼は毎日練習し、その結果上達しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h156",
+      "en": "as far as",
+      "ja": "〜する限りでは",
+      "example": "As far as I know, the store is open.",
+      "exampleJa": "私の知る限り、その店は開いています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h157",
+      "en": "as long as",
+      "ja": "〜する限り、〜ならば",
+      "example": "You can stay as long as you are quiet.",
+      "exampleJa": "静かにしているなら、いてもかまいません。",
+      "type": "phrase"
+    },
+    {
+      "id": "h158",
+      "en": "as soon as",
+      "ja": "〜するとすぐに",
+      "example": "Call me as soon as you arrive.",
+      "exampleJa": "着いたらすぐに電話してください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h159",
+      "en": "at first",
+      "ja": "最初は",
+      "example": "At first, the task seemed difficult.",
+      "exampleJa": "最初はその課題は難しそうでした。",
+      "type": "phrase"
+    },
+    {
+      "id": "h160",
+      "en": "at least",
+      "ja": "少なくとも",
+      "example": "You should read at least ten pages.",
+      "exampleJa": "少なくとも10ページ読むべきです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h161",
+      "en": "at once",
+      "ja": "すぐに",
+      "example": "Please come here at once.",
+      "exampleJa": "すぐにここへ来てください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h162",
+      "en": "because of",
+      "ja": "〜が原因で",
+      "example": "The game was canceled because of rain.",
+      "exampleJa": "雨のため試合は中止されました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h163",
+      "en": "belong to",
+      "ja": "〜に属する、〜のものである",
+      "example": "This key belongs to my father.",
+      "exampleJa": "この鍵は父のものです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h164",
+      "en": "break down",
+      "ja": "故障する、分解する",
+      "example": "Our car broke down on the way.",
+      "exampleJa": "途中で車が故障しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h165",
+      "en": "bring about",
+      "ja": "引き起こす",
+      "example": "The new rule brought about a change.",
+      "exampleJa": "新しい規則が変化を引き起こしました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h166",
+      "en": "bring up",
+      "ja": "話題に出す、育てる",
+      "example": "She brought up an interesting question.",
+      "exampleJa": "彼女は興味深い質問を持ち出しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h167",
+      "en": "call for",
+      "ja": "必要とする、要求する",
+      "example": "The situation calls for careful action.",
+      "exampleJa": "その状況では慎重な行動が必要です。",
+      "type": "phrase"
+    },
+    {
+      "id": "h168",
+      "en": "call off",
+      "ja": "中止する",
+      "example": "They called off the match.",
+      "exampleJa": "彼らは試合を中止しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h169",
+      "en": "carry out",
+      "ja": "実行する",
+      "example": "The students carried out an experiment.",
+      "exampleJa": "生徒たちは実験を行いました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h170",
+      "en": "catch up with",
+      "ja": "〜に追いつく",
+      "example": "I ran to catch up with my friends.",
+      "exampleJa": "友達に追いつくために走りました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h171",
+      "en": "come across",
+      "ja": "偶然出会う、見つける",
+      "example": "I came across an old photo.",
+      "exampleJa": "古い写真を偶然見つけました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h172",
+      "en": "come from",
+      "ja": "〜出身である、〜に由来する",
+      "example": "This word comes from Greek.",
+      "exampleJa": "この語はギリシャ語に由来します。",
+      "type": "phrase"
+    },
+    {
+      "id": "h173",
+      "en": "come up with",
+      "ja": "思いつく",
+      "example": "We came up with a new idea.",
+      "exampleJa": "私たちは新しい考えを思いつきました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h174",
+      "en": "compared with",
+      "ja": "〜と比べると",
+      "example": "Compared with last year, sales are higher.",
+      "exampleJa": "昨年と比べると売上は高いです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h175",
+      "en": "depend on",
+      "ja": "〜に頼る、〜次第である",
+      "example": "The result depends on your effort.",
+      "exampleJa": "結果はあなたの努力次第です。",
+      "type": "phrase"
+    },
+    {
+      "id": "h176",
+      "en": "due to",
+      "ja": "〜が原因で",
+      "example": "The delay was due to heavy snow.",
+      "exampleJa": "遅れは大雪が原因でした。",
+      "type": "phrase"
+    },
+    {
+      "id": "h177",
+      "en": "each other",
+      "ja": "お互い",
+      "example": "We helped each other.",
+      "exampleJa": "私たちはお互いに助け合いました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h178",
+      "en": "even if",
+      "ja": "たとえ〜でも",
+      "example": "I will go even if it rains.",
+      "exampleJa": "たとえ雨でも行きます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h179",
+      "en": "even though",
+      "ja": "〜だけれども",
+      "example": "Even though he was tired, he kept working.",
+      "exampleJa": "彼は疲れていたけれど仕事を続けました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h180",
+      "en": "find out",
+      "ja": " выяснить",
+      "example": "I found out the truth.",
+      "exampleJa": "私は真実を知りました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h181",
+      "en": "for example",
+      "ja": "例えば",
+      "example": "Some animals, for example dolphins, are very social.",
+      "exampleJa": "例えばイルカなど、社交的な動物もいます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h182",
+      "en": "for instance",
+      "ja": "例えば",
+      "example": "For instance, we can use solar power.",
+      "exampleJa": "例えば、太陽光発電を使えます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h183",
+      "en": "for the first time",
+      "ja": "初めて",
+      "example": "I visited Hokkaido for the first time.",
+      "exampleJa": "初めて北海道を訪れました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h184",
+      "en": "get along with",
+      "ja": "〜とうまくやっていく",
+      "example": "She gets along with her classmates.",
+      "exampleJa": "彼女はクラスメートとうまくやっています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h185",
+      "en": "get away from",
+      "ja": "〜から離れる",
+      "example": "We need to get away from the noise.",
+      "exampleJa": "私たちは騒音から離れる必要があります。",
+      "type": "phrase"
+    },
+    {
+      "id": "h186",
+      "en": "get in touch with",
+      "ja": "〜と連絡を取る",
+      "example": "I got in touch with my old teacher.",
+      "exampleJa": "昔の先生と連絡を取りました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h187",
+      "en": "get rid of",
+      "ja": "取り除く",
+      "example": "We should get rid of unnecessary files.",
+      "exampleJa": "不要なファイルを取り除くべきです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h188",
+      "en": "give up",
+      "ja": "あきらめる",
+      "example": "Do not give up on your goal.",
+      "exampleJa": "目標をあきらめないでください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h189",
+      "en": "go ahead",
+      "ja": "先に進む、どうぞ",
+      "example": "You can go ahead with the plan.",
+      "exampleJa": "その計画を進めてよいです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h190",
+      "en": "go through",
+      "ja": "経験する、通り抜ける",
+      "example": "She went through a difficult time.",
+      "exampleJa": "彼女は困難な時期を経験しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h191",
+      "en": "had better",
+      "ja": "〜したほうがよい",
+      "example": "You had better check the date.",
+      "exampleJa": "日付を確認したほうがよいです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h192",
+      "en": "in addition to",
+      "ja": "〜に加えて",
+      "example": "In addition to English, he studies French.",
+      "exampleJa": "英語に加えて、彼はフランス語を学んでいます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h193",
+      "en": "in advance",
+      "ja": "前もって",
+      "example": "Please book your seat in advance.",
+      "exampleJa": "前もって席を予約してください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h194",
+      "en": "in charge of",
+      "ja": "〜を担当して",
+      "example": "She is in charge of the project.",
+      "exampleJa": "彼女はその計画を担当しています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h195",
+      "en": "in common",
+      "ja": "共通して",
+      "example": "We have a lot in common.",
+      "exampleJa": "私たちには共通点がたくさんあります。",
+      "type": "phrase"
+    },
+    {
+      "id": "h196",
+      "en": "in fact",
+      "ja": "実際は",
+      "example": "In fact, the answer was simple.",
+      "exampleJa": "実際、答えは簡単でした。",
+      "type": "phrase"
+    },
+    {
+      "id": "h197",
+      "en": "in order to",
+      "ja": "〜するために",
+      "example": "I study hard in order to pass the test.",
+      "exampleJa": "試験に合格するために一生懸命勉強します。",
+      "type": "phrase"
+    },
+    {
+      "id": "h198",
+      "en": "in other words",
+      "ja": "言い換えれば",
+      "example": "In other words, we need more time.",
+      "exampleJa": "言い換えれば、もっと時間が必要です。",
+      "type": "phrase"
+    },
+    {
+      "id": "h199",
+      "en": "in particular",
+      "ja": "特に",
+      "example": "I enjoy science, in particular biology.",
+      "exampleJa": "私は科学、特に生物学が好きです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h200",
+      "en": "in spite of",
+      "ja": "〜にもかかわらず",
+      "example": "In spite of the rain, they played.",
+      "exampleJa": "雨にもかかわらず、彼らは遊びました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h201",
+      "en": "instead of",
+      "ja": "〜の代わりに",
+      "example": "Use a bag instead of plastic wrap.",
+      "exampleJa": "ラップの代わりに袋を使ってください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h202",
+      "en": "keep in mind",
+      "ja": "心に留めておく",
+      "example": "Keep in mind that plans may change.",
+      "exampleJa": "予定が変わることがあると覚えておいてください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h203",
+      "en": "look after",
+      "ja": "世話をする",
+      "example": "He looks after his younger brother.",
+      "exampleJa": "彼は弟の世話をします。",
+      "type": "phrase"
+    },
+    {
+      "id": "h204",
+      "en": "look for",
+      "ja": "探す",
+      "example": "I am looking for my notebook.",
+      "exampleJa": "ノートを探しています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h205",
+      "en": "look forward to",
+      "ja": "〜を楽しみに待つ",
+      "example": "I look forward to seeing you.",
+      "exampleJa": "お会いするのを楽しみにしています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h206",
+      "en": "look into",
+      "ja": "調査する",
+      "example": "The school will look into the problem.",
+      "exampleJa": "学校はその問題を調査します。",
+      "type": "phrase"
+    },
+    {
+      "id": "h207",
+      "en": "look up",
+      "ja": "調べる",
+      "example": "Look up the word in a dictionary.",
+      "exampleJa": "辞書でその単語を調べてください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h208",
+      "en": "make a difference",
+      "ja": "違いを生む、影響を与える",
+      "example": "Small actions can make a difference.",
+      "exampleJa": "小さな行動が違いを生むことがあります。",
+      "type": "phrase"
+    },
+    {
+      "id": "h209",
+      "en": "make a decision",
+      "ja": "決定する",
+      "example": "We need to make a decision today.",
+      "exampleJa": "今日決定する必要があります。",
+      "type": "phrase"
+    },
+    {
+      "id": "h210",
+      "en": "make sure",
+      "ja": "確かめる",
+      "example": "Make sure that you lock the door.",
+      "exampleJa": "ドアに鍵をかけたか確かめてください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h211",
+      "en": "make use of",
+      "ja": "〜を利用する",
+      "example": "We should make use of local resources.",
+      "exampleJa": "地域の資源を利用すべきです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h212",
+      "en": "no longer",
+      "ja": "もはや〜ない",
+      "example": "He no longer lives here.",
+      "exampleJa": "彼はもうここに住んでいません。",
+      "type": "phrase"
+    },
+    {
+      "id": "h213",
+      "en": "not only A but also B",
+      "ja": "AだけでなくBも",
+      "example": "She speaks not only English but also Spanish.",
+      "exampleJa": "彼女は英語だけでなくスペイン語も話します。",
+      "type": "phrase"
+    },
+    {
+      "id": "h214",
+      "en": "on behalf of",
+      "ja": "〜を代表して",
+      "example": "I spoke on behalf of the group.",
+      "exampleJa": "私はそのグループを代表して話しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h215",
+      "en": "on the other hand",
+      "ja": "一方で",
+      "example": "The plan is cheap; on the other hand, it takes time.",
+      "exampleJa": "その計画は安い一方、時間がかかります。",
+      "type": "phrase"
+    },
+    {
+      "id": "h216",
+      "en": "once in a while",
+      "ja": "時々",
+      "example": "We eat out once in a while.",
+      "exampleJa": "私たちは時々外食します。",
+      "type": "phrase"
+    },
+    {
+      "id": "h217",
+      "en": "one another",
+      "ja": "お互い",
+      "example": "The students learned from one another.",
+      "exampleJa": "生徒たちはお互いから学びました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h218",
+      "en": "pay attention to",
+      "ja": "〜に注意を払う",
+      "example": "Pay attention to the speaker.",
+      "exampleJa": "話し手に注意を払ってください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h219",
+      "en": "pick up",
+      "ja": "拾う、迎えに行く",
+      "example": "I will pick you up at the station.",
+      "exampleJa": "駅まで迎えに行きます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h220",
+      "en": "point out",
+      "ja": "指摘する",
+      "example": "The teacher pointed out my mistake.",
+      "exampleJa": "先生は私の間違いを指摘しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h221",
+      "en": "put off",
+      "ja": "延期する",
+      "example": "We put off the meeting until Friday.",
+      "exampleJa": "会議を金曜日まで延期しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h222",
+      "en": "put on",
+      "ja": "身につける",
+      "example": "Put on your coat before going out.",
+      "exampleJa": "出かける前にコートを着てください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h223",
+      "en": "put up with",
+      "ja": "〜を我慢する",
+      "example": "I cannot put up with the noise.",
+      "exampleJa": "その騒音には我慢できません。",
+      "type": "phrase"
+    },
+    {
+      "id": "h224",
+      "en": "rather than",
+      "ja": "〜よりむしろ",
+      "example": "I prefer walking rather than driving.",
+      "exampleJa": "車を運転するより歩くほうが好きです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h225",
+      "en": "refer to",
+      "ja": "言及する、参照する",
+      "example": "The article refers to a recent study.",
+      "exampleJa": "その記事は最近の研究に言及しています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h226",
+      "en": "rely on",
+      "ja": "〜に頼る",
+      "example": "You can rely on your team.",
+      "exampleJa": "チームを頼りにしてよいです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h227",
+      "en": "result in",
+      "ja": "〜という結果になる",
+      "example": "The change resulted in better service.",
+      "exampleJa": "その変化によってサービスが向上しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h228",
+      "en": "run out of",
+      "ja": "〜を使い果たす",
+      "example": "We ran out of paper.",
+      "exampleJa": "紙を使い果たしました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h229",
+      "en": "set up",
+      "ja": "設立する、準備する",
+      "example": "They set up a new organization.",
+      "exampleJa": "彼らは新しい組織を設立しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h230",
+      "en": "so far",
+      "ja": "今のところ",
+      "example": "So far, everything is going well.",
+      "exampleJa": "今のところ、すべて順調です。",
+      "type": "phrase"
+    },
+    {
+      "id": "h231",
+      "en": "take advantage of",
+      "ja": "〜を活用する",
+      "example": "Take advantage of this opportunity.",
+      "exampleJa": "この機会を活用してください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h232",
+      "en": "take care of",
+      "ja": "世話をする",
+      "example": "She takes care of the plants.",
+      "exampleJa": "彼女は植物の世話をします。",
+      "type": "phrase"
+    },
+    {
+      "id": "h233",
+      "en": "take part in",
+      "ja": "〜に参加する",
+      "example": "I took part in the speech contest.",
+      "exampleJa": "スピーチコンテストに参加しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h234",
+      "en": "take place",
+      "ja": "行われる",
+      "example": "The festival takes place in May.",
+      "exampleJa": "その祭りは5月に行われます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h235",
+      "en": "take turns",
+      "ja": "交代でする",
+      "example": "We take turns cleaning the room.",
+      "exampleJa": "私たちは交代で部屋を掃除します。",
+      "type": "phrase"
+    },
+    {
+      "id": "h236",
+      "en": "thanks to",
+      "ja": "〜のおかげで",
+      "example": "Thanks to your help, I finished early.",
+      "exampleJa": "あなたのおかげで早く終わりました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h237",
+      "en": "the number of",
+      "ja": "〜の数",
+      "example": "The number of visitors is increasing.",
+      "exampleJa": "訪問者の数が増えています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h238",
+      "en": "there is no doubt that",
+      "ja": "〜は間違いない",
+      "example": "There is no doubt that practice helps.",
+      "exampleJa": "練習が役立つことは間違いありません。",
+      "type": "phrase"
+    },
+    {
+      "id": "h239",
+      "en": "to some extent",
+      "ja": "ある程度",
+      "example": "I agree with you to some extent.",
+      "exampleJa": "ある程度あなたに賛成です。",
+      "type": "phrase"
+    },
+    {
+      "id": "h240",
+      "en": "turn down",
+      "ja": "断る、音量を下げる",
+      "example": "She turned down the invitation.",
+      "exampleJa": "彼女は招待を断りました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h241",
+      "en": "turn out",
+      "ja": "〜だと分かる",
+      "example": "The story turned out to be true.",
+      "exampleJa": "その話は本当だと分かりました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h242",
+      "en": "turn to",
+      "ja": "〜に頼る、向かう",
+      "example": "She turned to her teacher for advice.",
+      "exampleJa": "彼女は助言を求めて先生に頼りました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h243",
+      "en": "up to",
+      "ja": "〜次第で、最大〜まで",
+      "example": "The choice is up to you.",
+      "exampleJa": "選択はあなた次第です。",
+      "type": "phrase"
+    },
+    {
+      "id": "h244",
+      "en": "used to",
+      "ja": "以前はよく〜した",
+      "example": "I used to play tennis after school.",
+      "exampleJa": "以前は放課後によくテニスをしました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h245",
+      "en": "what is more",
+      "ja": "さらに",
+      "example": "What is more, the service is free.",
+      "exampleJa": "さらに、そのサービスは無料です。",
+      "type": "phrase"
+    },
+    {
+      "id": "h246",
+      "en": "with regard to",
+      "ja": "〜に関して",
+      "example": "We have a question with regard to the schedule.",
+      "exampleJa": "予定に関して質問があります。",
+      "type": "phrase"
+    },
+    {
+      "id": "h247",
+      "en": "a great deal of",
+      "ja": "大量の",
+      "example": "A great deal of work remains.",
+      "exampleJa": "大量の仕事が残っています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h248",
+      "en": "a number of",
+      "ja": "多くの",
+      "example": "A number of students joined the club.",
+      "exampleJa": "多くの生徒がその部に入りました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h249",
+      "en": "above all",
+      "ja": "何よりも",
+      "example": "Above all, safety comes first.",
+      "exampleJa": "何よりも安全が第一です。",
+      "type": "phrase"
+    },
+    {
+      "id": "h250",
+      "en": "ahead of",
+      "ja": "〜より前に",
+      "example": "She arrived ahead of schedule.",
+      "exampleJa": "彼女は予定より早く到着しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h251",
+      "en": "apart from",
+      "ja": "〜を除いて",
+      "example": "Apart from English, he studies math.",
+      "exampleJa": "英語のほかに、彼は数学を学んでいます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h252",
+      "en": "as a matter of fact",
+      "ja": "実のところ",
+      "example": "As a matter of fact, I have met her before.",
+      "exampleJa": "実のところ、以前彼女に会ったことがあります。",
+      "type": "phrase"
+    },
+    {
+      "id": "h253",
+      "en": "as a whole",
+      "ja": "全体として",
+      "example": "The plan is good as a whole.",
+      "exampleJa": "全体としてその計画はよいです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h254",
+      "en": "at the same time",
+      "ja": "同時に",
+      "example": "We cannot do both at the same time.",
+      "exampleJa": "両方を同時に行うことはできません。",
+      "type": "phrase"
+    },
+    {
+      "id": "h255",
+      "en": "by accident",
+      "ja": "偶然に",
+      "example": "I found the letter by accident.",
+      "exampleJa": "偶然その手紙を見つけました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h256",
+      "en": "by all means",
+      "ja": "ぜひ",
+      "example": "By all means, join us.",
+      "exampleJa": "ぜひ参加してください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h257",
+      "en": "by means of",
+      "ja": "〜によって",
+      "example": "The message was sent by means of radio.",
+      "exampleJa": "そのメッセージは無線によって送られました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h258",
+      "en": "by the way",
+      "ja": "ところで",
+      "example": "By the way, how is your project?",
+      "exampleJa": "ところで、計画はどうですか。",
+      "type": "phrase"
+    },
+    {
+      "id": "h259",
+      "en": "for a while",
+      "ja": "しばらくの間",
+      "example": "Please wait here for a while.",
+      "exampleJa": "しばらくここで待ってください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h260",
+      "en": "for sure",
+      "ja": "確かに",
+      "example": "I know for sure that she is kind.",
+      "exampleJa": "彼女が親切なのは確かです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h261",
+      "en": "from time to time",
+      "ja": "時々",
+      "example": "We meet from time to time.",
+      "exampleJa": "私たちは時々会います。",
+      "type": "phrase"
+    },
+    {
+      "id": "h262",
+      "en": "in a sense",
+      "ja": "ある意味では",
+      "example": "In a sense, both answers are correct.",
+      "exampleJa": "ある意味では、両方の答えが正しいです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h263",
+      "en": "in case of",
+      "ja": "〜の場合には",
+      "example": "In case of fire, use this exit.",
+      "exampleJa": "火事の場合はこの出口を使ってください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h264",
+      "en": "in detail",
+      "ja": "詳しく",
+      "example": "Please explain the plan in detail.",
+      "exampleJa": "その計画を詳しく説明してください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h265",
+      "en": "in general",
+      "ja": "一般に",
+      "example": "In general, people need sleep.",
+      "exampleJa": "一般に、人は睡眠を必要とします。",
+      "type": "phrase"
+    },
+    {
+      "id": "h266",
+      "en": "in need",
+      "ja": "困っている",
+      "example": "The organization helps people in need.",
+      "exampleJa": "その団体は困っている人々を助けます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h267",
+      "en": "in public",
+      "ja": "人前で",
+      "example": "He feels nervous speaking in public.",
+      "exampleJa": "彼は人前で話すと緊張します。",
+      "type": "phrase"
+    },
+    {
+      "id": "h268",
+      "en": "in the long run",
+      "ja": "長い目で見れば",
+      "example": "It will save money in the long run.",
+      "exampleJa": "長い目で見ればお金の節約になります。",
+      "type": "phrase"
+    },
+    {
+      "id": "h269",
+      "en": "in the meantime",
+      "ja": "その間に",
+      "example": "I will prepare dinner; in the meantime, rest.",
+      "exampleJa": "夕食を準備するので、その間休んでください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h270",
+      "en": "in the middle of",
+      "ja": "〜の最中に",
+      "example": "I called her in the middle of the meeting.",
+      "exampleJa": "会議の最中に彼女に電話しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h271",
+      "en": "in time",
+      "ja": "間に合って",
+      "example": "We arrived in time for the train.",
+      "exampleJa": "私たちは電車に間に合いました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h272",
+      "en": "instead of doing",
+      "ja": "〜する代わりに",
+      "example": "Instead of driving, we took the train.",
+      "exampleJa": "車で行く代わりに電車に乗りました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h273",
+      "en": "keep up with",
+      "ja": "〜についていく",
+      "example": "It is hard to keep up with the changes.",
+      "exampleJa": "その変化についていくのは大変です。",
+      "type": "phrase"
+    },
+    {
+      "id": "h274",
+      "en": "leave out",
+      "ja": "省く",
+      "example": "Do not leave out important information.",
+      "exampleJa": "重要な情報を省かないでください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h275",
+      "en": "let alone",
+      "ja": "〜は言うまでもなく",
+      "example": "He cannot speak French, let alone German.",
+      "exampleJa": "彼はドイツ語は言うまでもなく、フランス語も話せません。",
+      "type": "phrase"
+    },
+    {
+      "id": "h276",
+      "en": "make up for",
+      "ja": "埋め合わせる",
+      "example": "I will make up for the lost time.",
+      "exampleJa": "失った時間を埋め合わせます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h277",
+      "en": "on average",
+      "ja": "平均して",
+      "example": "On average, people sleep seven hours.",
+      "exampleJa": "平均して、人は7時間眠ります。",
+      "type": "phrase"
+    },
+    {
+      "id": "h278",
+      "en": "on purpose",
+      "ja": "わざと",
+      "example": "I did not break it on purpose.",
+      "exampleJa": "わざと壊したのではありません。",
+      "type": "phrase"
+    },
+    {
+      "id": "h279",
+      "en": "out of date",
+      "ja": "時代遅れの",
+      "example": "This information is out of date.",
+      "exampleJa": "この情報は古くなっています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h280",
+      "en": "regardless of",
+      "ja": "〜に関係なく",
+      "example": "Everyone can join regardless of age.",
+      "exampleJa": "年齢に関係なく誰でも参加できます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h281",
+      "en": "so that",
+      "ja": "〜するように",
+      "example": "Speak clearly so that everyone can hear.",
+      "exampleJa": "皆に聞こえるようにはっきり話してください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h282",
+      "en": "such as",
+      "ja": "〜のような",
+      "example": "I enjoy sports such as tennis.",
+      "exampleJa": "テニスのようなスポーツが好きです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h283",
+      "en": "the moment",
+      "ja": "〜するとすぐに",
+      "example": "The moment I saw her, I recognized her.",
+      "exampleJa": "彼女を見た瞬間、彼女だと分かりました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h284",
+      "en": "to begin with",
+      "ja": "まず第一に",
+      "example": "To begin with, we need a clear goal.",
+      "exampleJa": "まず第一に、明確な目標が必要です。",
+      "type": "phrase"
+    },
+    {
+      "id": "h285",
+      "en": "under control",
+      "ja": "管理されて",
+      "example": "The situation is now under control.",
+      "exampleJa": "状況は今、管理されています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h286",
+      "en": "upside down",
+      "ja": "逆さまに",
+      "example": "The picture is upside down.",
+      "exampleJa": "その絵は逆さまです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h287",
+      "en": "be responsible for",
+      "ja": "〜に責任がある",
+      "example": "We are responsible for keeping the room clean.",
+      "exampleJa": "私たちには部屋をきれいに保つ責任があります。",
+      "type": "phrase"
+    },
+    {
+      "id": "h288",
+      "en": "be likely to",
+      "ja": "〜しそうである",
+      "example": "The train is likely to be late.",
+      "exampleJa": "電車は遅れそうです。",
+      "type": "phrase"
+    },
+    {
+      "id": "h289",
+      "en": "be supposed to",
+      "ja": "〜することになっている",
+      "example": "We are supposed to meet at noon.",
+      "exampleJa": "私たちは正午に会うことになっています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h290",
+      "en": "be willing to",
+      "ja": "進んで〜する",
+      "example": "She is willing to help us.",
+      "exampleJa": "彼女は進んで私たちを助けてくれます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h291",
+      "en": "come true",
+      "ja": "実現する",
+      "example": "I hope your dream comes true.",
+      "exampleJa": "あなたの夢が実現するといいですね。",
+      "type": "phrase"
+    },
+    {
+      "id": "h292",
+      "en": "do one's best",
+      "ja": "最善を尽くす",
+      "example": "I will do my best in the contest.",
+      "exampleJa": "コンテストで最善を尽くします。",
+      "type": "phrase"
+    },
+    {
+      "id": "h293",
+      "en": "feel free to",
+      "ja": "遠慮なく〜する",
+      "example": "Feel free to ask questions.",
+      "exampleJa": "遠慮なく質問してください。",
+      "type": "phrase"
+    },
+    {
+      "id": "h294",
+      "en": "have difficulty doing",
+      "ja": "〜するのに苦労する",
+      "example": "He has difficulty understanding the rule.",
+      "exampleJa": "彼はその規則を理解するのに苦労しています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h295",
+      "en": "have an effect on",
+      "ja": "〜に影響を与える",
+      "example": "Sleep has an effect on memory.",
+      "exampleJa": "睡眠は記憶に影響を与えます。",
+      "type": "phrase"
+    },
+    {
+      "id": "h296",
+      "en": "make a contribution to",
+      "ja": "〜に貢献する",
+      "example": "The group made a contribution to the town.",
+      "exampleJa": "その団体は町に貢献しました。",
+      "type": "phrase"
+    },
+    {
+      "id": "h297",
+      "en": "make progress",
+      "ja": "進歩する",
+      "example": "She is making progress in English.",
+      "exampleJa": "彼女は英語が上達しています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h298",
+      "en": "take into account",
+      "ja": "〜を考慮に入れる",
+      "example": "We must take the cost into account.",
+      "exampleJa": "費用を考慮に入れなければなりません。",
+      "type": "phrase"
+    },
+    {
+      "id": "h299",
+      "en": "be familiar with",
+      "ja": "〜をよく知っている",
+      "example": "I am familiar with this area.",
+      "exampleJa": "私はこの地域をよく知っています。",
+      "type": "phrase"
+    },
+    {
+      "id": "h300",
+      "en": "be based on",
+      "ja": "〜に基づいている",
+      "example": "The movie is based on a true story.",
+      "exampleJa": "その映画は実話に基づいています。",
+      "type": "phrase"
+    }
+  ]
+}

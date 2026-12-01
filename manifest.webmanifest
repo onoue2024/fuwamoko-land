@@ -1,0 +1,10 @@
+{
+  "name": "ふわもこランド",
+  "short_name": "ふわもこ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#151b45",
+  "theme_color": "#151b45",
+  "lang": "ja",
+  "icons": []
+}

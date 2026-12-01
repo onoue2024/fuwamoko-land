@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#151b45"><meta name="description" content="英単語を学びながら、ひよこのもこを育てる学習ゲーム">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>ふわもこランド</title>
+</head>
+<body>
+<div id="app">
+<header class="top"><div class="brand">✦ ふわもこランド ✦</div><div class="topright"><span id="level">Lv.1</span><span id="exp">0 EXP</span><button id="soundToggle" class="tiny">♪ ON</button></div></header>
+<main>
+<section id="home" class="panel">
+  <div class="island">✦ <span>ふわもこランド</span> ✦</div>
+  <div id="mokoHome" class="moko big" aria-label="もこ">🐥</div>
+  <h1>もこといっしょに英語を学ぼう！</h1>
+  <p class="muted">毎日の学習で、もこが少しずつ成長するよ。</p>
+  <div class="menu">
+    <button id="newGame" class="primary">はじめから</button>
+    <button id="continueGame">つづきから</button>
+    <button id="reviewOpen">復習</button>
+    <button id="settingsOpen">設定</button>
+  </div>
+  <p id="saveNote" class="small muted">学習記録はこの端末に保存されます。</p>
+</section>
+<section id="course" class="panel hidden">
+  <h2>コースを選んでね</h2>
+  <button class="courseChoice" data-course="middle"><b>中学生コース</b><small>200語</small></button>
+  <button class="courseChoice" data-course="high"><b>高校生コース</b><small>300語・熟語を含む</small></button>
+  <button id="courseBack" class="subtle">戻る</button>
+</section>
+<section id="quiz" class="panel hidden">
+  <div class="quizhead"><span id="courseLabel">中学生コース</span><span id="setProgress">1 / 5</span></div>
+  <div class="progress"><i id="progressBar"></i></div>
+  <div class="moko" id="mokoQuiz">🐥</div>
+  <div class="questionbox"><div class="tag">この英語の意味は？</div><h2 id="question">apple</h2><button id="speakWord" class="sound">🔊 発音</button></div>
+  <div id="choices" class="choices"></div>
+  <div id="feedback" class="feedback hidden"></div>
+  <div id="explanation" class="explanation hidden"></div>
+  <button id="nextQuestion" class="primary hidden">次の問題へ</button>
+  <div id="setFooter" class="small muted">5問ずつ学習するよ</div>
+</section>
+<section id="result" class="panel hidden">
+  <div class="moko">🐥</div><h2>5問おつかれさま！</h2>
+  <p id="resultScore"></p><div id="wrongSummary"></div>
+  <button id="nextSet" class="primary">次の5問へ</button><button id="toHome" class="subtle">タイトルへ</button>
+</section>
+<section id="review" class="panel hidden">
+  <h2>復習</h2>
+  <div class="reviewTabs"><button data-tab="wrong" class="selected">間違えた単語</button><button data-tab="learned">覚えた単語</button></div>
+  <p id="reviewCount" class="muted"></p><div id="reviewList" class="reviewList"></div>
+  <button id="reviewQuiz" class="primary">間違えた単語を復習する</button><button id="reviewBack" class="subtle">戻る</button>
+</section>
+<section id="settings" class="panel hidden">
+  <h2>設定</h2><label class="setting"><input id="soundSetting" type="checkbox" checked> 効果音・読み上げを有効にする</label>
+  <p class="small muted">進み具合はこの端末のブラウザーに保存されます。ブラウザーデータを消すと記録も消える場合があります。</p>
+  <button id="settingsBack" class="subtle">戻る</button>
+</section>
+<section id="evolution" class="panel hidden">
+  <div class="sparkle">✧ ✦ ✧</div><h2>もこが進化するよ！</h2><div id="evoMoko" class="moko big">🐥</div>
+  <p id="evoText"></p><div id="evoChoices" class="choices"></div>
+</section>
+<section id="clear" class="panel hidden">
+  <div class="moko big">🌟🐥🌟</div><h2>コースクリア！</h2><p>全ての単語を覚えて、もこが最後の姿に成長したよ！</p><button id="clearHome" class="primary">タイトルへ</button>
+</section>
+</main>
+<footer>ふわもこランド <span>・ 学習の記録は端末内保存</span></footer>
+</div>
+<script src="game.js"></script>
+</body></html>
