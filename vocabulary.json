@@ -6,7 +6,8 @@
       "ja": "能力",
       "example": "She has the ability to speak three languages.",
       "exampleJa": "彼女には3つの言語を話す能力があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「能力」が必要になる場面を思い浮かべよう。「ability」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女には3つの言語を話す能力があります。）もヒントになるよ。"
     },
     {
       "id": "m002",
@@ -14,7 +15,8 @@
       "ja": "事故",
       "example": "I saw an accident near the station.",
       "exampleJa": "駅の近くで事故を見ました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「事故」が必要になる場面を思い浮かべよう。「accident」を見たら、その場面と意味をセットで思い出してね。例文の場面（駅の近くで事故を見ました。）もヒントになるよ。"
     },
     {
       "id": "m003",
@@ -22,7 +24,8 @@
       "ja": "住所",
       "example": "Please write your address here.",
       "exampleJa": "ここに住所を書いてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「住所」が必要になる場面を思い浮かべよう。「address」を見たら、その場面と意味をセットで思い出してね。例文の場面（ここに住所を書いてください。）もヒントになるよ。"
     },
     {
       "id": "m004",
@@ -30,7 +33,8 @@
       "ja": "助言",
       "example": "My teacher gave me good advice.",
       "exampleJa": "先生は私によい助言をくれました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「助言」が必要になる場面を思い浮かべよう。「advice」を見たら、その場面と意味をセットで思い出してね。例文の場面（先生は私によい助言をくれました。）もヒントになるよ。"
     },
     {
       "id": "m005",
@@ -38,7 +42,8 @@
       "ja": "おそれて",
       "example": "I am afraid of big dogs.",
       "exampleJa": "私は大きな犬がこわいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「おそれて」が必要になる場面を思い浮かべよう。「afraid」を見たら、その場面と意味をセットで思い出してね。例文の場面（私は大きな犬がこわいです。）もヒントになるよ。"
     },
     {
       "id": "m006",
@@ -46,7 +51,8 @@
       "ja": "空港",
       "example": "We arrived at the airport early.",
       "exampleJa": "私たちは早く空港に着きました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「空港」が必要になる場面を思い浮かべよう。「airport」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは早く空港に着きました。）もヒントになるよ。"
     },
     {
       "id": "m007",
@@ -54,7 +60,8 @@
       "ja": "ほとんど",
       "example": "I almost finished my homework.",
       "exampleJa": "宿題はほとんど終わりました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「ほとんど」が必要になる場面を思い浮かべよう。「almost」を見たら、その場面と意味をセットで思い出してね。例文の場面（宿題はほとんど終わりました。）もヒントになるよ。"
     },
     {
       "id": "m008",
@@ -62,7 +69,8 @@
       "ja": "ひとりで",
       "example": "She lives alone.",
       "exampleJa": "彼女はひとりで暮らしています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「ひとりで」が必要になる場面を思い浮かべよう。「alone」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女はひとりで暮らしています。）もヒントになるよ。"
     },
     {
       "id": "m009",
@@ -70,7 +78,8 @@
       "ja": "すでに",
       "example": "He has already eaten lunch.",
       "exampleJa": "彼はすでに昼食を食べました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「すでに」が必要になる場面を思い浮かべよう。「already」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼はすでに昼食を食べました。）もヒントになるよ。"
     },
     {
       "id": "m010",
@@ -78,7 +87,8 @@
       "ja": "〜だけれども",
       "example": "Although it was cold, we played outside.",
       "exampleJa": "寒かったけれど、私たちは外で遊びました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「〜だけれども」が必要になる場面を思い浮かべよう。「although」を見たら、その場面と意味をセットで思い出してね。例文の場面（寒かったけれど、私たちは外で遊びました。）もヒントになるよ。"
     },
     {
       "id": "m011",
@@ -86,7 +96,8 @@
       "ja": "〜の間で",
       "example": "She was standing among her friends.",
       "exampleJa": "彼女は友達の間に立っていました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「〜の間で」が必要になる場面を思い浮かべよう。「among」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は友達の間に立っていました。）もヒントになるよ。"
     },
     {
       "id": "m012",
@@ -94,7 +105,8 @@
       "ja": "怒って",
       "example": "He was angry with me.",
       "exampleJa": "彼は私に怒っていました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「怒って」が必要になる場面を思い浮かべよう。「angry」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼は私に怒っていました。）もヒントになるよ。"
     },
     {
       "id": "m013",
@@ -102,7 +114,8 @@
       "ja": "もう一つの",
       "example": "Would you like another cup of tea?",
       "exampleJa": "お茶をもう一杯いかがですか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「もう一つの」が必要になる場面を思い浮かべよう。「another」を見たら、その場面と意味をセットで思い出してね。例文の場面（お茶をもう一杯いかがですか。）もヒントになるよ。"
     },
     {
       "id": "m014",
@@ -110,7 +123,8 @@
       "ja": "現れる",
       "example": "A rainbow appeared after the rain.",
       "exampleJa": "雨のあとに虹が現れました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「現れる」が必要になる場面を思い浮かべよう。「appear」を見たら、その場面と意味をセットで思い出してね。例文の場面（雨のあとに虹が現れました。）もヒントになるよ。"
     },
     {
       "id": "m015",
@@ -118,7 +132,8 @@
       "ja": "到着する",
       "example": "The train will arrive at six.",
       "exampleJa": "電車は6時に到着します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「到着する」が必要になる場面を思い浮かべよう。「arrive」を見たら、その場面と意味をセットで思い出してね。例文の場面（電車は6時に到着します。）もヒントになるよ。"
     },
     {
       "id": "m016",
@@ -126,7 +141,8 @@
       "ja": "注意",
       "example": "Please pay attention to the teacher.",
       "exampleJa": "先生に注意を向けてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「注意」が必要になる場面を思い浮かべよう。「attention」を見たら、その場面と意味をセットで思い出してね。例文の場面（先生に注意を向けてください。）もヒントになるよ。"
     },
     {
       "id": "m017",
@@ -134,7 +150,8 @@
       "ja": "美しい",
       "example": "The flowers are beautiful.",
       "exampleJa": "その花は美しいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「美しい」が必要になる場面を思い浮かべよう。「beautiful」を見たら、その場面と意味をセットで思い出してね。例文の場面（その花は美しいです。）もヒントになるよ。"
     },
     {
       "id": "m018",
@@ -142,7 +159,8 @@
       "ja": "〜になる",
       "example": "She wants to become a doctor.",
       "exampleJa": "彼女は医者になりたいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「〜になる」が必要になる場面を思い浮かべよう。「become」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は医者になりたいです。）もヒントになるよ。"
     },
     {
       "id": "m019",
@@ -150,7 +168,8 @@
       "ja": "信じる",
       "example": "I believe your story.",
       "exampleJa": "私はあなたの話を信じます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「信じる」が必要になる場面を思い浮かべよう。「believe」を見たら、その場面と意味をセットで思い出してね。例文の場面（私はあなたの話を信じます。）もヒントになるよ。"
     },
     {
       "id": "m020",
@@ -158,7 +177,8 @@
       "ja": "借りる",
       "example": "Can I borrow your pen?",
       "exampleJa": "あなたのペンを借りてもいいですか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「借りる」が必要になる場面を思い浮かべよう。「borrow」を見たら、その場面と意味をセットで思い出してね。例文の場面（あなたのペンを借りてもいいですか。）もヒントになるよ。"
     },
     {
       "id": "m021",
@@ -166,7 +186,8 @@
       "ja": "注意深い",
       "example": "Be careful when you cross the street.",
       "exampleJa": "道を渡るときは気をつけてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「注意深い」が必要になる場面を思い浮かべよう。「careful」を見たら、その場面と意味をセットで思い出してね。例文の場面（道を渡るときは気をつけてください。）もヒントになるよ。"
     },
     {
       "id": "m022",
@@ -174,7 +195,8 @@
       "ja": "運ぶ",
       "example": "He carried the heavy box.",
       "exampleJa": "彼は重い箱を運びました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「運ぶ」が必要になる場面を思い浮かべよう。「carry」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼は重い箱を運びました。）もヒントになるよ。"
     },
     {
       "id": "m023",
@@ -182,7 +204,8 @@
       "ja": "世紀",
       "example": "This castle was built in the sixteenth century.",
       "exampleJa": "この城は16世紀に建てられました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「世紀」が必要になる場面を思い浮かべよう。「century」を見たら、その場面と意味をセットで思い出してね。例文の場面（この城は16世紀に建てられました。）もヒントになるよ。"
     },
     {
       "id": "m024",
@@ -190,7 +213,8 @@
       "ja": "機会",
       "example": "I had a chance to talk with her.",
       "exampleJa": "私は彼女と話す機会がありました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「機会」が必要になる場面を思い浮かべよう。「chance」を見たら、その場面と意味をセットで思い出してね。例文の場面（私は彼女と話す機会がありました。）もヒントになるよ。"
     },
     {
       "id": "m025",
@@ -198,7 +222,8 @@
       "ja": "選ぶ",
       "example": "You can choose one book.",
       "exampleJa": "本を1冊選べます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「選ぶ」が必要になる場面を思い浮かべよう。「choose」を見たら、その場面と意味をセットで思い出してね。例文の場面（本を1冊選べます。）もヒントになるよ。"
     },
     {
       "id": "m026",
@@ -206,7 +231,8 @@
       "ja": "気候",
       "example": "The climate here is warm.",
       "exampleJa": "ここの気候は暖かいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「気候」が必要になる場面を思い浮かべよう。「climate」を見たら、その場面と意味をセットで思い出してね。例文の場面（ここの気候は暖かいです。）もヒントになるよ。"
     },
     {
       "id": "m027",
@@ -214,7 +240,8 @@
       "ja": "集める",
       "example": "My brother collects stamps.",
       "exampleJa": "兄は切手を集めています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「集める」が必要になる場面を思い浮かべよう。「collect」を見たら、その場面と意味をセットで思い出してね。例文の場面（兄は切手を集めています。）もヒントになるよ。"
     },
     {
       "id": "m028",
@@ -222,7 +249,8 @@
       "ja": "快適な",
       "example": "This chair is very comfortable.",
       "exampleJa": "この椅子はとても快適です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「快適な」が必要になる場面を思い浮かべよう。「comfortable」を見たら、その場面と意味をセットで思い出してね。例文の場面（この椅子はとても快適です。）もヒントになるよ。"
     },
     {
       "id": "m029",
@@ -230,7 +258,8 @@
       "ja": "一般的な",
       "example": "This is a common mistake.",
       "exampleJa": "これはよくある間違いです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「一般的な」が必要になる場面を思い浮かべよう。「common」を見たら、その場面と意味をセットで思い出してね。例文の場面（これはよくある間違いです。）もヒントになるよ。"
     },
     {
       "id": "m030",
@@ -238,7 +267,8 @@
       "ja": "地域社会",
       "example": "Our community has a small library.",
       "exampleJa": "私たちの地域には小さな図書館があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「地域社会」が必要になる場面を思い浮かべよう。「community」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちの地域には小さな図書館があります。）もヒントになるよ。"
     },
     {
       "id": "m031",
@@ -246,7 +276,8 @@
       "ja": "比べる",
       "example": "Compare these two pictures.",
       "exampleJa": "この2枚の写真を比べてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「比べる」が必要になる場面を思い浮かべよう。「compare」を見たら、その場面と意味をセットで思い出してね。例文の場面（この2枚の写真を比べてください。）もヒントになるよ。"
     },
     {
       "id": "m032",
@@ -254,7 +285,8 @@
       "ja": "続ける",
       "example": "Please continue your work.",
       "exampleJa": "作業を続けてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「続ける」が必要になる場面を思い浮かべよう。「continue」を見たら、その場面と意味をセットで思い出してね。例文の場面（作業を続けてください。）もヒントになるよ。"
     },
     {
       "id": "m033",
@@ -262,7 +294,8 @@
       "ja": "文化",
       "example": "I want to learn about Japanese culture.",
       "exampleJa": "日本文化について学びたいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「文化」が必要になる場面を思い浮かべよう。「culture」を見たら、その場面と意味をセットで思い出してね。例文の場面（日本文化について学びたいです。）もヒントになるよ。"
     },
     {
       "id": "m034",
@@ -270,7 +303,8 @@
       "ja": "危険な",
       "example": "It is dangerous to swim here.",
       "exampleJa": "ここで泳ぐのは危険です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「危険な」が必要になる場面を思い浮かべよう。「dangerous」を見たら、その場面と意味をセットで思い出してね。例文の場面（ここで泳ぐのは危険です。）もヒントになるよ。"
     },
     {
       "id": "m035",
@@ -278,7 +312,8 @@
       "ja": "決める",
       "example": "We decided to walk home.",
       "exampleJa": "私たちは歩いて帰ることに決めました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「決める」が必要になる場面を思い浮かべよう。「decide」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは歩いて帰ることに決めました。）もヒントになるよ。"
     },
     {
       "id": "m036",
@@ -286,7 +321,8 @@
       "ja": "異なる",
       "example": "My idea is different from yours.",
       "exampleJa": "私の考えはあなたのものとは違います。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「異なる」が必要になる場面を思い浮かべよう。「different」を見たら、その場面と意味をセットで思い出してね。例文の場面（私の考えはあなたのものとは違います。）もヒントになるよ。"
     },
     {
       "id": "m037",
@@ -294,7 +330,8 @@
       "ja": "〜の間に",
       "example": "I read a book during the trip.",
       "exampleJa": "旅行中に本を読みました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「〜の間に」が必要になる場面を思い浮かべよう。「during」を見たら、その場面と意味をセットで思い出してね。例文の場面（旅行中に本を読みました。）もヒントになるよ。"
     },
     {
       "id": "m038",
@@ -302,7 +339,8 @@
       "ja": "教育",
       "example": "Education is important for everyone.",
       "exampleJa": "教育は誰にとっても大切です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「教育」が必要になる場面を思い浮かべよう。「education」を見たら、その場面と意味をセットで思い出してね。例文の場面（教育は誰にとっても大切です。）もヒントになるよ。"
     },
     {
       "id": "m039",
@@ -310,7 +348,8 @@
       "ja": "特に",
       "example": "I like fruit, especially apples.",
       "exampleJa": "私は果物、特にリンゴが好きです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「特に」が必要になる場面を思い浮かべよう。「especially」を見たら、その場面と意味をセットで思い出してね。例文の場面（私は果物、特にリンゴが好きです。）もヒントになるよ。"
     },
     {
       "id": "m040",
@@ -318,7 +357,8 @@
       "ja": "環境",
       "example": "We should protect the environment.",
       "exampleJa": "私たちは環境を守るべきです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「環境」が必要になる場面を思い浮かべよう。「environment」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは環境を守るべきです。）もヒントになるよ。"
     },
     {
       "id": "m041",
@@ -326,7 +366,8 @@
       "ja": "今までに",
       "example": "Have you ever visited Kyoto?",
       "exampleJa": "今までに京都を訪れたことがありますか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「今までに」が必要になる場面を思い浮かべよう。「ever」を見たら、その場面と意味をセットで思い出してね。例文の場面（今までに京都を訪れたことがありますか。）もヒントになるよ。"
     },
     {
       "id": "m042",
@@ -334,7 +375,8 @@
       "ja": "わくわくした",
       "example": "The children were excited about the trip.",
       "exampleJa": "子どもたちは旅行にわくわくしていました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「わくわくした」が必要になる場面を思い浮かべよう。「excited」を見たら、その場面と意味をセットで思い出してね。例文の場面（子どもたちは旅行にわくわくしていました。）もヒントになるよ。"
     },
     {
       "id": "m043",
@@ -342,7 +384,8 @@
       "ja": "経験",
       "example": "It was a great experience.",
       "exampleJa": "それはすばらしい経験でした。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「経験」が必要になる場面を思い浮かべよう。「experience」を見たら、その場面と意味をセットで思い出してね。例文の場面（それはすばらしい経験でした。）もヒントになるよ。"
     },
     {
       "id": "m044",
@@ -350,7 +393,8 @@
       "ja": "説明する",
       "example": "Can you explain the rule?",
       "exampleJa": "その規則を説明してくれますか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「説明する」が必要になる場面を思い浮かべよう。「explain」を見たら、その場面と意味をセットで思い出してね。例文の場面（その規則を説明してくれますか。）もヒントになるよ。"
     },
     {
       "id": "m045",
@@ -358,7 +402,8 @@
       "ja": "事実",
       "example": "Is that fact true?",
       "exampleJa": "その事実は本当ですか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「事実」が必要になる場面を思い浮かべよう。「fact」を見たら、その場面と意味をセットで思い出してね。例文の場面（その事実は本当ですか。）もヒントになるよ。"
     },
     {
       "id": "m046",
@@ -366,7 +411,8 @@
       "ja": "お気に入りの",
       "example": "This is my favorite song.",
       "exampleJa": "これは私のお気に入りの歌です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「お気に入りの」が必要になる場面を思い浮かべよう。「favorite」を見たら、その場面と意味をセットで思い出してね。例文の場面（これは私のお気に入りの歌です。）もヒントになるよ。"
     },
     {
       "id": "m047",
@@ -374,7 +420,8 @@
       "ja": "外国の",
       "example": "She can speak a foreign language.",
       "exampleJa": "彼女は外国語を話せます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「外国の」が必要になる場面を思い浮かべよう。「foreign」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は外国語を話せます。）もヒントになるよ。"
     },
     {
       "id": "m048",
@@ -382,7 +429,8 @@
       "ja": "未来",
       "example": "I want to think about my future.",
       "exampleJa": "自分の将来について考えたいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「未来」が必要になる場面を思い浮かべよう。「future」を見たら、その場面と意味をセットで思い出してね。例文の場面（自分の将来について考えたいです。）もヒントになるよ。"
     },
     {
       "id": "m049",
@@ -390,7 +438,8 @@
       "ja": "庭",
       "example": "There are many flowers in the garden.",
       "exampleJa": "庭にはたくさんの花があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「庭」が必要になる場面を思い浮かべよう。「garden」を見たら、その場面と意味をセットで思い出してね。例文の場面（庭にはたくさんの花があります。）もヒントになるよ。"
     },
     {
       "id": "m050",
@@ -398,7 +447,8 @@
       "ja": "政府",
       "example": "The government made a new rule.",
       "exampleJa": "政府は新しい規則を作りました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「政府」が必要になる場面を思い浮かべよう。「government」を見たら、その場面と意味をセットで思い出してね。例文の場面（政府は新しい規則を作りました。）もヒントになるよ。"
     },
     {
       "id": "m051",
@@ -406,7 +456,8 @@
       "ja": "成長する",
       "example": "Plants grow quickly in summer.",
       "exampleJa": "植物は夏に速く成長します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「成長する」が必要になる場面を思い浮かべよう。「grow」を見たら、その場面と意味をセットで思い出してね。例文の場面（植物は夏に速く成長します。）もヒントになるよ。"
     },
     {
       "id": "m052",
@@ -414,7 +465,8 @@
       "ja": "健康",
       "example": "Exercise is good for your health.",
       "exampleJa": "運動は健康によいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「健康」が必要になる場面を思い浮かべよう。「health」を見たら、その場面と意味をセットで思い出してね。例文の場面（運動は健康によいです。）もヒントになるよ。"
     },
     {
       "id": "m053",
@@ -422,7 +474,8 @@
       "ja": "歴史",
       "example": "We studied the history of Japan.",
       "exampleJa": "私たちは日本の歴史を学びました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「歴史」が必要になる場面を思い浮かべよう。「history」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは日本の歴史を学びました。）もヒントになるよ。"
     },
     {
       "id": "m054",
@@ -430,7 +483,8 @@
       "ja": "しかしながら",
       "example": "It was raining. However, we went out.",
       "exampleJa": "雨が降っていました。しかし、私たちは出かけました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「しかしながら」が必要になる場面を思い浮かべよう。「however」を見たら、その場面と意味をセットで思い出してね。例文の場面（雨が降っていました。しかし、私たちは出かけました。）もヒントになるよ。"
     },
     {
       "id": "m055",
@@ -438,7 +492,8 @@
       "ja": "重要な",
       "example": "Sleep is important for your health.",
       "exampleJa": "睡眠は健康にとって重要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「重要な」が必要になる場面を思い浮かべよう。「important」を見たら、その場面と意味をセットで思い出してね。例文の場面（睡眠は健康にとって重要です。）もヒントになるよ。"
     },
     {
       "id": "m056",
@@ -446,7 +501,8 @@
       "ja": "情報",
       "example": "I need more information.",
       "exampleJa": "私はもっと情報が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「情報」が必要になる場面を思い浮かべよう。「information」を見たら、その場面と意味をセットで思い出してね。例文の場面（私はもっと情報が必要です。）もヒントになるよ。"
     },
     {
       "id": "m057",
@@ -454,7 +510,8 @@
       "ja": "国際的な",
       "example": "English is an international language.",
       "exampleJa": "英語は国際的な言語です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「国際的な」が必要になる場面を思い浮かべよう。「international」を見たら、その場面と意味をセットで思い出してね。例文の場面（英語は国際的な言語です。）もヒントになるよ。"
     },
     {
       "id": "m058",
@@ -462,7 +519,8 @@
       "ja": "招待する",
       "example": "I will invite my friends to the party.",
       "exampleJa": "友達をパーティーに招待します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「招待する」が必要になる場面を思い浮かべよう。「invite」を見たら、その場面と意味をセットで思い出してね。例文の場面（友達をパーティーに招待します。）もヒントになるよ。"
     },
     {
       "id": "m059",
@@ -470,7 +528,8 @@
       "ja": "島",
       "example": "Okinawa is a beautiful island.",
       "exampleJa": "沖縄は美しい島です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「島」が必要になる場面を思い浮かべよう。「island」を見たら、その場面と意味をセットで思い出してね。例文の場面（沖縄は美しい島です。）もヒントになるよ。"
     },
     {
       "id": "m060",
@@ -478,7 +537,8 @@
       "ja": "旅",
       "example": "The journey took three hours.",
       "exampleJa": "その旅には3時間かかりました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「旅」が必要になる場面を思い浮かべよう。「journey」を見たら、その場面と意味をセットで思い出してね。例文の場面（その旅には3時間かかりました。）もヒントになるよ。"
     },
     {
       "id": "m061",
@@ -486,7 +546,8 @@
       "ja": "言語",
       "example": "Language connects people.",
       "exampleJa": "言語は人々をつなぎます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「言語」が必要になる場面を思い浮かべよう。「language」を見たら、その場面と意味をセットで思い出してね。例文の場面（言語は人々をつなぎます。）もヒントになるよ。"
     },
     {
       "id": "m062",
@@ -494,7 +555,8 @@
       "ja": "去る、出発する",
       "example": "We leave home at seven.",
       "exampleJa": "私たちは7時に家を出ます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「去る、出発する」が必要になる場面を思い浮かべよう。「leave」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは7時に家を出ます。）もヒントになるよ。"
     },
     {
       "id": "m063",
@@ -502,7 +564,8 @@
       "ja": "図書館",
       "example": "I borrowed this book from the library.",
       "exampleJa": "この本を図書館で借りました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「図書館」が必要になる場面を思い浮かべよう。「library」を見たら、その場面と意味をセットで思い出してね。例文の場面（この本を図書館で借りました。）もヒントになるよ。"
     },
     {
       "id": "m064",
@@ -510,7 +573,8 @@
       "ja": "地元の",
       "example": "I bought local vegetables.",
       "exampleJa": "地元の野菜を買いました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「地元の」が必要になる場面を思い浮かべよう。「local」を見たら、その場面と意味をセットで思い出してね。例文の場面（地元の野菜を買いました。）もヒントになるよ。"
     },
     {
       "id": "m065",
@@ -518,7 +582,8 @@
       "ja": "機械",
       "example": "This machine makes coffee.",
       "exampleJa": "この機械はコーヒーを作ります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「機械」が必要になる場面を思い浮かべよう。「machine」を見たら、その場面と意味をセットで思い出してね。例文の場面（この機械はコーヒーを作ります。）もヒントになるよ。"
     },
     {
       "id": "m066",
@@ -526,7 +591,8 @@
       "ja": "意味する",
       "example": "What does this word mean?",
       "exampleJa": "この単語はどういう意味ですか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「意味する」が必要になる場面を思い浮かべよう。「mean」を見たら、その場面と意味をセットで思い出してね。例文の場面（この単語はどういう意味ですか。）もヒントになるよ。"
     },
     {
       "id": "m067",
@@ -534,7 +600,8 @@
       "ja": "薬",
       "example": "Take this medicine after dinner.",
       "exampleJa": "夕食後にこの薬を飲んでください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「薬」が必要になる場面を思い浮かべよう。「medicine」を見たら、その場面と意味をセットで思い出してね。例文の場面（夕食後にこの薬を飲んでください。）もヒントになるよ。"
     },
     {
       "id": "m068",
@@ -542,7 +609,8 @@
       "ja": "伝言",
       "example": "I left a message for him.",
       "exampleJa": "彼に伝言を残しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「伝言」が必要になる場面を思い浮かべよう。「message」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼に伝言を残しました。）もヒントになるよ。"
     },
     {
       "id": "m069",
@@ -550,7 +618,8 @@
       "ja": "間違い",
       "example": "Everyone makes mistakes.",
       "exampleJa": "誰でも間違いをします。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「間違い」が必要になる場面を思い浮かべよう。「mistake」を見たら、その場面と意味をセットで思い出してね。例文の場面（誰でも間違いをします。）もヒントになるよ。"
     },
     {
       "id": "m070",
@@ -558,7 +627,8 @@
       "ja": "博物館",
       "example": "We visited the science museum.",
       "exampleJa": "私たちは科学博物館を訪れました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「博物館」が必要になる場面を思い浮かべよう。「museum」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは科学博物館を訪れました。）もヒントになるよ。"
     },
     {
       "id": "m071",
@@ -566,7 +636,8 @@
       "ja": "自然",
       "example": "I enjoy walking in nature.",
       "exampleJa": "自然の中を歩くのが好きです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「自然」が必要になる場面を思い浮かべよう。「nature」を見たら、その場面と意味をセットで思い出してね。例文の場面（自然の中を歩くのが好きです。）もヒントになるよ。"
     },
     {
       "id": "m072",
@@ -574,7 +645,8 @@
       "ja": "必要な",
       "example": "Water is necessary for life.",
       "exampleJa": "水は生きるために必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「必要な」が必要になる場面を思い浮かべよう。「necessary」を見たら、その場面と意味をセットで思い出してね。例文の場面（水は生きるために必要です。）もヒントになるよ。"
     },
     {
       "id": "m073",
@@ -582,7 +654,8 @@
       "ja": "近所の人",
       "example": "Our neighbor has a cute dog.",
       "exampleJa": "近所の人はかわいい犬を飼っています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「近所の人」が必要になる場面を思い浮かべよう。「neighbor」を見たら、その場面と意味をセットで思い出してね。例文の場面（近所の人はかわいい犬を飼っています。）もヒントになるよ。"
     },
     {
       "id": "m074",
@@ -590,7 +663,8 @@
       "ja": "緊張して",
       "example": "I feel nervous before a test.",
       "exampleJa": "テストの前は緊張します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「緊張して」が必要になる場面を思い浮かべよう。「nervous」を見たら、その場面と意味をセットで思い出してね。例文の場面（テストの前は緊張します。）もヒントになるよ。"
     },
     {
       "id": "m075",
@@ -598,7 +672,8 @@
       "ja": "気づく",
       "example": "Did you notice the sign?",
       "exampleJa": "その標識に気づきましたか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「気づく」が必要になる場面を思い浮かべよう。「notice」を見たら、その場面と意味をセットで思い出してね。例文の場面（その標識に気づきましたか。）もヒントになるよ。"
     },
     {
       "id": "m076",
@@ -606,7 +681,8 @@
       "ja": "意見",
       "example": "What is your opinion?",
       "exampleJa": "あなたの意見は何ですか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「意見」が必要になる場面を思い浮かべよう。「opinion」を見たら、その場面と意味をセットで思い出してね。例文の場面（あなたの意見は何ですか。）もヒントになるよ。"
     },
     {
       "id": "m077",
@@ -614,7 +690,8 @@
       "ja": "普通の",
       "example": "It was an ordinary day.",
       "exampleJa": "それは普通の日でした。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「普通の」が必要になる場面を思い浮かべよう。「ordinary」を見たら、その場面と意味をセットで思い出してね。例文の場面（それは普通の日でした。）もヒントになるよ。"
     },
     {
       "id": "m078",
@@ -622,7 +699,8 @@
       "ja": "おそらく",
       "example": "Perhaps he is at home.",
       "exampleJa": "おそらく彼は家にいます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「おそらく」が必要になる場面を思い浮かべよう。「perhaps」を見たら、その場面と意味をセットで思い出してね。例文の場面（おそらく彼は家にいます。）もヒントになるよ。"
     },
     {
       "id": "m079",
@@ -630,7 +708,8 @@
       "ja": "人気のある",
       "example": "This sport is popular in Japan.",
       "exampleJa": "このスポーツは日本で人気があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「人気のある」が必要になる場面を思い浮かべよう。「popular」を見たら、その場面と意味をセットで思い出してね。例文の場面（このスポーツは日本で人気があります。）もヒントになるよ。"
     },
     {
       "id": "m080",
@@ -638,7 +717,8 @@
       "ja": "可能な",
       "example": "Is it possible to finish today?",
       "exampleJa": "今日終えることは可能ですか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「可能な」が必要になる場面を思い浮かべよう。「possible」を見たら、その場面と意味をセットで思い出してね。例文の場面（今日終えることは可能ですか。）もヒントになるよ。"
     },
     {
       "id": "m081",
@@ -646,7 +726,8 @@
       "ja": "練習する",
       "example": "You should practice every day.",
       "exampleJa": "毎日練習したほうがよいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「練習する」が必要になる場面を思い浮かべよう。「practice」を見たら、その場面と意味をセットで思い出してね。例文の場面（毎日練習したほうがよいです。）もヒントになるよ。"
     },
     {
       "id": "m082",
@@ -654,7 +735,8 @@
       "ja": "準備する",
       "example": "I prepared breakfast for my family.",
       "exampleJa": "家族のために朝食を準備しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「準備する」が必要になる場面を思い浮かべよう。「prepare」を見たら、その場面と意味をセットで思い出してね。例文の場面（家族のために朝食を準備しました。）もヒントになるよ。"
     },
     {
       "id": "m083",
@@ -662,7 +744,8 @@
       "ja": "たぶん",
       "example": "It will probably rain tomorrow.",
       "exampleJa": "明日はたぶん雨が降るでしょう。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「たぶん」が必要になる場面を思い浮かべよう。「probably」を見たら、その場面と意味をセットで思い出してね。例文の場面（明日はたぶん雨が降るでしょう。）もヒントになるよ。"
     },
     {
       "id": "m084",
@@ -670,7 +753,8 @@
       "ja": "約束する",
       "example": "I promise to help you.",
       "exampleJa": "あなたを助けると約束します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「約束する」が必要になる場面を思い浮かべよう。「promise」を見たら、その場面と意味をセットで思い出してね。例文の場面（あなたを助けると約束します。）もヒントになるよ。"
     },
     {
       "id": "m085",
@@ -678,7 +762,8 @@
       "ja": "守る",
       "example": "We must protect wild animals.",
       "exampleJa": "野生動物を守らなければなりません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「守る」が必要になる場面を思い浮かべよう。「protect」を見たら、その場面と意味をセットで思い出してね。例文の場面（野生動物を守らなければなりません。）もヒントになるよ。"
     },
     {
       "id": "m086",
@@ -686,7 +771,8 @@
       "ja": "理由",
       "example": "What is the reason for your visit?",
       "exampleJa": "訪問の理由は何ですか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「理由」が必要になる場面を思い浮かべよう。「reason」を見たら、その場面と意味をセットで思い出してね。例文の場面（訪問の理由は何ですか。）もヒントになるよ。"
     },
     {
       "id": "m087",
@@ -694,7 +780,8 @@
       "ja": "受け取る",
       "example": "I received a letter from my aunt.",
       "exampleJa": "おばから手紙を受け取りました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「受け取る」が必要になる場面を思い浮かべよう。「receive」を見たら、その場面と意味をセットで思い出してね。例文の場面（おばから手紙を受け取りました。）もヒントになるよ。"
     },
     {
       "id": "m088",
@@ -702,7 +789,8 @@
       "ja": "覚えている",
       "example": "Please remember my name.",
       "exampleJa": "私の名前を覚えていてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「覚えている」が必要になる場面を思い浮かべよう。「remember」を見たら、その場面と意味をセットで思い出してね。例文の場面（私の名前を覚えていてください。）もヒントになるよ。"
     },
     {
       "id": "m089",
@@ -710,7 +798,8 @@
       "ja": "戻る、返す",
       "example": "He returned home late.",
       "exampleJa": "彼は遅く家に戻りました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「戻る、返す」が必要になる場面を思い浮かべよう。「return」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼は遅く家に戻りました。）もヒントになるよ。"
     },
     {
       "id": "m090",
@@ -718,7 +807,8 @@
       "ja": "安全な",
       "example": "This area is safe at night.",
       "exampleJa": "この地域は夜も安全です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「安全な」が必要になる場面を思い浮かべよう。「safe」を見たら、その場面と意味をセットで思い出してね。例文の場面（この地域は夜も安全です。）もヒントになるよ。"
     },
     {
       "id": "m091",
@@ -726,7 +816,8 @@
       "ja": "同じ",
       "example": "We are in the same class.",
       "exampleJa": "私たちは同じクラスです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「同じ」が必要になる場面を思い浮かべよう。「same」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは同じクラスです。）もヒントになるよ。"
     },
     {
       "id": "m092",
@@ -734,7 +825,8 @@
       "ja": "救う、節約する",
       "example": "This plan will save time.",
       "exampleJa": "この計画は時間を節約します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「救う、節約する」が必要になる場面を思い浮かべよう。「save」を見たら、その場面と意味をセットで思い出してね。例文の場面（この計画は時間を節約します。）もヒントになるよ。"
     },
     {
       "id": "m093",
@@ -742,7 +834,8 @@
       "ja": "科学",
       "example": "Science helps us understand the world.",
       "exampleJa": "科学は世界を理解する助けになります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「科学」が必要になる場面を思い浮かべよう。「science」を見たら、その場面と意味をセットで思い出してね。例文の場面（科学は世界を理解する助けになります。）もヒントになるよ。"
     },
     {
       "id": "m094",
@@ -750,7 +843,8 @@
       "ja": "季節",
       "example": "Spring is my favorite season.",
       "exampleJa": "春は私の好きな季節です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「季節」が必要になる場面を思い浮かべよう。「season」を見たら、その場面と意味をセットで思い出してね。例文の場面（春は私の好きな季節です。）もヒントになるよ。"
     },
     {
       "id": "m095",
@@ -758,7 +852,8 @@
       "ja": "いくつかの",
       "example": "I have visited several countries.",
       "exampleJa": "私はいくつかの国を訪れたことがあります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「いくつかの」が必要になる場面を思い浮かべよう。「several」を見たら、その場面と意味をセットで思い出してね。例文の場面（私はいくつかの国を訪れたことがあります。）もヒントになるよ。"
     },
     {
       "id": "m096",
@@ -766,7 +861,8 @@
       "ja": "共有する",
       "example": "We share the same room.",
       "exampleJa": "私たちは同じ部屋を共有しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「共有する」が必要になる場面を思い浮かべよう。「share」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは同じ部屋を共有しています。）もヒントになるよ。"
     },
     {
       "id": "m097",
@@ -774,7 +870,8 @@
       "ja": "簡単な",
       "example": "The answer is simple.",
       "exampleJa": "答えは簡単です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「簡単な」が必要になる場面を思い浮かべよう。「simple」を見たら、その場面と意味をセットで思い出してね。例文の場面（答えは簡単です。）もヒントになるよ。"
     },
     {
       "id": "m098",
@@ -782,7 +879,8 @@
       "ja": "〜以来",
       "example": "I have lived here since 2020.",
       "exampleJa": "私は2020年からここに住んでいます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「〜以来」が必要になる場面を思い浮かべよう。「since」を見たら、その場面と意味をセットで思い出してね。例文の場面（私は2020年からここに住んでいます。）もヒントになるよ。"
     },
     {
       "id": "m099",
@@ -790,7 +888,8 @@
       "ja": "社会",
       "example": "Technology changes society.",
       "exampleJa": "技術は社会を変えます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「社会」が必要になる場面を思い浮かべよう。「society」を見たら、その場面と意味をセットで思い出してね。例文の場面（技術は社会を変えます。）もヒントになるよ。"
     },
     {
       "id": "m100",
@@ -798,7 +897,8 @@
       "ja": "特別な",
       "example": "Today is a special day.",
       "exampleJa": "今日は特別な日です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「特別な」が必要になる場面を思い浮かべよう。「special」を見たら、その場面と意味をセットで思い出してね。例文の場面（今日は特別な日です。）もヒントになるよ。"
     },
     {
       "id": "m101",
@@ -806,7 +906,8 @@
       "ja": "費やす",
       "example": "I spend an hour reading every day.",
       "exampleJa": "私は毎日1時間読書に費やします。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「費やす」が必要になる場面を思い浮かべよう。「spend」を見たら、その場面と意味をセットで思い出してね。例文の場面（私は毎日1時間読書に費やします。）もヒントになるよ。"
     },
     {
       "id": "m102",
@@ -814,7 +915,8 @@
       "ja": "突然",
       "example": "It suddenly started to snow.",
       "exampleJa": "突然雪が降り始めました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「突然」が必要になる場面を思い浮かべよう。「suddenly」を見たら、その場面と意味をセットで思い出してね。例文の場面（突然雪が降り始めました。）もヒントになるよ。"
     },
     {
       "id": "m103",
@@ -822,7 +924,8 @@
       "ja": "提案する",
       "example": "She suggested a new idea.",
       "exampleJa": "彼女は新しい考えを提案しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「提案する」が必要になる場面を思い浮かべよう。「suggest」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は新しい考えを提案しました。）もヒントになるよ。"
     },
     {
       "id": "m104",
@@ -830,7 +933,8 @@
       "ja": "支える、支援する",
       "example": "My family supports me.",
       "exampleJa": "家族は私を支えてくれます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「支える、支援する」が必要になる場面を思い浮かべよう。「support」を見たら、その場面と意味をセットで思い出してね。例文の場面（家族は私を支えてくれます。）もヒントになるよ。"
     },
     {
       "id": "m105",
@@ -838,7 +942,8 @@
       "ja": "〜を通って",
       "example": "We walked through the park.",
       "exampleJa": "私たちは公園を通って歩きました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「〜を通って」が必要になる場面を思い浮かべよう。「through」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは公園を通って歩きました。）もヒントになるよ。"
     },
     {
       "id": "m106",
@@ -846,7 +951,8 @@
       "ja": "一緒に",
       "example": "Let's work together.",
       "exampleJa": "一緒に取り組みましょう。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「一緒に」が必要になる場面を思い浮かべよう。「together」を見たら、その場面と意味をセットで思い出してね。例文の場面（一緒に取り組みましょう。）もヒントになるよ。"
     },
     {
       "id": "m107",
@@ -854,7 +960,8 @@
       "ja": "伝統的な",
       "example": "We ate traditional food.",
       "exampleJa": "私たちは伝統的な食べ物を食べました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「伝統的な」が必要になる場面を思い浮かべよう。「traditional」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは伝統的な食べ物を食べました。）もヒントになるよ。"
     },
     {
       "id": "m108",
@@ -862,7 +969,8 @@
       "ja": "旅行する",
       "example": "I want to travel around the world.",
       "exampleJa": "世界中を旅行したいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「旅行する」が必要になる場面を思い浮かべよう。「travel」を見たら、その場面と意味をセットで思い出してね。例文の場面（世界中を旅行したいです。）もヒントになるよ。"
     },
     {
       "id": "m109",
@@ -870,7 +978,8 @@
       "ja": "たいてい",
       "example": "I usually get up at six.",
       "exampleJa": "私はたいてい6時に起きます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「たいてい」が必要になる場面を思い浮かべよう。「usually」を見たら、その場面と意味をセットで思い出してね。例文の場面（私はたいてい6時に起きます。）もヒントになるよ。"
     },
     {
       "id": "m110",
@@ -878,7 +987,8 @@
       "ja": "役に立つ",
       "example": "This dictionary is useful.",
       "exampleJa": "この辞書は役に立ちます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「役に立つ」が必要になる場面を思い浮かべよう。「useful」を見たら、その場面と意味をセットで思い出してね。例文の場面（この辞書は役に立ちます。）もヒントになるよ。"
     },
     {
       "id": "m111",
@@ -886,7 +996,8 @@
       "ja": "村",
       "example": "My grandparents live in a small village.",
       "exampleJa": "祖父母は小さな村に住んでいます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「村」が必要になる場面を思い浮かべよう。「village」を見たら、その場面と意味をセットで思い出してね。例文の場面（祖父母は小さな村に住んでいます。）もヒントになるよ。"
     },
     {
       "id": "m112",
@@ -894,7 +1005,8 @@
       "ja": "ボランティア",
       "example": "I work as a volunteer on Sundays.",
       "exampleJa": "日曜日にボランティアとして活動しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「ボランティア」が必要になる場面を思い浮かべよう。「volunteer」を見たら、その場面と意味をセットで思い出してね。例文の場面（日曜日にボランティアとして活動しています。）もヒントになるよ。"
     },
     {
       "id": "m113",
@@ -902,7 +1014,8 @@
       "ja": "天気",
       "example": "The weather is nice today.",
       "exampleJa": "今日は天気がよいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「天気」が必要になる場面を思い浮かべよう。「weather」を見たら、その場面と意味をセットで思い出してね。例文の場面（今日は天気がよいです。）もヒントになるよ。"
     },
     {
       "id": "m114",
@@ -910,7 +1023,8 @@
       "ja": "すばらしい",
       "example": "We had a wonderful time.",
       "exampleJa": "私たちはすばらしい時間を過ごしました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「すばらしい」が必要になる場面を思い浮かべよう。「wonderful」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちはすばらしい時間を過ごしました。）もヒントになるよ。"
     },
     {
       "id": "m115",
@@ -918,7 +1032,8 @@
       "ja": "受け入れる",
       "example": "She accepted my invitation.",
       "exampleJa": "彼女は私の招待を受け入れました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「受け入れる」が必要になる場面を思い浮かべよう。「accept」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は私の招待を受け入れました。）もヒントになるよ。"
     },
     {
       "id": "m116",
@@ -926,7 +1041,8 @@
       "ja": "達成する",
       "example": "He achieved his goal.",
       "exampleJa": "彼は目標を達成しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「達成する」が必要になる場面を思い浮かべよう。「achieve」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼は目標を達成しました。）もヒントになるよ。"
     },
     {
       "id": "m117",
@@ -934,7 +1050,8 @@
       "ja": "活動的な",
       "example": "My grandfather is still active.",
       "exampleJa": "祖父は今でも活動的です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「活動的な」が必要になる場面を思い浮かべよう。「active」を見たら、その場面と意味をセットで思い出してね。例文の場面（祖父は今でも活動的です。）もヒントになるよ。"
     },
     {
       "id": "m118",
@@ -942,7 +1059,8 @@
       "ja": "実際には",
       "example": "Actually, I don't know the answer.",
       "exampleJa": "実際には答えが分かりません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「実際には」が必要になる場面を思い浮かべよう。「actually」を見たら、その場面と意味をセットで思い出してね。例文の場面（実際には答えが分かりません。）もヒントになるよ。"
     },
     {
       "id": "m119",
@@ -950,7 +1068,8 @@
       "ja": "大人",
       "example": "An adult must help the child.",
       "exampleJa": "大人がその子を助けなければなりません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「大人」が必要になる場面を思い浮かべよう。「adult」を見たら、その場面と意味をセットで思い出してね。例文の場面（大人がその子を助けなければなりません。）もヒントになるよ。"
     },
     {
       "id": "m120",
@@ -958,7 +1077,8 @@
       "ja": "冒険",
       "example": "The book is about an adventure.",
       "exampleJa": "その本は冒険についてのものです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「冒険」が必要になる場面を思い浮かべよう。「adventure」を見たら、その場面と意味をセットで思い出してね。例文の場面（その本は冒険についてのものです。）もヒントになるよ。"
     },
     {
       "id": "m121",
@@ -966,7 +1086,8 @@
       "ja": "影響する",
       "example": "The weather affects our plans.",
       "exampleJa": "天気は私たちの計画に影響します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「影響する」が必要になる場面を思い浮かべよう。「affect」を見たら、その場面と意味をセットで思い出してね。例文の場面（天気は私たちの計画に影響します。）もヒントになるよ。"
     },
     {
       "id": "m122",
@@ -974,7 +1095,8 @@
       "ja": "古代の",
       "example": "We learned about ancient Egypt.",
       "exampleJa": "古代エジプトについて学びました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「古代の」が必要になる場面を思い浮かべよう。「ancient」を見たら、その場面と意味をセットで思い出してね。例文の場面（古代エジプトについて学びました。）もヒントになるよ。"
     },
     {
       "id": "m123",
@@ -982,7 +1104,8 @@
       "ja": "芸術家",
       "example": "The artist painted this picture.",
       "exampleJa": "その芸術家がこの絵を描きました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「芸術家」が必要になる場面を思い浮かべよう。「artist」を見たら、その場面と意味をセットで思い出してね。例文の場面（その芸術家がこの絵を描きました。）もヒントになるよ。"
     },
     {
       "id": "m124",
@@ -990,7 +1113,8 @@
       "ja": "眠って",
       "example": "The baby is asleep.",
       "exampleJa": "赤ちゃんは眠っています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「眠って」が必要になる場面を思い浮かべよう。「asleep」を見たら、その場面と意味をセットで思い出してね。例文の場面（赤ちゃんは眠っています。）もヒントになるよ。"
     },
     {
       "id": "m125",
@@ -998,7 +1122,8 @@
       "ja": "利用できる",
       "example": "This book is available online.",
       "exampleJa": "この本はオンラインで利用できます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「利用できる」が必要になる場面を思い浮かべよう。「available」を見たら、その場面と意味をセットで思い出してね。例文の場面（この本はオンラインで利用できます。）もヒントになるよ。"
     },
     {
       "id": "m126",
@@ -1006,7 +1131,8 @@
       "ja": "バランス",
       "example": "Keep your balance on the board.",
       "exampleJa": "板の上でバランスを保ってください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「バランス」が必要になる場面を思い浮かべよう。「balance」を見たら、その場面と意味をセットで思い出してね。例文の場面（板の上でバランスを保ってください。）もヒントになるよ。"
     },
     {
       "id": "m127",
@@ -1014,7 +1140,8 @@
       "ja": "基本的な",
       "example": "We learned basic English.",
       "exampleJa": "私たちは基本的な英語を学びました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「基本的な」が必要になる場面を思い浮かべよう。「basic」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは基本的な英語を学びました。）もヒントになるよ。"
     },
     {
       "id": "m128",
@@ -1022,7 +1149,8 @@
       "ja": "行動",
       "example": "His behavior was kind.",
       "exampleJa": "彼の行動は親切でした。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「行動」が必要になる場面を思い浮かべよう。「behavior」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼の行動は親切でした。）もヒントになるよ。"
     },
     {
       "id": "m129",
@@ -1030,7 +1158,8 @@
       "ja": "属する",
       "example": "This bag belongs to my sister.",
       "exampleJa": "このかばんは姉のものです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「属する」が必要になる場面を思い浮かべよう。「belong」を見たら、その場面と意味をセットで思い出してね。例文の場面（このかばんは姉のものです。）もヒントになるよ。"
     },
     {
       "id": "m130",
@@ -1038,7 +1167,8 @@
       "ja": "〜を越えて",
       "example": "The village is beyond the bridge.",
       "exampleJa": "その村は橋の向こうにあります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「〜を越えて」が必要になる場面を思い浮かべよう。「beyond」を見たら、その場面と意味をセットで思い出してね。例文の場面（その村は橋の向こうにあります。）もヒントになるよ。"
     },
     {
       "id": "m131",
@@ -1046,7 +1176,8 @@
       "ja": "明るい",
       "example": "The room is bright and clean.",
       "exampleJa": "その部屋は明るく清潔です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「明るい」が必要になる場面を思い浮かべよう。「bright」を見たら、その場面と意味をセットで思い出してね。例文の場面（その部屋は明るく清潔です。）もヒントになるよ。"
     },
     {
       "id": "m132",
@@ -1054,7 +1185,8 @@
       "ja": "落ち着いた",
       "example": "Please stay calm.",
       "exampleJa": "落ち着いてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「落ち着いた」が必要になる場面を思い浮かべよう。「calm」を見たら、その場面と意味をセットで思い出してね。例文の場面（落ち着いてください。）もヒントになるよ。"
     },
     {
       "id": "m133",
@@ -1062,7 +1194,8 @@
       "ja": "祝う",
       "example": "We celebrated her birthday.",
       "exampleJa": "私たちは彼女の誕生日を祝いました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「祝う」が必要になる場面を思い浮かべよう。「celebrate」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは彼女の誕生日を祝いました。）もヒントになるよ。"
     },
     {
       "id": "m134",
@@ -1070,7 +1203,8 @@
       "ja": "登場人物、性格",
       "example": "My favorite character is a rabbit.",
       "exampleJa": "私のお気に入りの登場人物はウサギです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「登場人物、性格」が必要になる場面を思い浮かべよう。「character」を見たら、その場面と意味をセットで思い出してね。例文の場面（私のお気に入りの登場人物はウサギです。）もヒントになるよ。"
     },
     {
       "id": "m135",
@@ -1078,7 +1212,8 @@
       "ja": "陽気な",
       "example": "She is always cheerful.",
       "exampleJa": "彼女はいつも陽気です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「陽気な」が必要になる場面を思い浮かべよう。「cheerful」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女はいつも陽気です。）もヒントになるよ。"
     },
     {
       "id": "m136",
@@ -1086,7 +1221,8 @@
       "ja": "市民",
       "example": "Every citizen has rights.",
       "exampleJa": "すべての市民には権利があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「市民」が必要になる場面を思い浮かべよう。「citizen」を見たら、その場面と意味をセットで思い出してね。例文の場面（すべての市民には権利があります。）もヒントになるよ。"
     },
     {
       "id": "m137",
@@ -1094,7 +1230,8 @@
       "ja": "海岸",
       "example": "We walked along the coast.",
       "exampleJa": "私たちは海岸沿いを歩きました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「海岸」が必要になる場面を思い浮かべよう。「coast」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは海岸沿いを歩きました。）もヒントになるよ。"
     },
     {
       "id": "m138",
@@ -1102,7 +1239,8 @@
       "ja": "意思疎通",
       "example": "Good communication is important.",
       "exampleJa": "よい意思疎通は大切です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「意思疎通」が必要になる場面を思い浮かべよう。「communication」を見たら、その場面と意味をセットで思い出してね。例文の場面（よい意思疎通は大切です。）もヒントになるよ。"
     },
     {
       "id": "m139",
@@ -1110,7 +1248,8 @@
       "ja": "創造的な",
       "example": "Children are creative thinkers.",
       "exampleJa": "子どもたちは創造的に考えます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「創造的な」が必要になる場面を思い浮かべよう。「creative」を見たら、その場面と意味をセットで思い出してね。例文の場面（子どもたちは創造的に考えます。）もヒントになるよ。"
     },
     {
       "id": "m140",
@@ -1118,7 +1257,8 @@
       "ja": "群衆",
       "example": "A large crowd gathered there.",
       "exampleJa": "大勢の人がそこに集まりました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「群衆」が必要になる場面を思い浮かべよう。「crowd」を見たら、その場面と意味をセットで思い出してね。例文の場面（大勢の人がそこに集まりました。）もヒントになるよ。"
     },
     {
       "id": "m141",
@@ -1126,7 +1266,8 @@
       "ja": "客",
       "example": "The customer asked a question.",
       "exampleJa": "客は質問をしました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「客」が必要になる場面を思い浮かべよう。「customer」を見たら、その場面と意味をセットで思い出してね。例文の場面（客は質問をしました。）もヒントになるよ。"
     },
     {
       "id": "m142",
@@ -1134,7 +1275,8 @@
       "ja": "決定",
       "example": "It was a difficult decision.",
       "exampleJa": "それは難しい決定でした。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「決定」が必要になる場面を思い浮かべよう。「decision」を見たら、その場面と意味をセットで思い出してね。例文の場面（それは難しい決定でした。）もヒントになるよ。"
     },
     {
       "id": "m143",
@@ -1142,7 +1284,8 @@
       "ja": "深い",
       "example": "The lake is very deep.",
       "exampleJa": "その湖はとても深いです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「深い」が必要になる場面を思い浮かべよう。「deep」を見たら、その場面と意味をセットで思い出してね。例文の場面（その湖はとても深いです。）もヒントになるよ。"
     },
     {
       "id": "m144",
@@ -1150,7 +1293,8 @@
       "ja": "発見する",
       "example": "They discovered a new star.",
       "exampleJa": "彼らは新しい星を発見しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「発見する」が必要になる場面を思い浮かべよう。「discover」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼らは新しい星を発見しました。）もヒントになるよ。"
     },
     {
       "id": "m145",
@@ -1158,7 +1302,8 @@
       "ja": "距離",
       "example": "The distance is about five kilometers.",
       "exampleJa": "距離は約5キロです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「距離」が必要になる場面を思い浮かべよう。「distance」を見たら、その場面と意味をセットで思い出してね。例文の場面（距離は約5キロです。）もヒントになるよ。"
     },
     {
       "id": "m146",
@@ -1166,7 +1311,8 @@
       "ja": "夢",
       "example": "I had a strange dream.",
       "exampleJa": "私は不思議な夢を見ました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「夢」が必要になる場面を思い浮かべよう。「dream」を見たら、その場面と意味をセットで思い出してね。例文の場面（私は不思議な夢を見ました。）もヒントになるよ。"
     },
     {
       "id": "m147",
@@ -1174,7 +1320,8 @@
       "ja": "努力",
       "example": "Your effort will help you improve.",
       "exampleJa": "努力は上達の助けになります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「努力」が必要になる場面を思い浮かべよう。「effort」を見たら、その場面と意味をセットで思い出してね。例文の場面（努力は上達の助けになります。）もヒントになるよ。"
     },
     {
       "id": "m148",
@@ -1182,7 +1329,8 @@
       "ja": "電気",
       "example": "We use electricity every day.",
       "exampleJa": "私たちは毎日電気を使います。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「電気」が必要になる場面を思い浮かべよう。「electricity」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは毎日電気を使います。）もヒントになるよ。"
     },
     {
       "id": "m149",
@@ -1190,7 +1338,8 @@
       "ja": "空の",
       "example": "The bottle is empty.",
       "exampleJa": "そのびんは空です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「空の」が必要になる場面を思い浮かべよう。「empty」を見たら、その場面と意味をセットで思い出してね。例文の場面（そのびんは空です。）もヒントになるよ。"
     },
     {
       "id": "m150",
@@ -1198,7 +1347,8 @@
       "ja": "エネルギー",
       "example": "The sun gives us energy.",
       "exampleJa": "太陽は私たちにエネルギーを与えます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「エネルギー」が必要になる場面を思い浮かべよう。「energy」を見たら、その場面と意味をセットで思い出してね。例文の場面（太陽は私たちにエネルギーを与えます。）もヒントになるよ。"
     },
     {
       "id": "m151",
@@ -1206,7 +1356,8 @@
       "ja": "入り口",
       "example": "Meet me at the main entrance.",
       "exampleJa": "正面入り口で会いましょう。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「入り口」が必要になる場面を思い浮かべよう。「entrance」を見たら、その場面と意味をセットで思い出してね。例文の場面（正面入り口で会いましょう。）もヒントになるよ。"
     },
     {
       "id": "m152",
@@ -1214,7 +1365,8 @@
       "ja": "正確に",
       "example": "That is exactly what I mean.",
       "exampleJa": "それはまさに私の言いたいことです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「正確に」が必要になる場面を思い浮かべよう。「exactly」を見たら、その場面と意味をセットで思い出してね。例文の場面（それはまさに私の言いたいことです。）もヒントになるよ。"
     },
     {
       "id": "m153",
@@ -1222,7 +1374,8 @@
       "ja": "公平な",
       "example": "The teacher made a fair decision.",
       "exampleJa": "先生は公平な判断をしました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「公平な」が必要になる場面を思い浮かべよう。「fair」を見たら、その場面と意味をセットで思い出してね。例文の場面（先生は公平な判断をしました。）もヒントになるよ。"
     },
     {
       "id": "m154",
@@ -1230,7 +1383,8 @@
       "ja": "祭り",
       "example": "The town has a summer festival.",
       "exampleJa": "その町では夏祭りがあります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「祭り」が必要になる場面を思い浮かべよう。「festival」を見たら、その場面と意味をセットで思い出してね。例文の場面（その町では夏祭りがあります。）もヒントになるよ。"
     },
     {
       "id": "m155",
@@ -1238,7 +1392,8 @@
       "ja": "合う、健康な",
       "example": "These shoes fit me well.",
       "exampleJa": "この靴は私によく合います。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「合う、健康な」が必要になる場面を思い浮かべよう。「fit」を見たら、その場面と意味をセットで思い出してね。例文の場面（この靴は私によく合います。）もヒントになるよ。"
     },
     {
       "id": "m156",
@@ -1246,7 +1401,8 @@
       "ja": "流れる",
       "example": "The river flows through the town.",
       "exampleJa": "その川は町を流れています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「流れる」が必要になる場面を思い浮かべよう。「flow」を見たら、その場面と意味をセットで思い出してね。例文の場面（その川は町を流れています。）もヒントになるよ。"
     },
     {
       "id": "m157",
@@ -1254,7 +1410,8 @@
       "ja": "集中する",
       "example": "Please focus on your study.",
       "exampleJa": "勉強に集中してください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「集中する」が必要になる場面を思い浮かべよう。「focus」を見たら、その場面と意味をセットで思い出してね。例文の場面（勉強に集中してください。）もヒントになるよ。"
     },
     {
       "id": "m158",
@@ -1262,7 +1419,8 @@
       "ja": "自由",
       "example": "Freedom is important to people.",
       "exampleJa": "自由は人々にとって大切です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「自由」が必要になる場面を思い浮かべよう。「freedom」を見たら、その場面と意味をセットで思い出してね。例文の場面（自由は人々にとって大切です。）もヒントになるよ。"
     },
     {
       "id": "m159",
@@ -1270,7 +1428,8 @@
       "ja": "親しみやすい",
       "example": "Our new teacher is friendly.",
       "exampleJa": "新しい先生は親しみやすいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「親しみやすい」が必要になる場面を思い浮かべよう。「friendly」を見たら、その場面と意味をセットで思い出してね。例文の場面（新しい先生は親しみやすいです。）もヒントになるよ。"
     },
     {
       "id": "m160",
@@ -1278,7 +1437,8 @@
       "ja": "燃料",
       "example": "The bus needs more fuel.",
       "exampleJa": "バスにはもっと燃料が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「燃料」が必要になる場面を思い浮かべよう。「fuel」を見たら、その場面と意味をセットで思い出してね。例文の場面（バスにはもっと燃料が必要です。）もヒントになるよ。"
     },
     {
       "id": "m161",
@@ -1286,7 +1446,8 @@
       "ja": "寛大な",
       "example": "He is generous with his time.",
       "exampleJa": "彼は時間を惜しみなく使います。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「寛大な」が必要になる場面を思い浮かべよう。「generous」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼は時間を惜しみなく使います。）もヒントになるよ。"
     },
     {
       "id": "m162",
@@ -1294,7 +1455,8 @@
       "ja": "地球規模の",
       "example": "Climate change is a global problem.",
       "exampleJa": "気候変動は地球規模の問題です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「地球規模の」が必要になる場面を思い浮かべよう。「global」を見たら、その場面と意味をセットで思い出してね。例文の場面（気候変動は地球規模の問題です。）もヒントになるよ。"
     },
     {
       "id": "m163",
@@ -1302,7 +1464,8 @@
       "ja": "目標",
       "example": "My goal is to read ten books.",
       "exampleJa": "私の目標は本を10冊読むことです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「目標」が必要になる場面を思い浮かべよう。「goal」を見たら、その場面と意味をセットで思い出してね。例文の場面（私の目標は本を10冊読むことです。）もヒントになるよ。"
     },
     {
       "id": "m164",
@@ -1310,7 +1473,8 @@
       "ja": "正直な",
       "example": "Please be honest with me.",
       "exampleJa": "私に正直に話してください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「正直な」が必要になる場面を思い浮かべよう。「honest」を見たら、その場面と意味をセットで思い出してね。例文の場面（私に正直に話してください。）もヒントになるよ。"
     },
     {
       "id": "m165",
@@ -1318,7 +1482,8 @@
       "ja": "巨大な",
       "example": "We saw a huge whale.",
       "exampleJa": "私たちは巨大なクジラを見ました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「巨大な」が必要になる場面を思い浮かべよう。「huge」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは巨大なクジラを見ました。）もヒントになるよ。"
     },
     {
       "id": "m166",
@@ -1326,7 +1491,8 @@
       "ja": "改善する、上達する",
       "example": "I want to improve my English.",
       "exampleJa": "英語を上達させたいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「改善する、上達する」が必要になる場面を思い浮かべよう。「improve」を見たら、その場面と意味をセットで思い出してね。例文の場面（英語を上達させたいです。）もヒントになるよ。"
     },
     {
       "id": "m167",
@@ -1334,7 +1500,8 @@
       "ja": "含む",
       "example": "The price includes lunch.",
       "exampleJa": "その料金には昼食が含まれています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「含む」が必要になる場面を思い浮かべよう。「include」を見たら、その場面と意味をセットで思い出してね。例文の場面（その料金には昼食が含まれています。）もヒントになるよ。"
     },
     {
       "id": "m168",
@@ -1342,7 +1509,8 @@
       "ja": "増える、増やす",
       "example": "The number of visitors increased.",
       "exampleJa": "訪問者の数が増えました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「増える、増やす」が必要になる場面を思い浮かべよう。「increase」を見たら、その場面と意味をセットで思い出してね。例文の場面（訪問者の数が増えました。）もヒントになるよ。"
     },
     {
       "id": "m169",
@@ -1350,7 +1518,8 @@
       "ja": "その代わりに",
       "example": "Let's walk instead of taking a bus.",
       "exampleJa": "バスに乗る代わりに歩きましょう。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「その代わりに」が必要になる場面を思い浮かべよう。「instead」を見たら、その場面と意味をセットで思い出してね。例文の場面（バスに乗る代わりに歩きましょう。）もヒントになるよ。"
     },
     {
       "id": "m170",
@@ -1358,7 +1527,8 @@
       "ja": "紹介する",
       "example": "Let me introduce my friend.",
       "exampleJa": "友達を紹介させてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「紹介する」が必要になる場面を思い浮かべよう。「introduce」を見たら、その場面と意味をセットで思い出してね。例文の場面（友達を紹介させてください。）もヒントになるよ。"
     },
     {
       "id": "m171",
@@ -1366,7 +1536,8 @@
       "ja": "発明する",
       "example": "He invented a useful tool.",
       "exampleJa": "彼は便利な道具を発明しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「発明する」が必要になる場面を思い浮かべよう。「invent」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼は便利な道具を発明しました。）もヒントになるよ。"
     },
     {
       "id": "m172",
@@ -1374,7 +1545,8 @@
       "ja": "知識",
       "example": "Reading gives us knowledge.",
       "exampleJa": "読書は私たちに知識を与えます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「知識」が必要になる場面を思い浮かべよう。「knowledge」を見たら、その場面と意味をセットで思い出してね。例文の場面（読書は私たちに知識を与えます。）もヒントになるよ。"
     },
     {
       "id": "m173",
@@ -1382,7 +1554,8 @@
       "ja": "指導者",
       "example": "She became the team leader.",
       "exampleJa": "彼女はチームのリーダーになりました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「指導者」が必要になる場面を思い浮かべよう。「leader」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女はチームのリーダーになりました。）もヒントになるよ。"
     },
     {
       "id": "m174",
@@ -1390,7 +1563,8 @@
       "ja": "ありそうな",
       "example": "It is likely to rain.",
       "exampleJa": "雨が降りそうです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「ありそうな」が必要になる場面を思い浮かべよう。「likely」を見たら、その場面と意味をセットで思い出してね。例文の場面（雨が降りそうです。）もヒントになるよ。"
     },
     {
       "id": "m175",
@@ -1398,7 +1572,8 @@
       "ja": "材料、資料",
       "example": "We need more material for the project.",
       "exampleJa": "その計画にはもっと資料が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「材料、資料」が必要になる場面を思い浮かべよう。「material」を見たら、その場面と意味をセットで思い出してね。例文の場面（その計画にはもっと資料が必要です。）もヒントになるよ。"
     },
     {
       "id": "m176",
@@ -1406,7 +1581,8 @@
       "ja": "現代の",
       "example": "This is a modern building.",
       "exampleJa": "これは現代的な建物です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「現代の」が必要になる場面を思い浮かべよう。「modern」を見たら、その場面と意味をセットで思い出してね。例文の場面（これは現代的な建物です。）もヒントになるよ。"
     },
     {
       "id": "m177",
@@ -1414,7 +1590,8 @@
       "ja": "国の",
       "example": "It is a national holiday.",
       "exampleJa": "国民の祝日です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「国の」が必要になる場面を思い浮かべよう。「national」を見たら、その場面と意味をセットで思い出してね。例文の場面（国民の祝日です。）もヒントになるよ。"
     },
     {
       "id": "m178",
@@ -1422,7 +1599,8 @@
       "ja": "自然の",
       "example": "This food has no natural color.",
       "exampleJa": "この食品には天然の色がありません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「自然の」が必要になる場面を思い浮かべよう。「natural」を見たら、その場面と意味をセットで思い出してね。例文の場面（この食品には天然の色がありません。）もヒントになるよ。"
     },
     {
       "id": "m179",
@@ -1430,7 +1608,8 @@
       "ja": "否定的な",
       "example": "Try not to think in a negative way.",
       "exampleJa": "否定的に考えないようにしましょう。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「否定的な」が必要になる場面を思い浮かべよう。「negative」を見たら、その場面と意味をセットで思い出してね。例文の場面（否定的に考えないようにしましょう。）もヒントになるよ。"
     },
     {
       "id": "m180",
@@ -1438,7 +1617,8 @@
       "ja": "機会",
       "example": "This is a good opportunity to learn.",
       "exampleJa": "これは学ぶよい機会です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「機会」が必要になる場面を思い浮かべよう。「opportunity」を見たら、その場面と意味をセットで思い出してね。例文の場面（これは学ぶよい機会です。）もヒントになるよ。"
     },
     {
       "id": "m181",
@@ -1446,7 +1626,8 @@
       "ja": "平和な",
       "example": "It is a peaceful town.",
       "exampleJa": "そこは平和な町です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「平和な」が必要になる場面を思い浮かべよう。「peaceful」を見たら、その場面と意味をセットで思い出してね。例文の場面（そこは平和な町です。）もヒントになるよ。"
     },
     {
       "id": "m182",
@@ -1454,7 +1635,8 @@
       "ja": "演じる、実行する",
       "example": "They performed a traditional dance.",
       "exampleJa": "彼らは伝統的な踊りを披露しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「演じる、実行する」が必要になる場面を思い浮かべよう。「perform」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼らは伝統的な踊りを披露しました。）もヒントになるよ。"
     },
     {
       "id": "m183",
@@ -1462,7 +1644,8 @@
       "ja": "個人的な",
       "example": "That is a personal question.",
       "exampleJa": "それは個人的な質問です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「個人的な」が必要になる場面を思い浮かべよう。「personal」を見たら、その場面と意味をセットで思い出してね。例文の場面（それは個人的な質問です。）もヒントになるよ。"
     },
     {
       "id": "m184",
@@ -1470,7 +1653,8 @@
       "ja": "惑星",
       "example": "Earth is our planet.",
       "exampleJa": "地球は私たちの惑星です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「惑星」が必要になる場面を思い浮かべよう。「planet」を見たら、その場面と意味をセットで思い出してね。例文の場面（地球は私たちの惑星です。）もヒントになるよ。"
     },
     {
       "id": "m185",
@@ -1478,7 +1662,8 @@
       "ja": "人口",
       "example": "The population is growing.",
       "exampleJa": "人口は増えています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「人口」が必要になる場面を思い浮かべよう。「population」を見たら、その場面と意味をセットで思い出してね。例文の場面（人口は増えています。）もヒントになるよ。"
     },
     {
       "id": "m186",
@@ -1486,7 +1671,8 @@
       "ja": "前向きな",
       "example": "She has a positive attitude.",
       "exampleJa": "彼女は前向きな姿勢を持っています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「前向きな」が必要になる場面を思い浮かべよう。「positive」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は前向きな姿勢を持っています。）もヒントになるよ。"
     },
     {
       "id": "m187",
@@ -1494,7 +1680,8 @@
       "ja": "個人の、私的な",
       "example": "This is a private room.",
       "exampleJa": "ここは個室です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「個人の、私的な」が必要になる場面を思い浮かべよう。「private」を見たら、その場面と意味をセットで思い出してね。例文の場面（ここは個室です。）もヒントになるよ。"
     },
     {
       "id": "m188",
@@ -1502,7 +1689,8 @@
       "ja": "公共の",
       "example": "The park is open to the public.",
       "exampleJa": "その公園は一般に開放されています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「公共の」が必要になる場面を思い浮かべよう。「public」を見たら、その場面と意味をセットで思い出してね。例文の場面（その公園は一般に開放されています。）もヒントになるよ。"
     },
     {
       "id": "m189",
@@ -1510,7 +1698,8 @@
       "ja": "減らす",
       "example": "We should reduce waste.",
       "exampleJa": "ごみを減らすべきです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「減らす」が必要になる場面を思い浮かべよう。「reduce」を見たら、その場面と意味をセットで思い出してね。例文の場面（ごみを減らすべきです。）もヒントになるよ。"
     },
     {
       "id": "m190",
@@ -1518,7 +1707,8 @@
       "ja": "関係",
       "example": "They have a good relationship.",
       "exampleJa": "彼らはよい関係を築いています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「関係」が必要になる場面を思い浮かべよう。「relationship」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼らはよい関係を築いています。）もヒントになるよ。"
     },
     {
       "id": "m191",
@@ -1526,7 +1716,8 @@
       "ja": "尊敬する",
       "example": "I respect my coach.",
       "exampleJa": "私はコーチを尊敬しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「尊敬する」が必要になる場面を思い浮かべよう。「respect」を見たら、その場面と意味をセットで思い出してね。例文の場面（私はコーチを尊敬しています。）もヒントになるよ。"
     },
     {
       "id": "m192",
@@ -1534,7 +1725,8 @@
       "ja": "責任がある",
       "example": "You are responsible for this task.",
       "exampleJa": "あなたにはこの仕事の責任があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「責任がある」が必要になる場面を思い浮かべよう。「responsible」を見たら、その場面と意味をセットで思い出してね。例文の場面（あなたにはこの仕事の責任があります。）もヒントになるよ。"
     },
     {
       "id": "m193",
@@ -1542,7 +1734,8 @@
       "ja": "結果",
       "example": "The result was surprising.",
       "exampleJa": "その結果は驚くべきものでした。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「結果」が必要になる場面を思い浮かべよう。「result」を見たら、その場面と意味をセットで思い出してね。例文の場面（その結果は驚くべきものでした。）もヒントになるよ。"
     },
     {
       "id": "m194",
@@ -1550,7 +1743,8 @@
       "ja": "危険、危険性",
       "example": "There is a risk of fire.",
       "exampleJa": "火事の危険があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「危険、危険性」が必要になる場面を思い浮かべよう。「risk」を見たら、その場面と意味をセットで思い出してね。例文の場面（火事の危険があります。）もヒントになるよ。"
     },
     {
       "id": "m195",
@@ -1558,7 +1752,8 @@
       "ja": "役割",
       "example": "Everyone has a role to play.",
       "exampleJa": "誰にでも果たすべき役割があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「役割」が必要になる場面を思い浮かべよう。「role」を見たら、その場面と意味をセットで思い出してね。例文の場面（誰にでも果たすべき役割があります。）もヒントになるよ。"
     },
     {
       "id": "m196",
@@ -1566,7 +1761,8 @@
       "ja": "深刻な",
       "example": "This is a serious problem.",
       "exampleJa": "これは深刻な問題です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「深刻な」が必要になる場面を思い浮かべよう。「serious」を見たら、その場面と意味をセットで思い出してね。例文の場面（これは深刻な問題です。）もヒントになるよ。"
     },
     {
       "id": "m197",
@@ -1574,7 +1770,8 @@
       "ja": "技能",
       "example": "Cooking is a useful skill.",
       "exampleJa": "料理は役に立つ技能です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「技能」が必要になる場面を思い浮かべよう。「skill」を見たら、その場面と意味をセットで思い出してね。例文の場面（料理は役に立つ技能です。）もヒントになるよ。"
     },
     {
       "id": "m198",
@@ -1582,7 +1779,8 @@
       "ja": "解決する",
       "example": "We solved the problem together.",
       "exampleJa": "私たちは一緒に問題を解決しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「解決する」が必要になる場面を思い浮かべよう。「solve」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは一緒に問題を解決しました。）もヒントになるよ。"
     },
     {
       "id": "m199",
@@ -1590,7 +1788,8 @@
       "ja": "広がる、広げる",
       "example": "The news spread quickly.",
       "exampleJa": "その知らせはすぐに広まりました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「広がる、広げる」が必要になる場面を思い浮かべよう。「spread」を見たら、その場面と意味をセットで思い出してね。例文の場面（その知らせはすぐに広まりました。）もヒントになるよ。"
     },
     {
       "id": "m200",
@@ -1598,7 +1797,8 @@
       "ja": "強さ",
       "example": "Teamwork is our strength.",
       "exampleJa": "チームワークが私たちの強みです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「強さ」が必要になる場面を思い浮かべよう。「strength」を見たら、その場面と意味をセットで思い出してね。例文の場面（チームワークが私たちの強みです。）もヒントになるよ。"
     }
   ],
   "high": [
@@ -1608,7 +1808,8 @@
       "ja": "捨てる、放棄する",
       "example": "They abandoned the old plan.",
       "exampleJa": "彼らは古い計画を放棄しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「捨てる、放棄する」が必要になる場面を思い浮かべよう。「abandon」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼らは古い計画を放棄しました。）もヒントになるよ。"
     },
     {
       "id": "h002",
@@ -1616,7 +1817,8 @@
       "ja": "海外へ",
       "example": "She hopes to study abroad.",
       "exampleJa": "彼女は海外留学を望んでいます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「海外へ」が必要になる場面を思い浮かべよう。「abroad」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は海外留学を望んでいます。）もヒントになるよ。"
     },
     {
       "id": "h003",
@@ -1624,7 +1826,8 @@
       "ja": "不在",
       "example": "His absence surprised us.",
       "exampleJa": "彼の不在に私たちは驚きました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「不在」が必要になる場面を思い浮かべよう。「absence」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼の不在に私たちは驚きました。）もヒントになるよ。"
     },
     {
       "id": "h004",
@@ -1632,7 +1835,8 @@
       "ja": "絶対的な",
       "example": "We need absolute silence.",
       "exampleJa": "完全な静けさが必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「絶対的な」が必要になる場面を思い浮かべよう。「absolute」を見たら、その場面と意味をセットで思い出してね。例文の場面（完全な静けさが必要です。）もヒントになるよ。"
     },
     {
       "id": "h005",
@@ -1640,7 +1844,8 @@
       "ja": "学問の",
       "example": "She has strong academic skills.",
       "exampleJa": "彼女は高い学力を持っています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「学問の」が必要になる場面を思い浮かべよう。「academic」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は高い学力を持っています。）もヒントになるよ。"
     },
     {
       "id": "h006",
@@ -1648,7 +1853,8 @@
       "ja": "利用する権利、アクセス",
       "example": "Students have access to the library.",
       "exampleJa": "生徒は図書館を利用できます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「利用する権利、アクセス」が必要になる場面を思い浮かべよう。「access」を見たら、その場面と意味をセットで思い出してね。例文の場面（生徒は図書館を利用できます。）もヒントになるよ。"
     },
     {
       "id": "h007",
@@ -1656,7 +1862,8 @@
       "ja": "成し遂げる",
       "example": "We accomplished our goal.",
       "exampleJa": "私たちは目標を成し遂げました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「成し遂げる」が必要になる場面を思い浮かべよう。「accomplish」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは目標を成し遂げました。）もヒントになるよ。"
     },
     {
       "id": "h008",
@@ -1664,7 +1871,8 @@
       "ja": "正確な",
       "example": "The report is accurate.",
       "exampleJa": "その報告は正確です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「正確な」が必要になる場面を思い浮かべよう。「accurate」を見たら、その場面と意味をセットで思い出してね。例文の場面（その報告は正確です。）もヒントになるよ。"
     },
     {
       "id": "h009",
@@ -1672,7 +1880,8 @@
       "ja": "適応する",
       "example": "Animals adapt to their environment.",
       "exampleJa": "動物は環境に適応します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「適応する」が必要になる場面を思い浮かべよう。「adapt」を見たら、その場面と意味をセットで思い出してね。例文の場面（動物は環境に適応します。）もヒントになるよ。"
     },
     {
       "id": "h010",
@@ -1680,7 +1889,8 @@
       "ja": "十分な",
       "example": "We have adequate time.",
       "exampleJa": "私たちには十分な時間があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「十分な」が必要になる場面を思い浮かべよう。「adequate」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちには十分な時間があります。）もヒントになるよ。"
     },
     {
       "id": "h011",
@@ -1688,7 +1898,8 @@
       "ja": "調整する",
       "example": "You can adjust the volume.",
       "exampleJa": "音量を調整できます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「調整する」が必要になる場面を思い浮かべよう。「adjust」を見たら、その場面と意味をセットで思い出してね。例文の場面（音量を調整できます。）もヒントになるよ。"
     },
     {
       "id": "h012",
@@ -1696,7 +1907,8 @@
       "ja": "運営、行政",
       "example": "The administration announced a new policy.",
       "exampleJa": "行政機関は新しい方針を発表しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「運営、行政」が必要になる場面を思い浮かべよう。「administration」を見たら、その場面と意味をセットで思い出してね。例文の場面（行政機関は新しい方針を発表しました。）もヒントになるよ。"
     },
     {
       "id": "h013",
@@ -1704,7 +1916,8 @@
       "ja": "採用する、養子にする",
       "example": "The city adopted a new system.",
       "exampleJa": "市は新しい制度を採用しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「採用する、養子にする」が必要になる場面を思い浮かべよう。「adopt」を見たら、その場面と意味をセットで思い出してね。例文の場面（市は新しい制度を採用しました。）もヒントになるよ。"
     },
     {
       "id": "h014",
@@ -1712,7 +1925,8 @@
       "ja": "進歩、前進",
       "example": "Technology continues to advance.",
       "exampleJa": "技術は進歩し続けています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「進歩、前進」が必要になる場面を思い浮かべよう。「advance」を見たら、その場面と意味をセットで思い出してね。例文の場面（技術は進歩し続けています。）もヒントになるよ。"
     },
     {
       "id": "h015",
@@ -1720,7 +1934,8 @@
       "ja": "事柄、出来事",
       "example": "It is a private affair.",
       "exampleJa": "それは個人的な事柄です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「事柄、出来事」が必要になる場面を思い浮かべよう。「affair」を見たら、その場面と意味をセットで思い出してね。例文の場面（それは個人的な事柄です。）もヒントになるよ。"
     },
     {
       "id": "h016",
@@ -1728,7 +1943,8 @@
       "ja": "〜する余裕がある",
       "example": "I cannot afford a new computer.",
       "exampleJa": "新しいコンピューターを買う余裕がありません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「〜する余裕がある」が必要になる場面を思い浮かべよう。「afford」を見たら、その場面と意味をセットで思い出してね。例文の場面（新しいコンピューターを買う余裕がありません。）もヒントになるよ。"
     },
     {
       "id": "h017",
@@ -1736,7 +1952,8 @@
       "ja": "機関、代理店",
       "example": "The agency helps local artists.",
       "exampleJa": "その機関は地元の芸術家を支援します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「機関、代理店」が必要になる場面を思い浮かべよう。「agency」を見たら、その場面と意味をセットで思い出してね。例文の場面（その機関は地元の芸術家を支援します。）もヒントになるよ。"
     },
     {
       "id": "h018",
@@ -1744,7 +1961,8 @@
       "ja": "議題",
       "example": "The first item on the agenda is safety.",
       "exampleJa": "議題の最初は安全です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「議題」が必要になる場面を思い浮かべよう。「agenda」を見たら、その場面と意味をセットで思い出してね。例文の場面（議題の最初は安全です。）もヒントになるよ。"
     },
     {
       "id": "h019",
@@ -1752,7 +1970,8 @@
       "ja": "農業",
       "example": "Agriculture is important to the region.",
       "exampleJa": "農業はその地域にとって重要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「農業」が必要になる場面を思い浮かべよう。「agriculture」を見たら、その場面と意味をセットで思い出してね。例文の場面（農業はその地域にとって重要です。）もヒントになるよ。"
     },
     {
       "id": "h020",
@@ -1760,7 +1979,8 @@
       "ja": "援助",
       "example": "The group sent aid to the area.",
       "exampleJa": "その団体は地域に援助を送りました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「援助」が必要になる場面を思い浮かべよう。「aid」を見たら、その場面と意味をセットで思い出してね。例文の場面（その団体は地域に援助を送りました。）もヒントになるよ。"
     },
     {
       "id": "h021",
@@ -1768,7 +1988,8 @@
       "ja": "目的、目指す",
       "example": "Our aim is to reduce waste.",
       "exampleJa": "私たちの目的はごみを減らすことです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「目的、目指す」が必要になる場面を思い浮かべよう。「aim」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちの目的はごみを減らすことです。）もヒントになるよ。"
     },
     {
       "id": "h022",
@@ -1776,7 +1997,8 @@
       "ja": "代わりのもの",
       "example": "We need an alternative solution.",
       "exampleJa": "別の解決策が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「代わりのもの」が必要になる場面を思い浮かべよう。「alternative」を見たら、その場面と意味をセットで思い出してね。例文の場面（別の解決策が必要です。）もヒントになるよ。"
     },
     {
       "id": "h023",
@@ -1784,7 +2006,8 @@
       "ja": "大望",
       "example": "Her ambition is to become a scientist.",
       "exampleJa": "彼女の大望は科学者になることです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「大望」が必要になる場面を思い浮かべよう。「ambition」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女の大望は科学者になることです。）もヒントになるよ。"
     },
     {
       "id": "h024",
@@ -1792,7 +2015,8 @@
       "ja": "不安",
       "example": "Music can reduce anxiety.",
       "exampleJa": "音楽は不安を和らげることがあります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「不安」が必要になる場面を思い浮かべよう。「anxiety」を見たら、その場面と意味をセットで思い出してね。例文の場面（音楽は不安を和らげることがあります。）もヒントになるよ。"
     },
     {
       "id": "h025",
@@ -1800,7 +2024,8 @@
       "ja": "明らかな",
       "example": "It became apparent that he was right.",
       "exampleJa": "彼が正しいことが明らかになりました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「明らかな」が必要になる場面を思い浮かべよう。「apparent」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼が正しいことが明らかになりました。）もヒントになるよ。"
     },
     {
       "id": "h026",
@@ -1808,7 +2033,8 @@
       "ja": "取り組み方、近づく",
       "example": "We need a new approach to the problem.",
       "exampleJa": "その問題への新しい取り組み方が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「取り組み方、近づく」が必要になる場面を思い浮かべよう。「approach」を見たら、その場面と意味をセットで思い出してね。例文の場面（その問題への新しい取り組み方が必要です。）もヒントになるよ。"
     },
     {
       "id": "h027",
@@ -1816,7 +2042,8 @@
       "ja": "適切な",
       "example": "Choose an appropriate title.",
       "exampleJa": "適切な題名を選んでください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「適切な」が必要になる場面を思い浮かべよう。「appropriate」を見たら、その場面と意味をセットで思い出してね。例文の場面（適切な題名を選んでください。）もヒントになるよ。"
     },
     {
       "id": "h028",
@@ -1824,7 +2051,8 @@
       "ja": "承認",
       "example": "The plan needs approval.",
       "exampleJa": "その計画には承認が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「承認」が必要になる場面を思い浮かべよう。「approval」を見たら、その場面と意味をセットで思い出してね。例文の場面（その計画には承認が必要です。）もヒントになるよ。"
     },
     {
       "id": "h029",
@@ -1832,7 +2060,8 @@
       "ja": "生じる",
       "example": "New problems may arise.",
       "exampleJa": "新たな問題が生じるかもしれません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「生じる」が必要になる場面を思い浮かべよう。「arise」を見たら、その場面と意味をセットで思い出してね。例文の場面（新たな問題が生じるかもしれません。）もヒントになるよ。"
     },
     {
       "id": "h030",
@@ -1840,7 +2069,8 @@
       "ja": "側面",
       "example": "We discussed every aspect of the issue.",
       "exampleJa": "私たちはその問題のあらゆる側面を話し合いました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「側面」が必要になる場面を思い浮かべよう。「aspect」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちはその問題のあらゆる側面を話し合いました。）もヒントになるよ。"
     },
     {
       "id": "h031",
@@ -1848,7 +2078,8 @@
       "ja": "評価する",
       "example": "Teachers assess students' progress.",
       "exampleJa": "教師は生徒の進歩を評価します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「評価する」が必要になる場面を思い浮かべよう。「assess」を見たら、その場面と意味をセットで思い出してね。例文の場面（教師は生徒の進歩を評価します。）もヒントになるよ。"
     },
     {
       "id": "h032",
@@ -1856,7 +2087,8 @@
       "ja": "割り当てる",
       "example": "The teacher assigned a project.",
       "exampleJa": "先生は課題を割り当てました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「割り当てる」が必要になる場面を思い浮かべよう。「assign」を見たら、その場面と意味をセットで思い出してね。例文の場面（先生は課題を割り当てました。）もヒントになるよ。"
     },
     {
       "id": "h033",
@@ -1864,7 +2096,8 @@
       "ja": "思い込む、仮定する",
       "example": "Do not assume that everyone agrees.",
       "exampleJa": "全員が賛成だと思い込まないでください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「思い込む、仮定する」が必要になる場面を思い浮かべよう。「assume」を見たら、その場面と意味をセットで思い出してね。例文の場面（全員が賛成だと思い込まないでください。）もヒントになるよ。"
     },
     {
       "id": "h034",
@@ -1872,7 +2105,8 @@
       "ja": "試みる",
       "example": "She attempted to solve the puzzle.",
       "exampleJa": "彼女はそのパズルを解こうとしました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「試みる」が必要になる場面を思い浮かべよう。「attempt」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女はそのパズルを解こうとしました。）もヒントになるよ。"
     },
     {
       "id": "h035",
@@ -1880,7 +2114,8 @@
       "ja": "態度",
       "example": "A positive attitude can help.",
       "exampleJa": "前向きな態度は助けになります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「態度」が必要になる場面を思い浮かべよう。「attitude」を見たら、その場面と意味をセットで思い出してね。例文の場面（前向きな態度は助けになります。）もヒントになるよ。"
     },
     {
       "id": "h036",
@@ -1888,7 +2123,8 @@
       "ja": "権威、当局",
       "example": "The local authority checked the bridge.",
       "exampleJa": "地方当局が橋を点検しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「権威、当局」が必要になる場面を思い浮かべよう。「authority」を見たら、その場面と意味をセットで思い出してね。例文の場面（地方当局が橋を点検しました。）もヒントになるよ。"
     },
     {
       "id": "h037",
@@ -1896,7 +2132,8 @@
       "ja": "気づいている",
       "example": "We are aware of the problem.",
       "exampleJa": "私たちはその問題を認識しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「気づいている」が必要になる場面を思い浮かべよう。「aware」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちはその問題を認識しています。）もヒントになるよ。"
     },
     {
       "id": "h038",
@@ -1904,7 +2141,8 @@
       "ja": "障壁",
       "example": "Language can be a barrier.",
       "exampleJa": "言語が障壁になることがあります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「障壁」が必要になる場面を思い浮かべよう。「barrier」を見たら、その場面と意味をセットで思い出してね。例文の場面（言語が障壁になることがあります。）もヒントになるよ。"
     },
     {
       "id": "h039",
@@ -1912,7 +2150,8 @@
       "ja": "基礎",
       "example": "Trust is the basis of friendship.",
       "exampleJa": "信頼は友情の基礎です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「基礎」が必要になる場面を思い浮かべよう。「basis」を見たら、その場面と意味をセットで思い出してね。例文の場面（信頼は友情の基礎です。）もヒントになるよ。"
     },
     {
       "id": "h040",
@@ -1920,7 +2159,8 @@
       "ja": "能力がある",
       "example": "She is capable of leading the team.",
       "exampleJa": "彼女にはチームを率いる能力があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「能力がある」が必要になる場面を思い浮かべよう。「capable」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女にはチームを率いる能力があります。）もヒントになるよ。"
     },
     {
       "id": "h041",
@@ -1928,7 +2168,8 @@
       "ja": "容量、能力",
       "example": "The hall has a capacity of 500 people.",
       "exampleJa": "そのホールの収容人数は500人です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「容量、能力」が必要になる場面を思い浮かべよう。「capacity」を見たら、その場面と意味をセットで思い出してね。例文の場面（そのホールの収容人数は500人です。）もヒントになるよ。"
     },
     {
       "id": "h042",
@@ -1936,7 +2177,8 @@
       "ja": "職業、経歴",
       "example": "He is thinking about his future career.",
       "exampleJa": "彼は将来の職業について考えています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「職業、経歴」が必要になる場面を思い浮かべよう。「career」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼は将来の職業について考えています。）もヒントになるよ。"
     },
     {
       "id": "h043",
@@ -1944,7 +2186,8 @@
       "ja": "分類",
       "example": "Put each item in the correct category.",
       "exampleJa": "各項目を正しい分類に入れてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「分類」が必要になる場面を思い浮かべよう。「category」を見たら、その場面と意味をセットで思い出してね。例文の場面（各項目を正しい分類に入れてください。）もヒントになるよ。"
     },
     {
       "id": "h044",
@@ -1952,7 +2195,8 @@
       "ja": "状況",
       "example": "We must consider the circumstances.",
       "exampleJa": "私たちは状況を考慮しなければなりません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「状況」が必要になる場面を思い浮かべよう。「circumstance」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは状況を考慮しなければなりません。）もヒントになるよ。"
     },
     {
       "id": "h045",
@@ -1960,7 +2204,8 @@
       "ja": "市民の",
       "example": "The organization provides civil support.",
       "exampleJa": "その団体は市民への支援を提供します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「市民の」が必要になる場面を思い浮かべよう。「civil」を見たら、その場面と意味をセットで思い出してね。例文の場面（その団体は市民への支援を提供します。）もヒントになるよ。"
     },
     {
       "id": "h046",
@@ -1968,7 +2213,8 @@
       "ja": "崩壊する",
       "example": "The old building may collapse.",
       "exampleJa": "その古い建物は崩壊するかもしれません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「崩壊する」が必要になる場面を思い浮かべよう。「collapse」を見たら、その場面と意味をセットで思い出してね。例文の場面（その古い建物は崩壊するかもしれません。）もヒントになるよ。"
     },
     {
       "id": "h047",
@@ -1976,7 +2222,8 @@
       "ja": "同僚",
       "example": "I discussed the idea with a colleague.",
       "exampleJa": "同僚とその考えを話し合いました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「同僚」が必要になる場面を思い浮かべよう。「colleague」を見たら、その場面と意味をセットで思い出してね。例文の場面（同僚とその考えを話し合いました。）もヒントになるよ。"
     },
     {
       "id": "h048",
@@ -1984,7 +2231,8 @@
       "ja": "組み合わせる",
       "example": "Combine the two ideas.",
       "exampleJa": "その2つの考えを組み合わせてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「組み合わせる」が必要になる場面を思い浮かべよう。「combine」を見たら、その場面と意味をセットで思い出してね。例文の場面（その2つの考えを組み合わせてください。）もヒントになるよ。"
     },
     {
       "id": "h049",
@@ -1992,7 +2240,8 @@
       "ja": "意見、コメント",
       "example": "She made a useful comment.",
       "exampleJa": "彼女は役に立つ意見を述べました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「意見、コメント」が必要になる場面を思い浮かべよう。「comment」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は役に立つ意見を述べました。）もヒントになるよ。"
     },
     {
       "id": "h050",
@@ -2000,7 +2249,8 @@
       "ja": "専念する、犯す",
       "example": "He committed himself to the project.",
       "exampleJa": "彼はその計画に専念しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「専念する、犯す」が必要になる場面を思い浮かべよう。「commit」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼はその計画に専念しました。）もヒントになるよ。"
     },
     {
       "id": "h051",
@@ -2008,7 +2258,8 @@
       "ja": "約束、献身",
       "example": "The project requires commitment.",
       "exampleJa": "その計画には献身が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「約束、献身」が必要になる場面を思い浮かべよう。「commitment」を見たら、その場面と意味をセットで思い出してね。例文の場面（その計画には献身が必要です。）もヒントになるよ。"
     },
     {
       "id": "h052",
@@ -2016,7 +2267,8 @@
       "ja": "委員会、委託",
       "example": "The commission reviewed the proposal.",
       "exampleJa": "委員会は提案を検討しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「委員会、委託」が必要になる場面を思い浮かべよう。「commission」を見たら、その場面と意味をセットで思い出してね。例文の場面（委員会は提案を検討しました。）もヒントになるよ。"
     },
     {
       "id": "h053",
@@ -2024,7 +2276,8 @@
       "ja": "補償する",
       "example": "The company compensated the customers.",
       "exampleJa": "会社は顧客に補償しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「補償する」が必要になる場面を思い浮かべよう。「compensate」を見たら、その場面と意味をセットで思い出してね。例文の場面（会社は顧客に補償しました。）もヒントになるよ。"
     },
     {
       "id": "h054",
@@ -2032,7 +2285,8 @@
       "ja": "競争する",
       "example": "Several teams will compete.",
       "exampleJa": "いくつかのチームが競争します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「競争する」が必要になる場面を思い浮かべよう。「compete」を見たら、その場面と意味をセットで思い出してね。例文の場面（いくつかのチームが競争します。）もヒントになるよ。"
     },
     {
       "id": "h055",
@@ -2040,7 +2294,8 @@
       "ja": "競争、競技会",
       "example": "The competition starts tomorrow.",
       "exampleJa": "その競技会は明日始まります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「競争、競技会」が必要になる場面を思い浮かべよう。「competition」を見たら、その場面と意味をセットで思い出してね。例文の場面（その競技会は明日始まります。）もヒントになるよ。"
     },
     {
       "id": "h056",
@@ -2048,7 +2303,8 @@
       "ja": "複雑さ",
       "example": "We did not expect this complexity.",
       "exampleJa": "これほど複雑だとは予想していませんでした。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「複雑さ」が必要になる場面を思い浮かべよう。「complexity」を見たら、その場面と意味をセットで思い出してね。例文の場面（これほど複雑だとは予想していませんでした。）もヒントになるよ。"
     },
     {
       "id": "h057",
@@ -2056,7 +2312,8 @@
       "ja": "構成要素",
       "example": "Trust is an important component of a team.",
       "exampleJa": "信頼はチームの重要な構成要素です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「構成要素」が必要になる場面を思い浮かべよう。「component」を見たら、その場面と意味をセットで思い出してね。例文の場面（信頼はチームの重要な構成要素です。）もヒントになるよ。"
     },
     {
       "id": "h058",
@@ -2064,7 +2321,8 @@
       "ja": "結論づける",
       "example": "We concluded that the plan was useful.",
       "exampleJa": "私たちはその計画が役立つと結論づけました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「結論づける」が必要になる場面を思い浮かべよう。「conclude」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちはその計画が役立つと結論づけました。）もヒントになるよ。"
     },
     {
       "id": "h059",
@@ -2072,7 +2330,8 @@
       "ja": "行う、実施する",
       "example": "The students conducted an experiment.",
       "exampleJa": "生徒たちは実験を行いました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「行う、実施する」が必要になる場面を思い浮かべよう。「conduct」を見たら、その場面と意味をセットで思い出してね。例文の場面（生徒たちは実験を行いました。）もヒントになるよ。"
     },
     {
       "id": "h060",
@@ -2080,7 +2339,8 @@
       "ja": "結果、影響",
       "example": "Every choice has a consequence.",
       "exampleJa": "すべての選択には結果が伴います。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「結果、影響」が必要になる場面を思い浮かべよう。「consequence」を見たら、その場面と意味をセットで思い出してね。例文の場面（すべての選択には結果が伴います。）もヒントになるよ。"
     },
     {
       "id": "h061",
@@ -2088,7 +2348,8 @@
       "ja": "かなりの",
       "example": "The project needs considerable time.",
       "exampleJa": "その計画にはかなりの時間が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「かなりの」が必要になる場面を思い浮かべよう。「considerable」を見たら、その場面と意味をセットで思い出してね。例文の場面（その計画にはかなりの時間が必要です。）もヒントになるよ。"
     },
     {
       "id": "h062",
@@ -2096,7 +2357,8 @@
       "ja": "一貫した",
       "example": "Her work is always consistent.",
       "exampleJa": "彼女の仕事はいつも一貫しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「一貫した」が必要になる場面を思い浮かべよう。「consistent」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女の仕事はいつも一貫しています。）もヒントになるよ。"
     },
     {
       "id": "h063",
@@ -2104,7 +2366,8 @@
       "ja": "絶え間ない",
       "example": "The machine makes a constant noise.",
       "exampleJa": "その機械は絶えず音を立てます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「絶え間ない」が必要になる場面を思い浮かべよう。「constant」を見たら、その場面と意味をセットで思い出してね。例文の場面（その機械は絶えず音を立てます。）もヒントになるよ。"
     },
     {
       "id": "h064",
@@ -2112,7 +2375,8 @@
       "ja": "消費する",
       "example": "Cars consume a lot of energy.",
       "exampleJa": "車は多くのエネルギーを消費します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「消費する」が必要になる場面を思い浮かべよう。「consume」を見たら、その場面と意味をセットで思い出してね。例文の場面（車は多くのエネルギーを消費します。）もヒントになるよ。"
     },
     {
       "id": "h065",
@@ -2120,7 +2384,8 @@
       "ja": "現代の",
       "example": "The museum shows contemporary art.",
       "exampleJa": "その博物館は現代美術を展示しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「現代の」が必要になる場面を思い浮かべよう。「contemporary」を見たら、その場面と意味をセットで思い出してね。例文の場面（その博物館は現代美術を展示しています。）もヒントになるよ。"
     },
     {
       "id": "h066",
@@ -2128,7 +2393,8 @@
       "ja": "貢献する",
       "example": "Everyone can contribute to the project.",
       "exampleJa": "誰もがその計画に貢献できます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「貢献する」が必要になる場面を思い浮かべよう。「contribute」を見たら、その場面と意味をセットで思い出してね。例文の場面（誰もがその計画に貢献できます。）もヒントになるよ。"
     },
     {
       "id": "h067",
@@ -2136,7 +2402,8 @@
       "ja": "貢献",
       "example": "Her contribution was valuable.",
       "exampleJa": "彼女の貢献は価値がありました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「貢献」が必要になる場面を思い浮かべよう。「contribution」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女の貢献は価値がありました。）もヒントになるよ。"
     },
     {
       "id": "h068",
@@ -2144,7 +2411,8 @@
       "ja": "議論を呼ぶ",
       "example": "It is a controversial topic.",
       "exampleJa": "それは議論を呼ぶ話題です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「議論を呼ぶ」が必要になる場面を思い浮かべよう。「controversial」を見たら、その場面と意味をセットで思い出してね。例文の場面（それは議論を呼ぶ話題です。）もヒントになるよ。"
     },
     {
       "id": "h069",
@@ -2152,7 +2420,8 @@
       "ja": "慣習、会議",
       "example": "The convention attracts many visitors.",
       "exampleJa": "その大会には多くの人が集まります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「慣習、会議」が必要になる場面を思い浮かべよう。「convention」を見たら、その場面と意味をセットで思い出してね。例文の場面（その大会には多くの人が集まります。）もヒントになるよ。"
     },
     {
       "id": "h070",
@@ -2160,7 +2429,8 @@
       "ja": "協力する",
       "example": "The two groups agreed to cooperate.",
       "exampleJa": "その2つの団体は協力することに同意しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「協力する」が必要になる場面を思い浮かべよう。「cooperate」を見たら、その場面と意味をセットで思い出してね。例文の場面（その2つの団体は協力することに同意しました。）もヒントになるよ。"
     },
     {
       "id": "h071",
@@ -2168,7 +2438,8 @@
       "ja": "協力",
       "example": "Cooperation is necessary for success.",
       "exampleJa": "成功には協力が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「協力」が必要になる場面を思い浮かべよう。「cooperation」を見たら、その場面と意味をセットで思い出してね。例文の場面（成功には協力が必要です。）もヒントになるよ。"
     },
     {
       "id": "h072",
@@ -2176,7 +2447,8 @@
       "ja": "調整する",
       "example": "She coordinates the volunteers.",
       "exampleJa": "彼女はボランティアを調整しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「調整する」が必要になる場面を思い浮かべよう。「coordinate」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女はボランティアを調整しています。）もヒントになるよ。"
     },
     {
       "id": "h073",
@@ -2184,7 +2456,8 @@
       "ja": "企業の",
       "example": "The company has a corporate office in Tokyo.",
       "exampleJa": "その会社は東京に本社があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「企業の」が必要になる場面を思い浮かべよう。「corporate」を見たら、その場面と意味をセットで思い出してね。例文の場面（その会社は東京に本社があります。）もヒントになるよ。"
     },
     {
       "id": "h074",
@@ -2192,7 +2465,8 @@
       "ja": "一致する、文通する",
       "example": "The results correspond to our expectations.",
       "exampleJa": "結果は私たちの予想と一致しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「一致する、文通する」が必要になる場面を思い浮かべよう。「correspond」を見たら、その場面と意味をセットで思い出してね。例文の場面（結果は私たちの予想と一致しています。）もヒントになるよ。"
     },
     {
       "id": "h075",
@@ -2200,7 +2474,8 @@
       "ja": "基準",
       "example": "We need clear criteria.",
       "exampleJa": "明確な基準が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「基準」が必要になる場面を思い浮かべよう。「criteria」を見たら、その場面と意味をセットで思い出してね。例文の場面（明確な基準が必要です。）もヒントになるよ。"
     },
     {
       "id": "h076",
@@ -2208,7 +2483,8 @@
       "ja": "批判的な、重大な",
       "example": "Critical thinking is useful.",
       "exampleJa": "批判的思考は役に立ちます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「批判的な、重大な」が必要になる場面を思い浮かべよう。「critical」を見たら、その場面と意味をセットで思い出してね。例文の場面（批判的思考は役に立ちます。）もヒントになるよ。"
     },
     {
       "id": "h077",
@@ -2216,7 +2492,8 @@
       "ja": "極めて重要な",
       "example": "Timing is crucial.",
       "exampleJa": "タイミングは極めて重要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「極めて重要な」が必要になる場面を思い浮かべよう。「crucial」を見たら、その場面と意味をセットで思い出してね。例文の場面（タイミングは極めて重要です。）もヒントになるよ。"
     },
     {
       "id": "h078",
@@ -2224,7 +2501,8 @@
       "ja": "通貨",
       "example": "The yen is Japan's currency.",
       "exampleJa": "円は日本の通貨です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「通貨」が必要になる場面を思い浮かべよう。「currency」を見たら、その場面と意味をセットで思い出してね。例文の場面（円は日本の通貨です。）もヒントになるよ。"
     },
     {
       "id": "h079",
@@ -2232,7 +2510,8 @@
       "ja": "減少する、断る",
       "example": "The number of birds declined.",
       "exampleJa": "鳥の数が減少しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「減少する、断る」が必要になる場面を思い浮かべよう。「decline」を見たら、その場面と意味をセットで思い出してね。例文の場面（鳥の数が減少しました。）もヒントになるよ。"
     },
     {
       "id": "h080",
@@ -2240,7 +2519,8 @@
       "ja": "ささげる",
       "example": "She dedicated her time to helping others.",
       "exampleJa": "彼女は人を助けることに時間をささげました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「ささげる」が必要になる場面を思い浮かべよう。「dedicate」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は人を助けることに時間をささげました。）もヒントになるよ。"
     },
     {
       "id": "h081",
@@ -2248,7 +2528,8 @@
       "ja": "示す、実演する",
       "example": "The experiment demonstrates the idea.",
       "exampleJa": "その実験はその考えを示しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「示す、実演する」が必要になる場面を思い浮かべよう。「demonstrate」を見たら、その場面と意味をセットで思い出してね。例文の場面（その実験はその考えを示しています。）もヒントになるよ。"
     },
     {
       "id": "h082",
@@ -2256,7 +2537,8 @@
       "ja": "否定する",
       "example": "He denied the report.",
       "exampleJa": "彼はその報告を否定しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「否定する」が必要になる場面を思い浮かべよう。「deny」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼はその報告を否定しました。）もヒントになるよ。"
     },
     {
       "id": "h083",
@@ -2264,7 +2546,8 @@
       "ja": "由来する",
       "example": "The word derives from Latin.",
       "exampleJa": "その語はラテン語に由来します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「由来する」が必要になる場面を思い浮かべよう。「derive」を見たら、その場面と意味をセットで思い出してね。例文の場面（その語はラテン語に由来します。）もヒントになるよ。"
     },
     {
       "id": "h084",
@@ -2272,7 +2555,8 @@
       "ja": "〜にもかかわらず",
       "example": "Despite the rain, the event continued.",
       "exampleJa": "雨にもかかわらず、行事は続きました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「〜にもかかわらず」が必要になる場面を思い浮かべよう。「despite」を見たら、その場面と意味をセットで思い出してね。例文の場面（雨にもかかわらず、行事は続きました。）もヒントになるよ。"
     },
     {
       "id": "h085",
@@ -2280,7 +2564,8 @@
       "ja": "区別する",
       "example": "It is hard to distinguish the twins.",
       "exampleJa": "その双子を見分けるのは難しいです。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「区別する」が必要になる場面を思い浮かべよう。「distinguish」を見たら、その場面と意味をセットで思い出してね。例文の場面（その双子を見分けるのは難しいです。）もヒントになるよ。"
     },
     {
       "id": "h086",
@@ -2288,7 +2573,8 @@
       "ja": "多様な",
       "example": "The city has a diverse population.",
       "exampleJa": "その都市には多様な人々が暮らしています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「多様な」が必要になる場面を思い浮かべよう。「diverse」を見たら、その場面と意味をセットで思い出してね。例文の場面（その都市には多様な人々が暮らしています。）もヒントになるよ。"
     },
     {
       "id": "h087",
@@ -2296,7 +2582,8 @@
       "ja": "国内の、家庭の",
       "example": "Domestic travel became popular.",
       "exampleJa": "国内旅行が人気になりました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「国内の、家庭の」が必要になる場面を思い浮かべよう。「domestic」を見たら、その場面と意味をセットで思い出してね。例文の場面（国内旅行が人気になりました。）もヒントになるよ。"
     },
     {
       "id": "h088",
@@ -2304,7 +2591,8 @@
       "ja": "支配的な",
       "example": "English is dominant in this field.",
       "exampleJa": "この分野では英語が優勢です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「支配的な」が必要になる場面を思い浮かべよう。「dominant」を見たら、その場面と意味をセットで思い出してね。例文の場面（この分野では英語が優勢です。）もヒントになるよ。"
     },
     {
       "id": "h089",
@@ -2312,7 +2600,8 @@
       "ja": "経済の",
       "example": "The country faces economic problems.",
       "exampleJa": "その国は経済問題に直面しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「経済の」が必要になる場面を思い浮かべよう。「economic」を見たら、その場面と意味をセットで思い出してね。例文の場面（その国は経済問題に直面しています。）もヒントになるよ。"
     },
     {
       "id": "h090",
@@ -2320,7 +2609,8 @@
       "ja": "経済",
       "example": "Tourism supports the local economy.",
       "exampleJa": "観光は地域経済を支えています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「経済」が必要になる場面を思い浮かべよう。「economy」を見たら、その場面と意味をセットで思い出してね。例文の場面（観光は地域経済を支えています。）もヒントになるよ。"
     },
     {
       "id": "h091",
@@ -2328,7 +2618,8 @@
       "ja": "現れる",
       "example": "A new pattern emerged.",
       "exampleJa": "新しい傾向が現れました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「現れる」が必要になる場面を思い浮かべよう。「emerge」を見たら、その場面と意味をセットで思い出してね。例文の場面（新しい傾向が現れました。）もヒントになるよ。"
     },
     {
       "id": "h092",
@@ -2336,7 +2627,8 @@
       "ja": "強調",
       "example": "The course places emphasis on speaking.",
       "exampleJa": "その講座は会話を重視しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「強調」が必要になる場面を思い浮かべよう。「emphasis」を見たら、その場面と意味をセットで思い出してね。例文の場面（その講座は会話を重視しています。）もヒントになるよ。"
     },
     {
       "id": "h093",
@@ -2344,7 +2636,8 @@
       "ja": "可能にする",
       "example": "The app enables users to study offline.",
       "exampleJa": "そのアプリは利用者がオフラインで学習することを可能にします。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「可能にする」が必要になる場面を思い浮かべよう。「enable」を見たら、その場面と意味をセットで思い出してね。例文の場面（そのアプリは利用者がオフラインで学習することを可能にします。）もヒントになるよ。"
     },
     {
       "id": "h094",
@@ -2352,7 +2645,8 @@
       "ja": "遭遇する",
       "example": "We encountered a difficult question.",
       "exampleJa": "私たちは難しい問題に出会いました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「遭遇する」が必要になる場面を思い浮かべよう。「encounter」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは難しい問題に出会いました。）もヒントになるよ。"
     },
     {
       "id": "h095",
@@ -2360,7 +2654,8 @@
       "ja": "従事する、関わる",
       "example": "Students engage in group activities.",
       "exampleJa": "生徒たちはグループ活動に参加します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「従事する、関わる」が必要になる場面を思い浮かべよう。「engage」を見たら、その場面と意味をセットで思い出してね。例文の場面（生徒たちはグループ活動に参加します。）もヒントになるよ。"
     },
     {
       "id": "h096",
@@ -2368,7 +2663,8 @@
       "ja": "高める",
       "example": "The new design enhances safety.",
       "exampleJa": "新しい設計は安全性を高めます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「高める」が必要になる場面を思い浮かべよう。「enhance」を見たら、その場面と意味をセットで思い出してね。例文の場面（新しい設計は安全性を高めます。）もヒントになるよ。"
     },
     {
       "id": "h097",
@@ -2376,7 +2672,8 @@
       "ja": "確実にする",
       "example": "Please ensure that the door is locked.",
       "exampleJa": "ドアに鍵がかかっていることを確認してください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「確実にする」が必要になる場面を思い浮かべよう。「ensure」を見たら、その場面と意味をセットで思い出してね。例文の場面（ドアに鍵がかかっていることを確認してください。）もヒントになるよ。"
     },
     {
       "id": "h098",
@@ -2384,7 +2681,8 @@
       "ja": "設立する",
       "example": "They established a local museum.",
       "exampleJa": "彼らは地域の博物館を設立しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「設立する」が必要になる場面を思い浮かべよう。「establish」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼らは地域の博物館を設立しました。）もヒントになるよ。"
     },
     {
       "id": "h099",
@@ -2392,7 +2690,8 @@
       "ja": "評価する",
       "example": "We evaluated the results carefully.",
       "exampleJa": "私たちは結果を注意深く評価しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「評価する」が必要になる場面を思い浮かべよう。「evaluate」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは結果を注意深く評価しました。）もヒントになるよ。"
     },
     {
       "id": "h100",
@@ -2400,7 +2699,8 @@
       "ja": "最終的に",
       "example": "She eventually found the answer.",
       "exampleJa": "彼女は最終的に答えを見つけました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「最終的に」が必要になる場面を思い浮かべよう。「eventually」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女は最終的に答えを見つけました。）もヒントになるよ。"
     },
     {
       "id": "h101",
@@ -2408,7 +2708,8 @@
       "ja": "進化する",
       "example": "Languages evolve over time.",
       "exampleJa": "言語は時とともに変化します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「進化する」が必要になる場面を思い浮かべよう。「evolve」を見たら、その場面と意味をセットで思い出してね。例文の場面（言語は時とともに変化します。）もヒントになるよ。"
     },
     {
       "id": "h102",
@@ -2416,7 +2717,8 @@
       "ja": "超える",
       "example": "The cost may exceed our budget.",
       "exampleJa": "費用は予算を超えるかもしれません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「超える」が必要になる場面を思い浮かべよう。「exceed」を見たら、その場面と意味をセットで思い出してね。例文の場面（費用は予算を超えるかもしれません。）もヒントになるよ。"
     },
     {
       "id": "h103",
@@ -2424,7 +2726,8 @@
       "ja": "除外する",
       "example": "The price excludes tax.",
       "exampleJa": "その価格には税金が含まれていません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「除外する」が必要になる場面を思い浮かべよう。「exclude」を見たら、その場面と意味をセットで思い出してね。例文の場面（その価格には税金が含まれていません。）もヒントになるよ。"
     },
     {
       "id": "h104",
@@ -2432,7 +2735,8 @@
       "ja": "拡大する",
       "example": "The business plans to expand.",
       "exampleJa": "その事業は拡大を計画しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「拡大する」が必要になる場面を思い浮かべよう。「expand」を見たら、その場面と意味をセットで思い出してね。例文の場面（その事業は拡大を計画しています。）もヒントになるよ。"
     },
     {
       "id": "h105",
@@ -2440,7 +2744,8 @@
       "ja": "明確な",
       "example": "The instructions are explicit.",
       "exampleJa": "指示は明確です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「明確な」が必要になる場面を思い浮かべよう。「explicit」を見たら、その場面と意味をセットで思い出してね。例文の場面（指示は明確です。）もヒントになるよ。"
     },
     {
       "id": "h106",
@@ -2448,7 +2753,8 @@
       "ja": "接すること、露出",
       "example": "Exposure to different ideas is valuable.",
       "exampleJa": "さまざまな考えに触れることは価値があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「接すること、露出」が必要になる場面を思い浮かべよう。「exposure」を見たら、その場面と意味をセットで思い出してね。例文の場面（さまざまな考えに触れることは価値があります。）もヒントになるよ。"
     },
     {
       "id": "h107",
@@ -2456,7 +2762,8 @@
       "ja": "程度、範囲",
       "example": "We do not know the full extent of the damage.",
       "exampleJa": "被害の全容は分かっていません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「程度、範囲」が必要になる場面を思い浮かべよう。「extent」を見たら、その場面と意味をセットで思い出してね。例文の場面（被害の全容は分かっていません。）もヒントになるよ。"
     },
     {
       "id": "h108",
@@ -2464,7 +2771,8 @@
       "ja": "外部の",
       "example": "External factors affected the result.",
       "exampleJa": "外部要因が結果に影響しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「外部の」が必要になる場面を思い浮かべよう。「external」を見たら、その場面と意味をセットで思い出してね。例文の場面（外部要因が結果に影響しました。）もヒントになるよ。"
     },
     {
       "id": "h109",
@@ -2472,7 +2780,8 @@
       "ja": "促進する",
       "example": "The tool facilitates communication.",
       "exampleJa": "その道具は意思疎通を促進します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「促進する」が必要になる場面を思い浮かべよう。「facilitate」を見たら、その場面と意味をセットで思い出してね。例文の場面（その道具は意思疎通を促進します。）もヒントになるよ。"
     },
     {
       "id": "h110",
@@ -2480,7 +2789,8 @@
       "ja": "要因",
       "example": "Cost is an important factor.",
       "exampleJa": "費用は重要な要因です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「要因」が必要になる場面を思い浮かべよう。「factor」を見たら、その場面と意味をセットで思い出してね。例文の場面（費用は重要な要因です。）もヒントになるよ。"
     },
     {
       "id": "h111",
@@ -2488,7 +2798,8 @@
       "ja": "財政の、金融の",
       "example": "The school received financial support.",
       "exampleJa": "学校は資金援助を受けました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「財政の、金融の」が必要になる場面を思い浮かべよう。「financial」を見たら、その場面と意味をセットで思い出してね。例文の場面（学校は資金援助を受けました。）もヒントになるよ。"
     },
     {
       "id": "h112",
@@ -2496,7 +2807,8 @@
       "ja": "柔軟な",
       "example": "We need a flexible schedule.",
       "exampleJa": "柔軟な予定が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「柔軟な」が必要になる場面を思い浮かべよう。「flexible」を見たら、その場面と意味をセットで思い出してね。例文の場面（柔軟な予定が必要です。）もヒントになるよ。"
     },
     {
       "id": "h113",
@@ -2504,7 +2816,8 @@
       "ja": "基本的な",
       "example": "Trust is fundamental to teamwork.",
       "exampleJa": "信頼はチームワークの基本です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「基本的な」が必要になる場面を思い浮かべよう。「fundamental」を見たら、その場面と意味をセットで思い出してね。例文の場面（信頼はチームワークの基本です。）もヒントになるよ。"
     },
     {
       "id": "h114",
@@ -2512,7 +2825,8 @@
       "ja": "資金提供",
       "example": "The project needs more funding.",
       "exampleJa": "その計画にはさらに資金が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「資金提供」が必要になる場面を思い浮かべよう。「funding」を見たら、その場面と意味をセットで思い出してね。例文の場面（その計画にはさらに資金が必要です。）もヒントになるよ。"
     },
     {
       "id": "h115",
@@ -2520,7 +2834,8 @@
       "ja": "生み出す",
       "example": "The system generates electricity.",
       "exampleJa": "そのシステムは電気を生み出します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「生み出す」が必要になる場面を思い浮かべよう。「generate」を見たら、その場面と意味をセットで思い出してね。例文の場面（そのシステムは電気を生み出します。）もヒントになるよ。"
     },
     {
       "id": "h116",
@@ -2528,7 +2843,8 @@
       "ja": "影響",
       "example": "The decision had a major impact.",
       "exampleJa": "その決定は大きな影響を与えました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「影響」が必要になる場面を思い浮かべよう。「impact」を見たら、その場面と意味をセットで思い出してね。例文の場面（その決定は大きな影響を与えました。）もヒントになるよ。"
     },
     {
       "id": "h117",
@@ -2536,7 +2852,8 @@
       "ja": "実行する",
       "example": "The school implemented a new program.",
       "exampleJa": "学校は新しい計画を実行しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「実行する」が必要になる場面を思い浮かべよう。「implement」を見たら、その場面と意味をセットで思い出してね。例文の場面（学校は新しい計画を実行しました。）もヒントになるよ。"
     },
     {
       "id": "h118",
@@ -2544,7 +2861,8 @@
       "ja": "影響、含意",
       "example": "We considered the implications of the change.",
       "exampleJa": "私たちはその変化の影響を考えました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「影響、含意」が必要になる場面を思い浮かべよう。「implication」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちはその変化の影響を考えました。）もヒントになるよ。"
     },
     {
       "id": "h119",
@@ -2552,7 +2870,8 @@
       "ja": "暗に示す",
       "example": "His words imply that he agrees.",
       "exampleJa": "彼の言葉は賛成を暗に示しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「暗に示す」が必要になる場面を思い浮かべよう。「imply」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼の言葉は賛成を暗に示しています。）もヒントになるよ。"
     },
     {
       "id": "h120",
@@ -2560,7 +2879,8 @@
       "ja": "動機づけ",
       "example": "The prize is an incentive to participate.",
       "exampleJa": "その賞は参加する動機づけになります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「動機づけ」が必要になる場面を思い浮かべよう。「incentive」を見たら、その場面と意味をセットで思い出してね。例文の場面（その賞は参加する動機づけになります。）もヒントになるよ。"
     },
     {
       "id": "h121",
@@ -2568,7 +2888,8 @@
       "ja": "収入",
       "example": "The family has a stable income.",
       "exampleJa": "その家族には安定した収入があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「収入」が必要になる場面を思い浮かべよう。「income」を見たら、その場面と意味をセットで思い出してね。例文の場面（その家族には安定した収入があります。）もヒントになるよ。"
     },
     {
       "id": "h122",
@@ -2576,7 +2897,8 @@
       "ja": "示す",
       "example": "The chart indicates a rise in sales.",
       "exampleJa": "その図は売上の増加を示しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「示す」が必要になる場面を思い浮かべよう。「indicate」を見たら、その場面と意味をセットで思い出してね。例文の場面（その図は売上の増加を示しています。）もヒントになるよ。"
     },
     {
       "id": "h123",
@@ -2584,7 +2906,8 @@
       "ja": "避けられない",
       "example": "Some change is inevitable.",
       "exampleJa": "ある程度の変化は避けられません。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「避けられない」が必要になる場面を思い浮かべよう。「inevitable」を見たら、その場面と意味をセットで思い出してね。例文の場面（ある程度の変化は避けられません。）もヒントになるよ。"
     },
     {
       "id": "h124",
@@ -2592,7 +2915,8 @@
       "ja": "社会基盤",
       "example": "Good roads are part of infrastructure.",
       "exampleJa": "よい道路は社会基盤の一部です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「社会基盤」が必要になる場面を思い浮かべよう。「infrastructure」を見たら、その場面と意味をセットで思い出してね。例文の場面（よい道路は社会基盤の一部です。）もヒントになるよ。"
     },
     {
       "id": "h125",
@@ -2600,7 +2924,8 @@
       "ja": "最初の",
       "example": "The initial plan was simple.",
       "exampleJa": "最初の計画は簡単でした。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「最初の」が必要になる場面を思い浮かべよう。「initial」を見たら、その場面と意味をセットで思い出してね。例文の場面（最初の計画は簡単でした。）もヒントになるよ。"
     },
     {
       "id": "h126",
@@ -2608,7 +2933,8 @@
       "ja": "主導権、自発性",
       "example": "She took the initiative in the project.",
       "exampleJa": "彼女はその計画で率先して行動しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「主導権、自発性」が必要になる場面を思い浮かべよう。「initiative」を見たら、その場面と意味をセットで思い出してね。例文の場面（彼女はその計画で率先して行動しました。）もヒントになるよ。"
     },
     {
       "id": "h127",
@@ -2616,7 +2942,8 @@
       "ja": "革新",
       "example": "Innovation can improve daily life.",
       "exampleJa": "革新は日常生活を改善できます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「革新」が必要になる場面を思い浮かべよう。「innovation」を見たら、その場面と意味をセットで思い出してね。例文の場面（革新は日常生活を改善できます。）もヒントになるよ。"
     },
     {
       "id": "h128",
@@ -2624,7 +2951,8 @@
       "ja": "洞察",
       "example": "The book offers insight into history.",
       "exampleJa": "その本は歴史への洞察を与えてくれます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「洞察」が必要になる場面を思い浮かべよう。「insight」を見たら、その場面と意味をセットで思い出してね。例文の場面（その本は歴史への洞察を与えてくれます。）もヒントになるよ。"
     },
     {
       "id": "h129",
@@ -2632,7 +2960,8 @@
       "ja": "例",
       "example": "For instance, consider this case.",
       "exampleJa": "例えば、この事例を考えてください。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「例」が必要になる場面を思い浮かべよう。「instance」を見たら、その場面と意味をセットで思い出してね。例文の場面（例えば、この事例を考えてください。）もヒントになるよ。"
     },
     {
       "id": "h130",
@@ -2640,7 +2969,8 @@
       "ja": "機関、制度",
       "example": "The institution supports research.",
       "exampleJa": "その機関は研究を支援しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「機関、制度」が必要になる場面を思い浮かべよう。「institution」を見たら、その場面と意味をセットで思い出してね。例文の場面（その機関は研究を支援しています。）もヒントになるよ。"
     },
     {
       "id": "h131",
@@ -2648,7 +2978,8 @@
       "ja": "統合する",
       "example": "The program integrates art and science.",
       "exampleJa": "その計画は芸術と科学を統合しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「統合する」が必要になる場面を思い浮かべよう。「integrate」を見たら、その場面と意味をセットで思い出してね。例文の場面（その計画は芸術と科学を統合しています。）もヒントになるよ。"
     },
     {
       "id": "h132",
@@ -2656,7 +2987,8 @@
       "ja": "解釈する",
       "example": "How do you interpret the poem?",
       "exampleJa": "その詩をどのように解釈しますか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「解釈する」が必要になる場面を思い浮かべよう。「interpret」を見たら、その場面と意味をセットで思い出してね。例文の場面（その詩をどのように解釈しますか。）もヒントになるよ。"
     },
     {
       "id": "h133",
@@ -2664,7 +2996,8 @@
       "ja": "調査する",
       "example": "The team investigated the cause.",
       "exampleJa": "チームは原因を調査しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「調査する」が必要になる場面を思い浮かべよう。「investigate」を見たら、その場面と意味をセットで思い出してね。例文の場面（チームは原因を調査しました。）もヒントになるよ。"
     },
     {
       "id": "h134",
@@ -2672,7 +3005,8 @@
       "ja": "投資",
       "example": "Education is an investment in the future.",
       "exampleJa": "教育は未来への投資です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「投資」が必要になる場面を思い浮かべよう。「investment」を見たら、その場面と意味をセットで思い出してね。例文の場面（教育は未来への投資です。）もヒントになるよ。"
     },
     {
       "id": "h135",
@@ -2680,7 +3014,8 @@
       "ja": "正当化する",
       "example": "Can you justify your decision?",
       "exampleJa": "自分の決定を正当化できますか。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「正当化する」が必要になる場面を思い浮かべよう。「justify」を見たら、その場面と意味をセットで思い出してね。例文の場面（自分の決定を正当化できますか。）もヒントになるよ。"
     },
     {
       "id": "h136",
@@ -2688,7 +3023,8 @@
       "ja": "労働",
       "example": "The project requires a lot of labor.",
       "exampleJa": "その計画には多くの労働力が必要です。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「労働」が必要になる場面を思い浮かべよう。「labor」を見たら、その場面と意味をセットで思い出してね。例文の場面（その計画には多くの労働力が必要です。）もヒントになるよ。"
     },
     {
       "id": "h137",
@@ -2696,7 +3032,8 @@
       "ja": "法律、立法",
       "example": "New legislation was introduced.",
       "exampleJa": "新しい法律が導入されました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「法律、立法」が必要になる場面を思い浮かべよう。「legislation」を見たら、その場面と意味をセットで思い出してね。例文の場面（新しい法律が導入されました。）もヒントになるよ。"
     },
     {
       "id": "h138",
@@ -2704,7 +3041,8 @@
       "ja": "自由主義の、寛大な",
       "example": "The school has a liberal policy.",
       "exampleJa": "その学校には自由な方針があります。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「自由主義の、寛大な」が必要になる場面を思い浮かべよう。「liberal」を見たら、その場面と意味をセットで思い出してね。例文の場面（その学校には自由な方針があります。）もヒントになるよ。"
     },
     {
       "id": "h139",
@@ -2712,7 +3050,8 @@
       "ja": "関連づける",
       "example": "The study links sleep and memory.",
       "exampleJa": "その研究は睡眠と記憶を関連づけています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「関連づける」が必要になる場面を思い浮かべよう。「link」を見たら、その場面と意味をセットで思い出してね。例文の場面（その研究は睡眠と記憶を関連づけています。）もヒントになるよ。"
     },
     {
       "id": "h140",
@@ -2720,7 +3059,8 @@
       "ja": "論理",
       "example": "Your argument follows clear logic.",
       "exampleJa": "あなたの議論は明確な論理に従っています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「論理」が必要になる場面を思い浮かべよう。「logic」を見たら、その場面と意味をセットで思い出してね。例文の場面（あなたの議論は明確な論理に従っています。）もヒントになるよ。"
     },
     {
       "id": "h141",
@@ -2728,7 +3068,8 @@
       "ja": "仕組み",
       "example": "Scientists studied the mechanism.",
       "exampleJa": "科学者たちはその仕組みを研究しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「仕組み」が必要になる場面を思い浮かべよう。「mechanism」を見たら、その場面と意味をセットで思い出してね。例文の場面（科学者たちはその仕組みを研究しました。）もヒントになるよ。"
     },
     {
       "id": "h142",
@@ -2736,7 +3077,8 @@
       "ja": "少数派",
       "example": "The group represents a minority.",
       "exampleJa": "その集団は少数派を代表しています。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「少数派」が必要になる場面を思い浮かべよう。「minority」を見たら、その場面と意味をセットで思い出してね。例文の場面（その集団は少数派を代表しています。）もヒントになるよ。"
     },
     {
       "id": "h143",
@@ -2744,7 +3086,8 @@
       "ja": "修正する",
       "example": "We modified the design.",
       "exampleJa": "私たちは設計を修正しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「修正する」が必要になる場面を思い浮かべよう。「modify」を見たら、その場面と意味をセットで思い出してね。例文の場面（私たちは設計を修正しました。）もヒントになるよ。"
     },
     {
       "id": "h144",
@@ -2752,7 +3095,8 @@
       "ja": "監視する、確認する",
       "example": "Teachers monitor students' progress.",
       "exampleJa": "教師は生徒の進歩を確認します。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「監視する、確認する」が必要になる場面を思い浮かべよう。「monitor」を見たら、その場面と意味をセットで思い出してね。例文の場面（教師は生徒の進歩を確認します。）もヒントになるよ。"
     },
     {
       "id": "h145",
@@ -2760,7 +3104,8 @@
       "ja": "動機づける",
       "example": "The story motivated me to study.",
       "exampleJa": "その話は私の勉強への意欲を高めました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「動機づける」が必要になる場面を思い浮かべよう。「motivate」を見たら、その場面と意味をセットで思い出してね。例文の場面（その話は私の勉強への意欲を高めました。）もヒントになるよ。"
     },
     {
       "id": "h146",
@@ -2768,7 +3113,8 @@
       "ja": "交渉",
       "example": "The negotiation took several days.",
       "exampleJa": "交渉には数日かかりました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「交渉」が必要になる場面を思い浮かべよう。「negotiation」を見たら、その場面と意味をセットで思い出してね。例文の場面（交渉には数日かかりました。）もヒントになるよ。"
     },
     {
       "id": "h147",
@@ -2776,7 +3122,8 @@
       "ja": "得る",
       "example": "You can obtain information online.",
       "exampleJa": "オンラインで情報を得られます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「得る」が必要になる場面を思い浮かべよう。「obtain」を見たら、その場面と意味をセットで思い出してね。例文の場面（オンラインで情報を得られます。）もヒントになるよ。"
     },
     {
       "id": "h148",
@@ -2784,7 +3131,8 @@
       "ja": "起こる",
       "example": "The event occurs every year.",
       "exampleJa": "その行事は毎年行われます。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「起こる」が必要になる場面を思い浮かべよう。「occur」を見たら、その場面と意味をセットで思い出してね。例文の場面（その行事は毎年行われます。）もヒントになるよ。"
     },
     {
       "id": "h149",
@@ -2792,7 +3140,8 @@
       "ja": "全体的な",
       "example": "The overall result was positive.",
       "exampleJa": "全体的な結果は前向きでした。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「全体的な」が必要になる場面を思い浮かべよう。「overall」を見たら、その場面と意味をセットで思い出してね。例文の場面（全体的な結果は前向きでした。）もヒントになるよ。"
     },
     {
       "id": "h150",
@@ -2800,7 +3149,8 @@
       "ja": "参加する",
       "example": "Many students participated in the event.",
       "exampleJa": "多くの生徒がその行事に参加しました。",
-      "type": "word"
+      "type": "word",
+      "hint": "場面連想：「参加する」が必要になる場面を思い浮かべよう。「participate」を見たら、その場面と意味をセットで思い出してね。例文の場面（多くの生徒がその行事に参加しました。）もヒントになるよ。"
     },
     {
       "id": "h151",
@@ -2808,7 +3158,8 @@
       "ja": "〜によると",
       "example": "According to the report, sales increased.",
       "exampleJa": "報告によると、売上が増加しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「according to」をひとまとまりで見て、「〜によると」という意味を思い出そう。例文の場面（報告によると、売上が増加しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h152",
@@ -2816,7 +3167,8 @@
       "ja": "〜を占める、説明する",
       "example": "Online sales account for half of the total.",
       "exampleJa": "オンライン販売は全体の半分を占めます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「account for」をひとまとまりで見て、「〜を占める、説明する」という意味を思い出そう。例文の場面（オンライン販売は全体の半分を占めます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h153",
@@ -2824,7 +3176,8 @@
       "ja": "結局、やはり",
       "example": "After all, we are on the same team.",
       "exampleJa": "結局、私たちは同じチームです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「after all」をひとまとまりで見て、「結局、やはり」という意味を思い出そう。例文の場面（結局、私たちは同じチームです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h154",
@@ -2832,7 +3185,8 @@
       "ja": "一度に",
       "example": "Do not try to do everything all at once.",
       "exampleJa": "すべてを一度にやろうとしないでください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「all at once」をひとまとまりで見て、「一度に」という意味を思い出そう。例文の場面（すべてを一度にやろうとしないでください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h155",
@@ -2840,7 +3194,8 @@
       "ja": "その結果",
       "example": "He practiced daily; as a result, he improved.",
       "exampleJa": "彼は毎日練習し、その結果上達しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「as a result」をひとまとまりで見て、「その結果」という意味を思い出そう。例文の場面（彼は毎日練習し、その結果上達しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h156",
@@ -2848,7 +3203,8 @@
       "ja": "〜する限りでは",
       "example": "As far as I know, the store is open.",
       "exampleJa": "私の知る限り、その店は開いています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「as far as」をひとまとまりで見て、「〜する限りでは」という意味を思い出そう。例文の場面（私の知る限り、その店は開いています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h157",
@@ -2856,7 +3212,8 @@
       "ja": "〜する限り、〜ならば",
       "example": "You can stay as long as you are quiet.",
       "exampleJa": "静かにしているなら、いてもかまいません。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「as long as」をひとまとまりで見て、「〜する限り、〜ならば」という意味を思い出そう。例文の場面（静かにしているなら、いてもかまいません。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h158",
@@ -2864,7 +3221,8 @@
       "ja": "〜するとすぐに",
       "example": "Call me as soon as you arrive.",
       "exampleJa": "着いたらすぐに電話してください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「as soon as」をひとまとまりで見て、「〜するとすぐに」という意味を思い出そう。例文の場面（着いたらすぐに電話してください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h159",
@@ -2872,7 +3230,8 @@
       "ja": "最初は",
       "example": "At first, the task seemed difficult.",
       "exampleJa": "最初はその課題は難しそうでした。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「at first」をひとまとまりで見て、「最初は」という意味を思い出そう。例文の場面（最初はその課題は難しそうでした。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h160",
@@ -2880,7 +3239,8 @@
       "ja": "少なくとも",
       "example": "You should read at least ten pages.",
       "exampleJa": "少なくとも10ページ読むべきです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「at least」をひとまとまりで見て、「少なくとも」という意味を思い出そう。例文の場面（少なくとも10ページ読むべきです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h161",
@@ -2888,7 +3248,8 @@
       "ja": "すぐに",
       "example": "Please come here at once.",
       "exampleJa": "すぐにここへ来てください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「at once」をひとまとまりで見て、「すぐに」という意味を思い出そう。例文の場面（すぐにここへ来てください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h162",
@@ -2896,7 +3257,8 @@
       "ja": "〜が原因で",
       "example": "The game was canceled because of rain.",
       "exampleJa": "雨のため試合は中止されました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「because of」をひとまとまりで見て、「〜が原因で」という意味を思い出そう。例文の場面（雨のため試合は中止されました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h163",
@@ -2904,7 +3266,8 @@
       "ja": "〜に属する、〜のものである",
       "example": "This key belongs to my father.",
       "exampleJa": "この鍵は父のものです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「belong to」をひとまとまりで見て、「〜に属する、〜のものである」という意味を思い出そう。例文の場面（この鍵は父のものです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h164",
@@ -2912,7 +3275,8 @@
       "ja": "故障する、分解する",
       "example": "Our car broke down on the way.",
       "exampleJa": "途中で車が故障しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「break down」をひとまとまりで見て、「故障する、分解する」という意味を思い出そう。例文の場面（途中で車が故障しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h165",
@@ -2920,7 +3284,8 @@
       "ja": "引き起こす",
       "example": "The new rule brought about a change.",
       "exampleJa": "新しい規則が変化を引き起こしました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「bring about」をひとまとまりで見て、「引き起こす」という意味を思い出そう。例文の場面（新しい規則が変化を引き起こしました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h166",
@@ -2928,7 +3293,8 @@
       "ja": "話題に出す、育てる",
       "example": "She brought up an interesting question.",
       "exampleJa": "彼女は興味深い質問を持ち出しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「bring up」をひとまとまりで見て、「話題に出す、育てる」という意味を思い出そう。例文の場面（彼女は興味深い質問を持ち出しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h167",
@@ -2936,7 +3302,8 @@
       "ja": "必要とする、要求する",
       "example": "The situation calls for careful action.",
       "exampleJa": "その状況では慎重な行動が必要です。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「call for」をひとまとまりで見て、「必要とする、要求する」という意味を思い出そう。例文の場面（その状況では慎重な行動が必要です。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h168",
@@ -2944,7 +3311,8 @@
       "ja": "中止する",
       "example": "They called off the match.",
       "exampleJa": "彼らは試合を中止しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「call off」をひとまとまりで見て、「中止する」という意味を思い出そう。例文の場面（彼らは試合を中止しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h169",
@@ -2952,7 +3320,8 @@
       "ja": "実行する",
       "example": "The students carried out an experiment.",
       "exampleJa": "生徒たちは実験を行いました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「carry out」をひとまとまりで見て、「実行する」という意味を思い出そう。例文の場面（生徒たちは実験を行いました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h170",
@@ -2960,7 +3329,8 @@
       "ja": "〜に追いつく",
       "example": "I ran to catch up with my friends.",
       "exampleJa": "友達に追いつくために走りました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「catch up with」をひとまとまりで見て、「〜に追いつく」という意味を思い出そう。例文の場面（友達に追いつくために走りました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h171",
@@ -2968,7 +3338,8 @@
       "ja": "偶然出会う、見つける",
       "example": "I came across an old photo.",
       "exampleJa": "古い写真を偶然見つけました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「come across」をひとまとまりで見て、「偶然出会う、見つける」という意味を思い出そう。例文の場面（古い写真を偶然見つけました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h172",
@@ -2976,7 +3347,8 @@
       "ja": "〜出身である、〜に由来する",
       "example": "This word comes from Greek.",
       "exampleJa": "この語はギリシャ語に由来します。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「come from」をひとまとまりで見て、「〜出身である、〜に由来する」という意味を思い出そう。例文の場面（この語はギリシャ語に由来します。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h173",
@@ -2984,7 +3356,8 @@
       "ja": "思いつく",
       "example": "We came up with a new idea.",
       "exampleJa": "私たちは新しい考えを思いつきました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「come up with」をひとまとまりで見て、「思いつく」という意味を思い出そう。例文の場面（私たちは新しい考えを思いつきました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h174",
@@ -2992,7 +3365,8 @@
       "ja": "〜と比べると",
       "example": "Compared with last year, sales are higher.",
       "exampleJa": "昨年と比べると売上は高いです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「compared with」をひとまとまりで見て、「〜と比べると」という意味を思い出そう。例文の場面（昨年と比べると売上は高いです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h175",
@@ -3000,7 +3374,8 @@
       "ja": "〜に頼る、〜次第である",
       "example": "The result depends on your effort.",
       "exampleJa": "結果はあなたの努力次第です。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「depend on」をひとまとまりで見て、「〜に頼る、〜次第である」という意味を思い出そう。例文の場面（結果はあなたの努力次第です。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h176",
@@ -3008,7 +3383,8 @@
       "ja": "〜が原因で",
       "example": "The delay was due to heavy snow.",
       "exampleJa": "遅れは大雪が原因でした。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「due to」をひとまとまりで見て、「〜が原因で」という意味を思い出そう。例文の場面（遅れは大雪が原因でした。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h177",
@@ -3016,7 +3392,8 @@
       "ja": "お互い",
       "example": "We helped each other.",
       "exampleJa": "私たちはお互いに助け合いました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「each other」をひとまとまりで見て、「お互い」という意味を思い出そう。例文の場面（私たちはお互いに助け合いました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h178",
@@ -3024,7 +3401,8 @@
       "ja": "たとえ〜でも",
       "example": "I will go even if it rains.",
       "exampleJa": "たとえ雨でも行きます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「even if」をひとまとまりで見て、「たとえ〜でも」という意味を思い出そう。例文の場面（たとえ雨でも行きます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h179",
@@ -3032,7 +3410,8 @@
       "ja": "〜だけれども",
       "example": "Even though he was tired, he kept working.",
       "exampleJa": "彼は疲れていたけれど仕事を続けました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「even though」をひとまとまりで見て、「〜だけれども」という意味を思い出そう。例文の場面（彼は疲れていたけれど仕事を続けました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h180",
@@ -3040,7 +3419,8 @@
       "ja": " выяснить",
       "example": "I found out the truth.",
       "exampleJa": "私は真実を知りました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「find out」をひとまとまりで見て、「 выяснить」という意味を思い出そう。例文の場面（私は真実を知りました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h181",
@@ -3048,7 +3428,8 @@
       "ja": "例えば",
       "example": "Some animals, for example dolphins, are very social.",
       "exampleJa": "例えばイルカなど、社交的な動物もいます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「for example」をひとまとまりで見て、「例えば」という意味を思い出そう。例文の場面（例えばイルカなど、社交的な動物もいます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h182",
@@ -3056,7 +3437,8 @@
       "ja": "例えば",
       "example": "For instance, we can use solar power.",
       "exampleJa": "例えば、太陽光発電を使えます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「for instance」をひとまとまりで見て、「例えば」という意味を思い出そう。例文の場面（例えば、太陽光発電を使えます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h183",
@@ -3064,7 +3446,8 @@
       "ja": "初めて",
       "example": "I visited Hokkaido for the first time.",
       "exampleJa": "初めて北海道を訪れました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「for the first time」をひとまとまりで見て、「初めて」という意味を思い出そう。例文の場面（初めて北海道を訪れました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h184",
@@ -3072,7 +3455,8 @@
       "ja": "〜とうまくやっていく",
       "example": "She gets along with her classmates.",
       "exampleJa": "彼女はクラスメートとうまくやっています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「get along with」をひとまとまりで見て、「〜とうまくやっていく」という意味を思い出そう。例文の場面（彼女はクラスメートとうまくやっています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h185",
@@ -3080,7 +3464,8 @@
       "ja": "〜から離れる",
       "example": "We need to get away from the noise.",
       "exampleJa": "私たちは騒音から離れる必要があります。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「get away from」をひとまとまりで見て、「〜から離れる」という意味を思い出そう。例文の場面（私たちは騒音から離れる必要があります。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h186",
@@ -3088,7 +3473,8 @@
       "ja": "〜と連絡を取る",
       "example": "I got in touch with my old teacher.",
       "exampleJa": "昔の先生と連絡を取りました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「get in touch with」をひとまとまりで見て、「〜と連絡を取る」という意味を思い出そう。例文の場面（昔の先生と連絡を取りました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h187",
@@ -3096,7 +3482,8 @@
       "ja": "取り除く",
       "example": "We should get rid of unnecessary files.",
       "exampleJa": "不要なファイルを取り除くべきです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「get rid of」をひとまとまりで見て、「取り除く」という意味を思い出そう。例文の場面（不要なファイルを取り除くべきです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h188",
@@ -3104,7 +3491,8 @@
       "ja": "あきらめる",
       "example": "Do not give up on your goal.",
       "exampleJa": "目標をあきらめないでください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「give up」をひとまとまりで見て、「あきらめる」という意味を思い出そう。例文の場面（目標をあきらめないでください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h189",
@@ -3112,7 +3500,8 @@
       "ja": "先に進む、どうぞ",
       "example": "You can go ahead with the plan.",
       "exampleJa": "その計画を進めてよいです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「go ahead」をひとまとまりで見て、「先に進む、どうぞ」という意味を思い出そう。例文の場面（その計画を進めてよいです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h190",
@@ -3120,7 +3509,8 @@
       "ja": "経験する、通り抜ける",
       "example": "She went through a difficult time.",
       "exampleJa": "彼女は困難な時期を経験しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「go through」をひとまとまりで見て、「経験する、通り抜ける」という意味を思い出そう。例文の場面（彼女は困難な時期を経験しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h191",
@@ -3128,7 +3518,8 @@
       "ja": "〜したほうがよい",
       "example": "You had better check the date.",
       "exampleJa": "日付を確認したほうがよいです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「had better」をひとまとまりで見て、「〜したほうがよい」という意味を思い出そう。例文の場面（日付を確認したほうがよいです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h192",
@@ -3136,7 +3527,8 @@
       "ja": "〜に加えて",
       "example": "In addition to English, he studies French.",
       "exampleJa": "英語に加えて、彼はフランス語を学んでいます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in addition to」をひとまとまりで見て、「〜に加えて」という意味を思い出そう。例文の場面（英語に加えて、彼はフランス語を学んでいます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h193",
@@ -3144,7 +3536,8 @@
       "ja": "前もって",
       "example": "Please book your seat in advance.",
       "exampleJa": "前もって席を予約してください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in advance」をひとまとまりで見て、「前もって」という意味を思い出そう。例文の場面（前もって席を予約してください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h194",
@@ -3152,7 +3545,8 @@
       "ja": "〜を担当して",
       "example": "She is in charge of the project.",
       "exampleJa": "彼女はその計画を担当しています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in charge of」をひとまとまりで見て、「〜を担当して」という意味を思い出そう。例文の場面（彼女はその計画を担当しています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h195",
@@ -3160,7 +3554,8 @@
       "ja": "共通して",
       "example": "We have a lot in common.",
       "exampleJa": "私たちには共通点がたくさんあります。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in common」をひとまとまりで見て、「共通して」という意味を思い出そう。例文の場面（私たちには共通点がたくさんあります。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h196",
@@ -3168,7 +3563,8 @@
       "ja": "実際は",
       "example": "In fact, the answer was simple.",
       "exampleJa": "実際、答えは簡単でした。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in fact」をひとまとまりで見て、「実際は」という意味を思い出そう。例文の場面（実際、答えは簡単でした。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h197",
@@ -3176,7 +3572,8 @@
       "ja": "〜するために",
       "example": "I study hard in order to pass the test.",
       "exampleJa": "試験に合格するために一生懸命勉強します。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in order to」をひとまとまりで見て、「〜するために」という意味を思い出そう。例文の場面（試験に合格するために一生懸命勉強します。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h198",
@@ -3184,7 +3581,8 @@
       "ja": "言い換えれば",
       "example": "In other words, we need more time.",
       "exampleJa": "言い換えれば、もっと時間が必要です。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in other words」をひとまとまりで見て、「言い換えれば」という意味を思い出そう。例文の場面（言い換えれば、もっと時間が必要です。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h199",
@@ -3192,7 +3590,8 @@
       "ja": "特に",
       "example": "I enjoy science, in particular biology.",
       "exampleJa": "私は科学、特に生物学が好きです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in particular」をひとまとまりで見て、「特に」という意味を思い出そう。例文の場面（私は科学、特に生物学が好きです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h200",
@@ -3200,7 +3599,8 @@
       "ja": "〜にもかかわらず",
       "example": "In spite of the rain, they played.",
       "exampleJa": "雨にもかかわらず、彼らは遊びました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in spite of」をひとまとまりで見て、「〜にもかかわらず」という意味を思い出そう。例文の場面（雨にもかかわらず、彼らは遊びました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h201",
@@ -3208,7 +3608,8 @@
       "ja": "〜の代わりに",
       "example": "Use a bag instead of plastic wrap.",
       "exampleJa": "ラップの代わりに袋を使ってください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「instead of」をひとまとまりで見て、「〜の代わりに」という意味を思い出そう。例文の場面（ラップの代わりに袋を使ってください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h202",
@@ -3216,7 +3617,8 @@
       "ja": "心に留めておく",
       "example": "Keep in mind that plans may change.",
       "exampleJa": "予定が変わることがあると覚えておいてください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「keep in mind」をひとまとまりで見て、「心に留めておく」という意味を思い出そう。例文の場面（予定が変わることがあると覚えておいてください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h203",
@@ -3224,7 +3626,8 @@
       "ja": "世話をする",
       "example": "He looks after his younger brother.",
       "exampleJa": "彼は弟の世話をします。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「look after」をひとまとまりで見て、「世話をする」という意味を思い出そう。例文の場面（彼は弟の世話をします。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h204",
@@ -3232,7 +3635,8 @@
       "ja": "探す",
       "example": "I am looking for my notebook.",
       "exampleJa": "ノートを探しています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「look for」をひとまとまりで見て、「探す」という意味を思い出そう。例文の場面（ノートを探しています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h205",
@@ -3240,7 +3644,8 @@
       "ja": "〜を楽しみに待つ",
       "example": "I look forward to seeing you.",
       "exampleJa": "お会いするのを楽しみにしています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「look forward to」をひとまとまりで見て、「〜を楽しみに待つ」という意味を思い出そう。例文の場面（お会いするのを楽しみにしています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h206",
@@ -3248,7 +3653,8 @@
       "ja": "調査する",
       "example": "The school will look into the problem.",
       "exampleJa": "学校はその問題を調査します。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「look into」をひとまとまりで見て、「調査する」という意味を思い出そう。例文の場面（学校はその問題を調査します。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h207",
@@ -3256,7 +3662,8 @@
       "ja": "調べる",
       "example": "Look up the word in a dictionary.",
       "exampleJa": "辞書でその単語を調べてください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「look up」をひとまとまりで見て、「調べる」という意味を思い出そう。例文の場面（辞書でその単語を調べてください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h208",
@@ -3264,7 +3671,8 @@
       "ja": "違いを生む、影響を与える",
       "example": "Small actions can make a difference.",
       "exampleJa": "小さな行動が違いを生むことがあります。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「make a difference」をひとまとまりで見て、「違いを生む、影響を与える」という意味を思い出そう。例文の場面（小さな行動が違いを生むことがあります。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h209",
@@ -3272,7 +3680,8 @@
       "ja": "決定する",
       "example": "We need to make a decision today.",
       "exampleJa": "今日決定する必要があります。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「make a decision」をひとまとまりで見て、「決定する」という意味を思い出そう。例文の場面（今日決定する必要があります。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h210",
@@ -3280,7 +3689,8 @@
       "ja": "確かめる",
       "example": "Make sure that you lock the door.",
       "exampleJa": "ドアに鍵をかけたか確かめてください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「make sure」をひとまとまりで見て、「確かめる」という意味を思い出そう。例文の場面（ドアに鍵をかけたか確かめてください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h211",
@@ -3288,7 +3698,8 @@
       "ja": "〜を利用する",
       "example": "We should make use of local resources.",
       "exampleJa": "地域の資源を利用すべきです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「make use of」をひとまとまりで見て、「〜を利用する」という意味を思い出そう。例文の場面（地域の資源を利用すべきです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h212",
@@ -3296,7 +3707,8 @@
       "ja": "もはや〜ない",
       "example": "He no longer lives here.",
       "exampleJa": "彼はもうここに住んでいません。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「no longer」をひとまとまりで見て、「もはや〜ない」という意味を思い出そう。例文の場面（彼はもうここに住んでいません。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h213",
@@ -3304,7 +3716,8 @@
       "ja": "AだけでなくBも",
       "example": "She speaks not only English but also Spanish.",
       "exampleJa": "彼女は英語だけでなくスペイン語も話します。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「not only A but also B」をひとまとまりで見て、「AだけでなくBも」という意味を思い出そう。例文の場面（彼女は英語だけでなくスペイン語も話します。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h214",
@@ -3312,7 +3725,8 @@
       "ja": "〜を代表して",
       "example": "I spoke on behalf of the group.",
       "exampleJa": "私はそのグループを代表して話しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「on behalf of」をひとまとまりで見て、「〜を代表して」という意味を思い出そう。例文の場面（私はそのグループを代表して話しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h215",
@@ -3320,7 +3734,8 @@
       "ja": "一方で",
       "example": "The plan is cheap; on the other hand, it takes time.",
       "exampleJa": "その計画は安い一方、時間がかかります。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「on the other hand」をひとまとまりで見て、「一方で」という意味を思い出そう。例文の場面（その計画は安い一方、時間がかかります。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h216",
@@ -3328,7 +3743,8 @@
       "ja": "時々",
       "example": "We eat out once in a while.",
       "exampleJa": "私たちは時々外食します。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「once in a while」をひとまとまりで見て、「時々」という意味を思い出そう。例文の場面（私たちは時々外食します。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h217",
@@ -3336,7 +3752,8 @@
       "ja": "お互い",
       "example": "The students learned from one another.",
       "exampleJa": "生徒たちはお互いから学びました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「one another」をひとまとまりで見て、「お互い」という意味を思い出そう。例文の場面（生徒たちはお互いから学びました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h218",
@@ -3344,7 +3761,8 @@
       "ja": "〜に注意を払う",
       "example": "Pay attention to the speaker.",
       "exampleJa": "話し手に注意を払ってください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「pay attention to」をひとまとまりで見て、「〜に注意を払う」という意味を思い出そう。例文の場面（話し手に注意を払ってください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h219",
@@ -3352,7 +3770,8 @@
       "ja": "拾う、迎えに行く",
       "example": "I will pick you up at the station.",
       "exampleJa": "駅まで迎えに行きます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「pick up」をひとまとまりで見て、「拾う、迎えに行く」という意味を思い出そう。例文の場面（駅まで迎えに行きます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h220",
@@ -3360,7 +3779,8 @@
       "ja": "指摘する",
       "example": "The teacher pointed out my mistake.",
       "exampleJa": "先生は私の間違いを指摘しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「point out」をひとまとまりで見て、「指摘する」という意味を思い出そう。例文の場面（先生は私の間違いを指摘しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h221",
@@ -3368,7 +3788,8 @@
       "ja": "延期する",
       "example": "We put off the meeting until Friday.",
       "exampleJa": "会議を金曜日まで延期しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「put off」をひとまとまりで見て、「延期する」という意味を思い出そう。例文の場面（会議を金曜日まで延期しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h222",
@@ -3376,7 +3797,8 @@
       "ja": "身につける",
       "example": "Put on your coat before going out.",
       "exampleJa": "出かける前にコートを着てください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「put on」をひとまとまりで見て、「身につける」という意味を思い出そう。例文の場面（出かける前にコートを着てください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h223",
@@ -3384,7 +3806,8 @@
       "ja": "〜を我慢する",
       "example": "I cannot put up with the noise.",
       "exampleJa": "その騒音には我慢できません。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「put up with」をひとまとまりで見て、「〜を我慢する」という意味を思い出そう。例文の場面（その騒音には我慢できません。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h224",
@@ -3392,7 +3815,8 @@
       "ja": "〜よりむしろ",
       "example": "I prefer walking rather than driving.",
       "exampleJa": "車を運転するより歩くほうが好きです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「rather than」をひとまとまりで見て、「〜よりむしろ」という意味を思い出そう。例文の場面（車を運転するより歩くほうが好きです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h225",
@@ -3400,7 +3824,8 @@
       "ja": "言及する、参照する",
       "example": "The article refers to a recent study.",
       "exampleJa": "その記事は最近の研究に言及しています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「refer to」をひとまとまりで見て、「言及する、参照する」という意味を思い出そう。例文の場面（その記事は最近の研究に言及しています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h226",
@@ -3408,7 +3833,8 @@
       "ja": "〜に頼る",
       "example": "You can rely on your team.",
       "exampleJa": "チームを頼りにしてよいです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「rely on」をひとまとまりで見て、「〜に頼る」という意味を思い出そう。例文の場面（チームを頼りにしてよいです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h227",
@@ -3416,7 +3842,8 @@
       "ja": "〜という結果になる",
       "example": "The change resulted in better service.",
       "exampleJa": "その変化によってサービスが向上しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「result in」をひとまとまりで見て、「〜という結果になる」という意味を思い出そう。例文の場面（その変化によってサービスが向上しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h228",
@@ -3424,7 +3851,8 @@
       "ja": "〜を使い果たす",
       "example": "We ran out of paper.",
       "exampleJa": "紙を使い果たしました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「run out of」をひとまとまりで見て、「〜を使い果たす」という意味を思い出そう。例文の場面（紙を使い果たしました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h229",
@@ -3432,7 +3860,8 @@
       "ja": "設立する、準備する",
       "example": "They set up a new organization.",
       "exampleJa": "彼らは新しい組織を設立しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「set up」をひとまとまりで見て、「設立する、準備する」という意味を思い出そう。例文の場面（彼らは新しい組織を設立しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h230",
@@ -3440,7 +3869,8 @@
       "ja": "今のところ",
       "example": "So far, everything is going well.",
       "exampleJa": "今のところ、すべて順調です。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「so far」をひとまとまりで見て、「今のところ」という意味を思い出そう。例文の場面（今のところ、すべて順調です。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h231",
@@ -3448,7 +3878,8 @@
       "ja": "〜を活用する",
       "example": "Take advantage of this opportunity.",
       "exampleJa": "この機会を活用してください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「take advantage of」をひとまとまりで見て、「〜を活用する」という意味を思い出そう。例文の場面（この機会を活用してください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h232",
@@ -3456,7 +3887,8 @@
       "ja": "世話をする",
       "example": "She takes care of the plants.",
       "exampleJa": "彼女は植物の世話をします。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「take care of」をひとまとまりで見て、「世話をする」という意味を思い出そう。例文の場面（彼女は植物の世話をします。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h233",
@@ -3464,7 +3896,8 @@
       "ja": "〜に参加する",
       "example": "I took part in the speech contest.",
       "exampleJa": "スピーチコンテストに参加しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「take part in」をひとまとまりで見て、「〜に参加する」という意味を思い出そう。例文の場面（スピーチコンテストに参加しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h234",
@@ -3472,7 +3905,8 @@
       "ja": "行われる",
       "example": "The festival takes place in May.",
       "exampleJa": "その祭りは5月に行われます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「take place」をひとまとまりで見て、「行われる」という意味を思い出そう。例文の場面（その祭りは5月に行われます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h235",
@@ -3480,7 +3914,8 @@
       "ja": "交代でする",
       "example": "We take turns cleaning the room.",
       "exampleJa": "私たちは交代で部屋を掃除します。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「take turns」をひとまとまりで見て、「交代でする」という意味を思い出そう。例文の場面（私たちは交代で部屋を掃除します。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h236",
@@ -3488,7 +3923,8 @@
       "ja": "〜のおかげで",
       "example": "Thanks to your help, I finished early.",
       "exampleJa": "あなたのおかげで早く終わりました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「thanks to」をひとまとまりで見て、「〜のおかげで」という意味を思い出そう。例文の場面（あなたのおかげで早く終わりました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h237",
@@ -3496,7 +3932,8 @@
       "ja": "〜の数",
       "example": "The number of visitors is increasing.",
       "exampleJa": "訪問者の数が増えています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「the number of」をひとまとまりで見て、「〜の数」という意味を思い出そう。例文の場面（訪問者の数が増えています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h238",
@@ -3504,7 +3941,8 @@
       "ja": "〜は間違いない",
       "example": "There is no doubt that practice helps.",
       "exampleJa": "練習が役立つことは間違いありません。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「there is no doubt that」をひとまとまりで見て、「〜は間違いない」という意味を思い出そう。例文の場面（練習が役立つことは間違いありません。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h239",
@@ -3512,7 +3950,8 @@
       "ja": "ある程度",
       "example": "I agree with you to some extent.",
       "exampleJa": "ある程度あなたに賛成です。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「to some extent」をひとまとまりで見て、「ある程度」という意味を思い出そう。例文の場面（ある程度あなたに賛成です。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h240",
@@ -3520,7 +3959,8 @@
       "ja": "断る、音量を下げる",
       "example": "She turned down the invitation.",
       "exampleJa": "彼女は招待を断りました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「turn down」をひとまとまりで見て、「断る、音量を下げる」という意味を思い出そう。例文の場面（彼女は招待を断りました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h241",
@@ -3528,7 +3968,8 @@
       "ja": "〜だと分かる",
       "example": "The story turned out to be true.",
       "exampleJa": "その話は本当だと分かりました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「turn out」をひとまとまりで見て、「〜だと分かる」という意味を思い出そう。例文の場面（その話は本当だと分かりました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h242",
@@ -3536,7 +3977,8 @@
       "ja": "〜に頼る、向かう",
       "example": "She turned to her teacher for advice.",
       "exampleJa": "彼女は助言を求めて先生に頼りました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「turn to」をひとまとまりで見て、「〜に頼る、向かう」という意味を思い出そう。例文の場面（彼女は助言を求めて先生に頼りました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h243",
@@ -3544,7 +3986,8 @@
       "ja": "〜次第で、最大〜まで",
       "example": "The choice is up to you.",
       "exampleJa": "選択はあなた次第です。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「up to」をひとまとまりで見て、「〜次第で、最大〜まで」という意味を思い出そう。例文の場面（選択はあなた次第です。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h244",
@@ -3552,7 +3995,8 @@
       "ja": "以前はよく〜した",
       "example": "I used to play tennis after school.",
       "exampleJa": "以前は放課後によくテニスをしました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「used to」をひとまとまりで見て、「以前はよく〜した」という意味を思い出そう。例文の場面（以前は放課後によくテニスをしました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h245",
@@ -3560,7 +4004,8 @@
       "ja": "さらに",
       "example": "What is more, the service is free.",
       "exampleJa": "さらに、そのサービスは無料です。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「what is more」をひとまとまりで見て、「さらに」という意味を思い出そう。例文の場面（さらに、そのサービスは無料です。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h246",
@@ -3568,7 +4013,8 @@
       "ja": "〜に関して",
       "example": "We have a question with regard to the schedule.",
       "exampleJa": "予定に関して質問があります。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「with regard to」をひとまとまりで見て、「〜に関して」という意味を思い出そう。例文の場面（予定に関して質問があります。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h247",
@@ -3576,7 +4022,8 @@
       "ja": "大量の",
       "example": "A great deal of work remains.",
       "exampleJa": "大量の仕事が残っています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「a great deal of」をひとまとまりで見て、「大量の」という意味を思い出そう。例文の場面（大量の仕事が残っています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h248",
@@ -3584,7 +4031,8 @@
       "ja": "多くの",
       "example": "A number of students joined the club.",
       "exampleJa": "多くの生徒がその部に入りました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「a number of」をひとまとまりで見て、「多くの」という意味を思い出そう。例文の場面（多くの生徒がその部に入りました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h249",
@@ -3592,7 +4040,8 @@
       "ja": "何よりも",
       "example": "Above all, safety comes first.",
       "exampleJa": "何よりも安全が第一です。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「above all」をひとまとまりで見て、「何よりも」という意味を思い出そう。例文の場面（何よりも安全が第一です。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h250",
@@ -3600,7 +4049,8 @@
       "ja": "〜より前に",
       "example": "She arrived ahead of schedule.",
       "exampleJa": "彼女は予定より早く到着しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「ahead of」をひとまとまりで見て、「〜より前に」という意味を思い出そう。例文の場面（彼女は予定より早く到着しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h251",
@@ -3608,7 +4058,8 @@
       "ja": "〜を除いて",
       "example": "Apart from English, he studies math.",
       "exampleJa": "英語のほかに、彼は数学を学んでいます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「apart from」をひとまとまりで見て、「〜を除いて」という意味を思い出そう。例文の場面（英語のほかに、彼は数学を学んでいます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h252",
@@ -3616,7 +4067,8 @@
       "ja": "実のところ",
       "example": "As a matter of fact, I have met her before.",
       "exampleJa": "実のところ、以前彼女に会ったことがあります。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「as a matter of fact」をひとまとまりで見て、「実のところ」という意味を思い出そう。例文の場面（実のところ、以前彼女に会ったことがあります。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h253",
@@ -3624,7 +4076,8 @@
       "ja": "全体として",
       "example": "The plan is good as a whole.",
       "exampleJa": "全体としてその計画はよいです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「as a whole」をひとまとまりで見て、「全体として」という意味を思い出そう。例文の場面（全体としてその計画はよいです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h254",
@@ -3632,7 +4085,8 @@
       "ja": "同時に",
       "example": "We cannot do both at the same time.",
       "exampleJa": "両方を同時に行うことはできません。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「at the same time」をひとまとまりで見て、「同時に」という意味を思い出そう。例文の場面（両方を同時に行うことはできません。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h255",
@@ -3640,7 +4094,8 @@
       "ja": "偶然に",
       "example": "I found the letter by accident.",
       "exampleJa": "偶然その手紙を見つけました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「by accident」をひとまとまりで見て、「偶然に」という意味を思い出そう。例文の場面（偶然その手紙を見つけました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h256",
@@ -3648,7 +4103,8 @@
       "ja": "ぜひ",
       "example": "By all means, join us.",
       "exampleJa": "ぜひ参加してください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「by all means」をひとまとまりで見て、「ぜひ」という意味を思い出そう。例文の場面（ぜひ参加してください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h257",
@@ -3656,7 +4112,8 @@
       "ja": "〜によって",
       "example": "The message was sent by means of radio.",
       "exampleJa": "そのメッセージは無線によって送られました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「by means of」をひとまとまりで見て、「〜によって」という意味を思い出そう。例文の場面（そのメッセージは無線によって送られました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h258",
@@ -3664,7 +4121,8 @@
       "ja": "ところで",
       "example": "By the way, how is your project?",
       "exampleJa": "ところで、計画はどうですか。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「by the way」をひとまとまりで見て、「ところで」という意味を思い出そう。例文の場面（ところで、計画はどうですか。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h259",
@@ -3672,7 +4130,8 @@
       "ja": "しばらくの間",
       "example": "Please wait here for a while.",
       "exampleJa": "しばらくここで待ってください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「for a while」をひとまとまりで見て、「しばらくの間」という意味を思い出そう。例文の場面（しばらくここで待ってください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h260",
@@ -3680,7 +4139,8 @@
       "ja": "確かに",
       "example": "I know for sure that she is kind.",
       "exampleJa": "彼女が親切なのは確かです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「for sure」をひとまとまりで見て、「確かに」という意味を思い出そう。例文の場面（彼女が親切なのは確かです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h261",
@@ -3688,7 +4148,8 @@
       "ja": "時々",
       "example": "We meet from time to time.",
       "exampleJa": "私たちは時々会います。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「from time to time」をひとまとまりで見て、「時々」という意味を思い出そう。例文の場面（私たちは時々会います。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h262",
@@ -3696,7 +4157,8 @@
       "ja": "ある意味では",
       "example": "In a sense, both answers are correct.",
       "exampleJa": "ある意味では、両方の答えが正しいです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in a sense」をひとまとまりで見て、「ある意味では」という意味を思い出そう。例文の場面（ある意味では、両方の答えが正しいです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h263",
@@ -3704,7 +4166,8 @@
       "ja": "〜の場合には",
       "example": "In case of fire, use this exit.",
       "exampleJa": "火事の場合はこの出口を使ってください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in case of」をひとまとまりで見て、「〜の場合には」という意味を思い出そう。例文の場面（火事の場合はこの出口を使ってください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h264",
@@ -3712,7 +4175,8 @@
       "ja": "詳しく",
       "example": "Please explain the plan in detail.",
       "exampleJa": "その計画を詳しく説明してください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in detail」をひとまとまりで見て、「詳しく」という意味を思い出そう。例文の場面（その計画を詳しく説明してください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h265",
@@ -3720,7 +4184,8 @@
       "ja": "一般に",
       "example": "In general, people need sleep.",
       "exampleJa": "一般に、人は睡眠を必要とします。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in general」をひとまとまりで見て、「一般に」という意味を思い出そう。例文の場面（一般に、人は睡眠を必要とします。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h266",
@@ -3728,7 +4193,8 @@
       "ja": "困っている",
       "example": "The organization helps people in need.",
       "exampleJa": "その団体は困っている人々を助けます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in need」をひとまとまりで見て、「困っている」という意味を思い出そう。例文の場面（その団体は困っている人々を助けます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h267",
@@ -3736,7 +4202,8 @@
       "ja": "人前で",
       "example": "He feels nervous speaking in public.",
       "exampleJa": "彼は人前で話すと緊張します。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in public」をひとまとまりで見て、「人前で」という意味を思い出そう。例文の場面（彼は人前で話すと緊張します。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h268",
@@ -3744,7 +4211,8 @@
       "ja": "長い目で見れば",
       "example": "It will save money in the long run.",
       "exampleJa": "長い目で見ればお金の節約になります。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in the long run」をひとまとまりで見て、「長い目で見れば」という意味を思い出そう。例文の場面（長い目で見ればお金の節約になります。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h269",
@@ -3752,7 +4220,8 @@
       "ja": "その間に",
       "example": "I will prepare dinner; in the meantime, rest.",
       "exampleJa": "夕食を準備するので、その間休んでください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in the meantime」をひとまとまりで見て、「その間に」という意味を思い出そう。例文の場面（夕食を準備するので、その間休んでください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h270",
@@ -3760,7 +4229,8 @@
       "ja": "〜の最中に",
       "example": "I called her in the middle of the meeting.",
       "exampleJa": "会議の最中に彼女に電話しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in the middle of」をひとまとまりで見て、「〜の最中に」という意味を思い出そう。例文の場面（会議の最中に彼女に電話しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h271",
@@ -3768,7 +4238,8 @@
       "ja": "間に合って",
       "example": "We arrived in time for the train.",
       "exampleJa": "私たちは電車に間に合いました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「in time」をひとまとまりで見て、「間に合って」という意味を思い出そう。例文の場面（私たちは電車に間に合いました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h272",
@@ -3776,7 +4247,8 @@
       "ja": "〜する代わりに",
       "example": "Instead of driving, we took the train.",
       "exampleJa": "車で行く代わりに電車に乗りました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「instead of doing」をひとまとまりで見て、「〜する代わりに」という意味を思い出そう。例文の場面（車で行く代わりに電車に乗りました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h273",
@@ -3784,7 +4256,8 @@
       "ja": "〜についていく",
       "example": "It is hard to keep up with the changes.",
       "exampleJa": "その変化についていくのは大変です。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「keep up with」をひとまとまりで見て、「〜についていく」という意味を思い出そう。例文の場面（その変化についていくのは大変です。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h274",
@@ -3792,7 +4265,8 @@
       "ja": "省く",
       "example": "Do not leave out important information.",
       "exampleJa": "重要な情報を省かないでください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「leave out」をひとまとまりで見て、「省く」という意味を思い出そう。例文の場面（重要な情報を省かないでください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h275",
@@ -3800,7 +4274,8 @@
       "ja": "〜は言うまでもなく",
       "example": "He cannot speak French, let alone German.",
       "exampleJa": "彼はドイツ語は言うまでもなく、フランス語も話せません。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「let alone」をひとまとまりで見て、「〜は言うまでもなく」という意味を思い出そう。例文の場面（彼はドイツ語は言うまでもなく、フランス語も話せません。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h276",
@@ -3808,7 +4283,8 @@
       "ja": "埋め合わせる",
       "example": "I will make up for the lost time.",
       "exampleJa": "失った時間を埋め合わせます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「make up for」をひとまとまりで見て、「埋め合わせる」という意味を思い出そう。例文の場面（失った時間を埋め合わせます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h277",
@@ -3816,7 +4292,8 @@
       "ja": "平均して",
       "example": "On average, people sleep seven hours.",
       "exampleJa": "平均して、人は7時間眠ります。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「on average」をひとまとまりで見て、「平均して」という意味を思い出そう。例文の場面（平均して、人は7時間眠ります。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h278",
@@ -3824,7 +4301,8 @@
       "ja": "わざと",
       "example": "I did not break it on purpose.",
       "exampleJa": "わざと壊したのではありません。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「on purpose」をひとまとまりで見て、「わざと」という意味を思い出そう。例文の場面（わざと壊したのではありません。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h279",
@@ -3832,7 +4310,8 @@
       "ja": "時代遅れの",
       "example": "This information is out of date.",
       "exampleJa": "この情報は古くなっています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「out of date」をひとまとまりで見て、「時代遅れの」という意味を思い出そう。例文の場面（この情報は古くなっています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h280",
@@ -3840,7 +4319,8 @@
       "ja": "〜に関係なく",
       "example": "Everyone can join regardless of age.",
       "exampleJa": "年齢に関係なく誰でも参加できます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「regardless of」をひとまとまりで見て、「〜に関係なく」という意味を思い出そう。例文の場面（年齢に関係なく誰でも参加できます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h281",
@@ -3848,7 +4328,8 @@
       "ja": "〜するように",
       "example": "Speak clearly so that everyone can hear.",
       "exampleJa": "皆に聞こえるようにはっきり話してください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「so that」をひとまとまりで見て、「〜するように」という意味を思い出そう。例文の場面（皆に聞こえるようにはっきり話してください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h282",
@@ -3856,7 +4337,8 @@
       "ja": "〜のような",
       "example": "I enjoy sports such as tennis.",
       "exampleJa": "テニスのようなスポーツが好きです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「such as」をひとまとまりで見て、「〜のような」という意味を思い出そう。例文の場面（テニスのようなスポーツが好きです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h283",
@@ -3864,7 +4346,8 @@
       "ja": "〜するとすぐに",
       "example": "The moment I saw her, I recognized her.",
       "exampleJa": "彼女を見た瞬間、彼女だと分かりました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「the moment」をひとまとまりで見て、「〜するとすぐに」という意味を思い出そう。例文の場面（彼女を見た瞬間、彼女だと分かりました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h284",
@@ -3872,7 +4355,8 @@
       "ja": "まず第一に",
       "example": "To begin with, we need a clear goal.",
       "exampleJa": "まず第一に、明確な目標が必要です。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「to begin with」をひとまとまりで見て、「まず第一に」という意味を思い出そう。例文の場面（まず第一に、明確な目標が必要です。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h285",
@@ -3880,7 +4364,8 @@
       "ja": "管理されて",
       "example": "The situation is now under control.",
       "exampleJa": "状況は今、管理されています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「under control」をひとまとまりで見て、「管理されて」という意味を思い出そう。例文の場面（状況は今、管理されています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h286",
@@ -3888,7 +4373,8 @@
       "ja": "逆さまに",
       "example": "The picture is upside down.",
       "exampleJa": "その絵は逆さまです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「upside down」をひとまとまりで見て、「逆さまに」という意味を思い出そう。例文の場面（その絵は逆さまです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h287",
@@ -3896,7 +4382,8 @@
       "ja": "〜に責任がある",
       "example": "We are responsible for keeping the room clean.",
       "exampleJa": "私たちには部屋をきれいに保つ責任があります。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「be responsible for」をひとまとまりで見て、「〜に責任がある」という意味を思い出そう。例文の場面（私たちには部屋をきれいに保つ責任があります。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h288",
@@ -3904,7 +4391,8 @@
       "ja": "〜しそうである",
       "example": "The train is likely to be late.",
       "exampleJa": "電車は遅れそうです。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「be likely to」をひとまとまりで見て、「〜しそうである」という意味を思い出そう。例文の場面（電車は遅れそうです。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h289",
@@ -3912,7 +4400,8 @@
       "ja": "〜することになっている",
       "example": "We are supposed to meet at noon.",
       "exampleJa": "私たちは正午に会うことになっています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「be supposed to」をひとまとまりで見て、「〜することになっている」という意味を思い出そう。例文の場面（私たちは正午に会うことになっています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h290",
@@ -3920,7 +4409,8 @@
       "ja": "進んで〜する",
       "example": "She is willing to help us.",
       "exampleJa": "彼女は進んで私たちを助けてくれます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「be willing to」をひとまとまりで見て、「進んで〜する」という意味を思い出そう。例文の場面（彼女は進んで私たちを助けてくれます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h291",
@@ -3928,7 +4418,8 @@
       "ja": "実現する",
       "example": "I hope your dream comes true.",
       "exampleJa": "あなたの夢が実現するといいですね。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「come true」をひとまとまりで見て、「実現する」という意味を思い出そう。例文の場面（あなたの夢が実現するといいですね。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h292",
@@ -3936,7 +4427,8 @@
       "ja": "最善を尽くす",
       "example": "I will do my best in the contest.",
       "exampleJa": "コンテストで最善を尽くします。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「do one's best」をひとまとまりで見て、「最善を尽くす」という意味を思い出そう。例文の場面（コンテストで最善を尽くします。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h293",
@@ -3944,7 +4436,8 @@
       "ja": "遠慮なく〜する",
       "example": "Feel free to ask questions.",
       "exampleJa": "遠慮なく質問してください。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「feel free to」をひとまとまりで見て、「遠慮なく〜する」という意味を思い出そう。例文の場面（遠慮なく質問してください。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h294",
@@ -3952,7 +4445,8 @@
       "ja": "〜するのに苦労する",
       "example": "He has difficulty understanding the rule.",
       "exampleJa": "彼はその規則を理解するのに苦労しています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「have difficulty doing」をひとまとまりで見て、「〜するのに苦労する」という意味を思い出そう。例文の場面（彼はその規則を理解するのに苦労しています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h295",
@@ -3960,7 +4454,8 @@
       "ja": "〜に影響を与える",
       "example": "Sleep has an effect on memory.",
       "exampleJa": "睡眠は記憶に影響を与えます。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「have an effect on」をひとまとまりで見て、「〜に影響を与える」という意味を思い出そう。例文の場面（睡眠は記憶に影響を与えます。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h296",
@@ -3968,7 +4463,8 @@
       "ja": "〜に貢献する",
       "example": "The group made a contribution to the town.",
       "exampleJa": "その団体は町に貢献しました。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「make a contribution to」をひとまとまりで見て、「〜に貢献する」という意味を思い出そう。例文の場面（その団体は町に貢献しました。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h297",
@@ -3976,7 +4472,8 @@
       "ja": "進歩する",
       "example": "She is making progress in English.",
       "exampleJa": "彼女は英語が上達しています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「make progress」をひとまとまりで見て、「進歩する」という意味を思い出そう。例文の場面（彼女は英語が上達しています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h298",
@@ -3984,7 +4481,8 @@
       "ja": "〜を考慮に入れる",
       "example": "We must take the cost into account.",
       "exampleJa": "費用を考慮に入れなければなりません。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「take into account」をひとまとまりで見て、「〜を考慮に入れる」という意味を思い出そう。例文の場面（費用を考慮に入れなければなりません。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h299",
@@ -3992,7 +4490,8 @@
       "ja": "〜をよく知っている",
       "example": "I am familiar with this area.",
       "exampleJa": "私はこの地域をよく知っています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「be familiar with」をひとまとまりで見て、「〜をよく知っている」という意味を思い出そう。例文の場面（私はこの地域をよく知っています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     },
     {
       "id": "h300",
@@ -4000,7 +4499,8 @@
       "ja": "〜に基づいている",
       "example": "The movie is based on a true story.",
       "exampleJa": "その映画は実話に基づいています。",
-      "type": "phrase"
+      "type": "phrase",
+      "hint": "かたまり連想：「be based on」をひとまとまりで見て、「〜に基づいている」という意味を思い出そう。例文の場面（その映画は実話に基づいています。）を頭に浮かべると、使い方と一緒に覚えやすいよ。"
     }
   ]
 }

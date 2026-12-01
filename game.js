@@ -62,7 +62,7 @@ function answer(ok,btn,opts){
  }else{
   setWrong.push(w);if(!state.wrong[w.id])state.wrong[w.id]={streak:0,lastDay:""};state.wrong[w.id].streak=0;state.wrong[w.id].lastDay=today;state.seen[w.id]=true;
   btn.classList.add("wrong");$("feedback").textContent="おしい！もう一度覚えよう";$("feedback").className="feedback bad";beep(220,.15);
-  $("explanation").innerHTML=`<b>${esc(w.en)}</b>：${esc(w.ja)}<p>覚え方：英語と日本語を声に出して結びつけよう。</p><p><b>例文：</b>${esc(w.example)}<br>${esc(w.exampleJa)}</p><button id="speakExample">🔊 例文を聞く</button>`;
+  $("explanation").innerHTML=`<b>${esc(w.en)}</b>：${esc(w.ja)}<p><b>覚え方：</b>${esc(w.hint||"英語と日本語を声に出して結びつけよう。")}</p><p><b>例文：</b>${esc(w.example)}<br>${esc(w.exampleJa)}</p><button id="speakExample">🔊 例文を聞く</button>`;
   $("explanation").classList.remove("hidden");$("speakExample").onclick=()=>speak(w.example);$("nextQuestion").classList.remove("hidden");save();
  }
 }
